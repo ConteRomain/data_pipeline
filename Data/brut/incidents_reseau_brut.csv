@@ -1,0 +1,601 @@
+id_incident,date_incident,heure_debut,ville,type_incident,cause,duree_minutes,clients_affectes,niveau_tension,resolu
+INC-00001,2025-08-31,12:29,Bordeaux,Surcharge,Vétusté,89,691,BT,0
+INC-00002,09/06/2025,16:18,MONT DE MARSAN,Surcharge,Animal,47,3045,,0
+INC-00003,2025-09-05,22:33,DAX,Surtension,Intempéries,104,1200,BT,Oui
+INC-00004,2025-11-17,04:46,agen,Coupure,Travaux tiers,250,914,BT,1
+INC-00005,2025-07-21,06:18,merignac,Défaut isolement,Inconnue,43,418,,N
+INC-00006,2026-05-25,14:44,mont-de-marsan,Coupure,Intempéries,43,2489,HTB,1
+INC-00007,2025-06-17,14:00,PAU,Sous-tension,Défaut matériel,264,1211,BT,Oui
+INC-00008,17/09/2025,02:28,Agen,Surcharge,Travaux tiers,117,4641,HTA,non
+INC-00009,2025-09-30,00:48,Bordeaux ,Coupure,Intempéries,34,4620,HTB,Non
+INC-00010,05/10/2025,18:13,BAYONNE,Défaut isolement,Travaux tiers,93,613,HTB,oui
+INC-00011,27/05/2026,04:47,BERGERAC,Sous-tension,Surcharge,,2434,BT,0
+INC-00012,23/03/2026,05:55,Périgueux,Coupure,Défaut matériel,34,2147,HTB,1
+INC-00013,05/05/2026,00:48,Boradeaux,Surtension,Inconnue,69,1321,HTB,O
+INC-00014,2025-07-31,13:53,Bayonne,Coupure,Surcharge,8,226,HTB,Oui
+INC-00015,2025-06-26,15:44,Pau,Défaut isolement,Animal,9,1618,BT,non
+INC-00016,2026-02-07,08:42,PAU,Surcharge,Défaut matériel,58,417,BT,O
+INC-00017,02/05/2026,09:27,bergerac,Coupure,Défaut matériel,19,4924,HTA,Oui
+INC-00018,2026-03-31,01:22,Agen,Coupure,Vétusté,74,1380,HTA,oui
+INC-00019,27/02/2026,01:03,PAU,Défaut isolement,Travaux tiers,40,1441,BT,oui
+INC-00020,2025-12-03,23:07,Pau,Défaut isolement,Animal,21,4523,HTA,Oui
+INC-00021,02/05/2026,06:34,perigueux,Surtension,Travaux tiers,236,4516,HTA,O
+INC-00022,2026-04-10,22:24,Mérignac,Sous-tension,Défaut matériel,43,1649,HTB,OUI
+INC-00023,2026-03-22,11:15,bergerac,Coupure,Vétusté,58,1559,HTB,Oui
+INC-00024,07/08/2025,11:14,bergerac,Surtension,Travaux tiers,N/A,4233,HTA,Oui
+INC-00025,2026-02-01,17:10,PAU,Défaut isolement,Surcharge,49,941,HTB,NON
+INC-00026,2025-08-10,02:28,PESSAC,Défaut isolement,Surcharge,61,4753,HTA,Non
+INC-00027,09/12/2025,10:30,Mont de Marsan,Défaut isolement,Animal,31,464,HTA,1
+INC-00028,17/09/2025,06:22,AGEN,Surtension,Surcharge,79,N/A,HTB,Oui
+INC-00029,2025-06-26,23:50,Pau,Surtension,Défaut matériel,29,2235,HTB,N
+INC-00030,2025-09-09,13:34,DAX,Défaut isolement,Inconnue,40,1644,HTA,0
+INC-00031,24/03/2026,03:03,LIBOURNE,Coupure,Intempéries,29,2243,HTA,Oui
+INC-00032,2026-03-27,00:06,perigueux,Surcharge,Inconnue,348,1240,BT,non
+INC-00033,2025-09-18,11:28,Agen,Sous-tension,Vétusté,53,1284,HTB,Non
+INC-00034,05/09/2025,11:25,Pau,Coupure,Animal,18,2464,BT,1
+INC-00035,02/11/2025,09:26,Bergerac,Surtension,Intempéries,124,2748,BT,0
+INC-00036,13/08/2025,00:31,MONT DE MARSAN,Coupure,Inconnue,16,2057,HTA,Oui
+INC-00037,2025-10-11,23:42,DAX,Coupure,Défaut matériel,67,3878,BT,1
+INC-00038,01/12/2025,04:04,pau,Sous-tension,Animal,9,1565,HTB,Oui
+INC-00039,2025-12-22,19:21,PAU,Défaut isolement,Travaux tiers,17,4225,HTB,1
+INC-00040,09/09/2025,11:46,talence,Coupure,Vétusté,66,3571,HTB,Non
+INC-00041,10/03/2026,20:39,mont-de-marsan,Coupure,Animal,114,964,HTA,N
+INC-00042,2025-08-27,20:43,LIBOURNE,Coupure,Animal,64,711,HTA,Oui
+INC-00043,14/07/2025,22:45,Libourne,Défaut isolement,Surcharge,48,1782,HTB,Oui
+INC-00044,2026-05-30,14:19,BORDEAUX,Coupure,Vétusté,40,260,BT,O
+INC-00045,2025-12-24,22:34,Bayone,Surtension,Défaut matériel,17,2445,BT,0
+INC-00046,2025-12-31,10:12,Périgueux,Surtension,,37,2247,BT,OUI
+INC-00047,23/07/2025,17:49,PESSAC,Surtension,Vétusté,34,,HTA,Oui
+INC-00048,20/12/2025,02:40,mont-de-marsan,Surtension,Inconnue,210,3229,BT,Oui
+INC-00049,02/10/2025,14:51,LIBOURNE,Coupure,,76,4408,HTA,oui
+INC-00050,05/05/2026,20:45,agen,Défaut isolement,Animal,9,4843,HTA,0
+INC-00051,2025-08-08,14:41,PAU,Sous-tension,,75,624,HTA,1
+INC-00052,10/06/2025,04:18,Périgueux,Défaut isolement,Inconnue,37,4911,BT,Non
+INC-00053,2026-03-31,15:54,agen,Défaut isolement,Inconnue,27,1708,HTB,0
+INC-00054,2026-05-03,16:36,talence,Surtension,Défaut matériel,100,857,HTB,Oui
+INC-00055,2025-06-11,08:11,bergerac,Surtension,Travaux tiers,153,3926,HTA,1
+INC-00056,2026-01-05,21:05,Bordeaux,Surtension,Travaux tiers,,4869,BT,Non
+INC-00057,09/02/2026,18:18,Agen,Surcharge,Surcharge,36,60,HTB,1
+INC-00058,2025-08-04,17:59,Mont de Marsan,Coupure,Inconnue,40,589,HTA,0
+INC-00059,2025-10-21,11:37,mont-de-marsan,Sous-tension,Travaux tiers,76,,BT,Oui
+INC-00060,20/07/2025,06:42,perigueux,Sous-tension,Intempéries,,4776,HTB,N
+INC-00061,2026-01-06,10:46,Agen,Coupure,Travaux tiers,45,2922,BT,oui
+INC-00062,26/05/2026,01:45,Pesac,Surtension,Inconnue,45,3998,HTB,Oui
+INC-00063,2026-04-15,11:55,Boradeaux,Sous-tension,Animal,18,4681,HTA,N
+INC-00064,12/01/2026,07:48,BORDEAUX,Défaut isolement,Inconnue,28,4772,BT,Oui
+INC-00065,01/03/2026,05:15,Bordeaux,Coupure,Inconnue,123,4137,HTA,N
+INC-00066,2025-09-29,16:51,Mérignac,Coupure,Vétusté,211,4372,,oui
+INC-00067,12/02/2026,00:34,Pessac,Coupure,Défaut matériel,66,630,BT,Oui
+INC-00068,2026-04-25,02:18,Bayone,Surcharge,Surcharge,N/A,1579,,oui
+INC-00069,07/05/2026,06:46,AGEN,Surtension,,78,,HTA,Oui
+INC-00070,04/07/2025,03:12,Bergerac,Coupure,Vétusté,28,108,,oui
+INC-00071,14/05/2026,13:48,PESSAC,Défaut isolement,Vétusté,78,1910,HTB,Oui
+INC-00072,26/03/2026,22:35,dax,Défaut isolement,Défaut matériel,254,4550,HTA,oui
+INC-00073,2025-07-10,19:34,pau,Coupure,Surcharge,52,1065,HTB,Oui
+INC-00074,20/06/2025,03:37,Pau,Sous-tension,Travaux tiers,261,2262,HTA,N
+INC-00075,2025-09-23,17:35,pau,Coupure,Défaut matériel,5,N/A,HTB,O
+INC-00076,04/02/2026,19:12,bordeaux,Surcharge,Intempéries,228,4187,HTB,O
+INC-00077,2026-04-04,18:11,libourne,Défaut isolement,Intempéries,59,1576,HTB,OUI
+INC-00078,2025-06-05,23:29,BERGERAC,Coupure,Inconnue,40,,HTA,Oui
+INC-00079,20/11/2025,08:18,AGEN,Coupure,Défaut matériel,59,1804,HTB,N
+INC-00080,2026-04-26,01:47,BAYONNE,Coupure,,N/A,1119,BT,O
+INC-00081,28/08/2025,03:44,Bordeaux,Défaut isolement,Travaux tiers,43,2427,HTB,oui
+INC-00082,07/11/2025,13:30,Merrignac,Coupure,Surcharge,78,4531,HTA,Oui
+INC-00083,23/05/2026,15:05,Pau,Coupure,Inconnue,239,,BT,0
+INC-00084,21/05/2026,07:50,Pau,Coupure,Défaut matériel,32,2346,BT,Oui
+INC-00085,2026-05-03,06:40,DAX,Coupure,Travaux tiers,24,2110,BT,non
+INC-00086,2025-10-12,09:29,BAYONNE,Coupure,Travaux tiers,33,N/A,HTB,Oui
+INC-00087,2025-08-09,08:59,LIBOURNE,Sous-tension,Animal,136,2037,HTA,1
+INC-00088,2025-06-30,08:15,Bordeaux ,Défaut isolement,Travaux tiers,75,186,BT,N
+INC-00089,17/11/2025,04:20,Merrignac,Coupure,Animal,32,1730,HTB,Oui
+INC-00090,2025-06-14,12:00,Boradeaux,Défaut isolement,Intempéries,91,1136,BT,N
+INC-00091,09/07/2025,05:41,PESSAC,Défaut isolement,Inconnue,60,2543,HTA,O
+INC-00092,2025-11-09,03:53,LIBOURNE,Défaut isolement,Intempéries,143,3486,HTB,Non
+INC-00093,26/05/2026,10:20,Pesac,Surtension,Défaut matériel,27,708,HTA,OUI
+INC-00094,25/07/2025,01:11, Mérignac,Surtension,Vétusté,39,2219,,Non
+INC-00095,2026-04-18,16:33,agen,Coupure,Travaux tiers,,2740,BT,0
+INC-00096,2026-04-19,11:16,dax,Sous-tension,Vétusté,12,3705,HTA,Oui
+INC-00097,2025-10-14,01:19,Libounre,Défaut isolement,N/A,73,4821,BT,Oui
+INC-00098,04/08/2025,11:51,Libounre,Surtension,Défaut matériel,70,3757,HTA,NON
+INC-00099,2025-06-11,04:07,Libounre,Coupure,Inconnue,54,4784,HTA,Oui
+INC-00100,2026-01-09,18:53,talence,Surcharge,Inconnue,53,N/A,BT,Oui
+INC-00101,09/05/2026,09:12,pessac,Coupure,Animal,13,863,HTA,1
+INC-00102,2026-03-27,21:40,agen,Surcharge,Surcharge,35,2444,HTB,Oui
+INC-00103,05/01/2026,18:26,Agen,Sous-tension,Travaux tiers,48,4100,HTA,O
+INC-00104,2025-08-28,23:06,Mont-de-Marsan,Défaut isolement,Animal,24,3685,HTA,O
+INC-00105,2025-08-14,05:13,Talence,Surcharge,Vétusté,46,2302,HTA,1
+INC-00106,2026-05-08,08:46,Libourne,Défaut isolement,Travaux tiers,81,2277,HTB,oui
+INC-00107,2025-11-27,22:55,Bordeaux,Surtension,N/A,360,63,HTB,O
+INC-00108,13/01/2026,15:50,PESSAC,Sous-tension,Vétusté,118,3450,BT,O
+INC-00109,08/09/2025,16:13,AGEN,Surcharge,Défaut matériel,70,1101,,OUI
+INC-00110,12/01/2026,06:57,Mérignac ,Sous-tension,Animal,90,564,HTB,oui
+INC-00111,10/02/2026,07:07,PERIGUEUX,Coupure,Travaux tiers,10,2930,BT,Oui
+INC-00112,2025-12-03,14:28,agen,Surtension,Intempéries,65,1726,BT,O
+INC-00113,27/06/2025,21:58,libourne,Sous-tension,Surcharge,57,1319,HTB,1
+INC-00114,2025-07-01,05:01, Mérignac,Surcharge,Animal,641,3877,HTB,oui
+INC-00115,01/09/2025,18:26,libourne,Coupure,Vétusté,45,2019,BT,Oui
+INC-00116,27/11/2025,11:28,Bayone,Surcharge,N/A,73,,BT,Oui
+INC-00117,05/07/2025,00:10,DAX,Sous-tension,N/A,52,3818,BT,0
+INC-00118,14/11/2025,00:37,Bayone,Sous-tension,N/A,16,2800,BT,Non
+INC-00119,15/04/2026,04:28,BERGERAC,Surtension,Surcharge,171,2396,HTA,0
+INC-00120,24/09/2025,21:20,merignac,Coupure,Animal,115,4543,HTB,Oui
+INC-00121,06/04/2026,03:27,TALENCE,Défaut isolement,Défaut matériel,120,1658,HTA,0
+INC-00122,17/02/2026,14:17,bergerac,Surcharge,Intempéries,37,2958,BT,Oui
+INC-00123,17/07/2025,19:15,BERGERAC,Surcharge,Défaut matériel,222,,HTB,O
+INC-00124,2026-01-07,08:15,Talence,Défaut isolement,,23,2929,BT,Oui
+INC-00125,2026-01-15,13:57,Boradeaux,Surcharge,Vétusté,146,4760,BT,1
+INC-00126,27/01/2026,03:09,MONT DE MARSAN,Sous-tension,Défaut matériel,957,2814,,0
+INC-00127,2026-02-15,11:14,pau,Surtension,Animal,37,N/A,HTA,Oui
+INC-00128,07/02/2026,20:38,merignac,Coupure,Animal,55,1753,BT,Oui
+INC-00129,2025-11-21,18:32,AGEN,Sous-tension,Défaut matériel,60,1558,HTB,0
+INC-00130,2025-06-15,13:02,Mont de Marsan,Coupure,Défaut matériel,33,4092,HTA,0
+INC-00131,2025-10-21,23:55,Mérignac,Défaut isolement,Travaux tiers,11,4853,HTA,Oui
+INC-00132,13/02/2026,05:55,Bergerac,Coupure,Travaux tiers,111,3765,HTA,N
+INC-00133,06/01/2026,17:46,Périgeux,Défaut isolement,Travaux tiers,23,1232,BT,Oui
+INC-00134,13/02/2026,06:45,Boradeaux,Sous-tension,Animal,139,1428,HTB,Oui
+INC-00135,21/08/2025,18:50,dax,Coupure,Intempéries,21,1014,HTA,O
+INC-00136,17/02/2026,14:59,libourne,Défaut isolement,Intempéries,361,2886,HTA,1
+INC-00137,04/06/2025,13:35,BERGERAC,Surcharge,Inconnue,24,2440,BT,OUI
+INC-00138,23/12/2025,11:52,pau,Défaut isolement,Animal,62,3697,HTA,oui
+INC-00139,2026-02-12,18:27,Pessac,Sous-tension,Travaux tiers,213,2811,HTA,0
+INC-00140,26/02/2026,04:29,Bayone,Sous-tension,Travaux tiers,19,4583,HTB,Oui
+INC-00141,30/12/2025,21:14,Mont-de-Marsan,Surcharge,Défaut matériel,130,1404,HTB,Oui
+INC-00142,2026-03-27,05:51,Bergerac,Coupure,Travaux tiers,201,316,BT,Oui
+INC-00143,2025-06-11,03:51,Talence,Surcharge,Travaux tiers,10,657,HTB,Oui
+INC-00144,08/08/2025,04:36,perigueux,Défaut isolement,Intempéries,65,2381,HTA,Oui
+INC-00145,10/11/2025,18:56,MONT DE MARSAN,Surcharge,Vétusté,70,606,HTB,non
+INC-00146,2026-04-13,21:13,BERGERAC,Surcharge,Animal,119,3549,HTB,oui
+INC-00147,12/08/2025,01:44,agen,Coupure,Surcharge,15,2688,HTB,N
+INC-00148,05/04/2026,13:45,Libounre,Surtension,Surcharge,14,2521,BT,oui
+INC-00149,2026-02-04,13:30,Périgueux,Surcharge,,181,3758,HTB,1
+INC-00150,07/04/2026,23:47,Pau,Surtension,Inconnue,73,486,BT,Oui
+INC-00151,20/03/2026,11:46,Périgueux,Défaut isolement,Vétusté,70,349,,1
+INC-00152,2025-12-26,21:22,Périgeux,Coupure,Surcharge,105,1941,BT,Oui
+INC-00153,2025-06-08,20:31,bordeaux,Sous-tension,Travaux tiers,27,1935,HTB,1
+INC-00154,2026-02-26,15:17,pessac,Sous-tension,Intempéries,97,2848,N/A,O
+INC-00155,2026-04-08,04:16,agen,Sous-tension,Intempéries,N/A,,HTA,0
+INC-00156,2025-09-29,04:48,BAYONNE,Défaut isolement,Défaut matériel,26,2701,HTB,O
+INC-00157,14/01/2026,10:19,Pau,Surcharge,Intempéries,522,1855,HTA,oui
+INC-00158,2026-03-25,19:17,Agen,Surtension,Défaut matériel,87,N/A,HTB,Oui
+INC-00159,2026-04-22,13:10,LIBOURNE,Défaut isolement,Surcharge,16,2054,HTB,OUI
+INC-00160,2025-09-05,04:38,PAU,Surcharge,Inconnue,105,1773,BT,Oui
+INC-00161,18/03/2026,14:42,PERIGUEUX,Coupure,Travaux tiers,20,2980,BT,Oui
+INC-00162,2025-12-18,01:00,Merrignac,Sous-tension,Inconnue,224,2674,HTA,Oui
+INC-00163,29/03/2026,04:10,Pesac,Coupure,Animal,173,771,BT,oui
+INC-00164,11/11/2025,16:03,BAYONNE,Surcharge,Défaut matériel,,1297,HTB,Non
+INC-00165,2025-06-08,01:42,Talence,Défaut isolement,Vétusté,143,367,HTB,0
+INC-00166,24/10/2025,17:26,PAU,Coupure,Défaut matériel,82,,BT,OUI
+INC-00167,2025-09-19,22:18,bergerac,Défaut isolement,Travaux tiers,124,1814,HTB,1
+INC-00168,2025-10-30,10:07,bordeaux,Défaut isolement,Travaux tiers,363,3375,HTA,Oui
+INC-00169,20/12/2025,22:52,Bordeaux ,Surcharge,Travaux tiers,N/A,3177,HTB,oui
+INC-00170,21/09/2025,04:11,talence,Surcharge,Inconnue,25,3677,HTA,N
+INC-00171,14/11/2025,10:22,PESSAC,Défaut isolement,Surcharge,22,768,HTB,oui
+INC-00172,18/10/2025,04:59,Bergerac,Défaut isolement,Travaux tiers,24,584,BT,Oui
+INC-00173,2025-08-31,03:01,Pau,Surcharge,Inconnue,50,4846,BT,oui
+INC-00174,2026-04-07,02:45,PESSAC,Sous-tension,Surcharge,,3035,HTA,1
+INC-00175,05/04/2026,17:59,PERIGUEUX,Surtension,Animal,72,455,,Oui
+INC-00176,07/11/2025,13:25,BAYONNE,Défaut isolement,Surcharge,124,2495,HTA,O
+INC-00177,06/11/2025,16:10,dax,Sous-tension,Animal,55,1733,BT,non
+INC-00178,03/09/2025,18:48,DAX,Surtension,Vétusté,233,3098,BT,Non
+INC-00179,2026-03-04,15:03,Mont de Marsan,Sous-tension,Défaut matériel,41,4972,BT,Oui
+INC-00180,2025-12-21,09:38,BERGERAC,Défaut isolement,Intempéries,1063,2905,HTB,Oui
+INC-00181,2026-02-22,08:16,bergerac,Surcharge,Travaux tiers,179,3867,BT,1
+INC-00182,22/02/2026,02:14,Périgueux,Sous-tension,Travaux tiers,45,2664,BT,1
+INC-00183,2026-03-06,12:37,BAYONNE,Surtension,Travaux tiers,18,236,HTA,oui
+INC-00184,2026-04-05,02:49,PAU,Surtension,Vétusté,88,2039,N/A,Oui
+INC-00185,24/03/2026,04:13,PESSAC,Coupure,Vétusté,43,824,BT,1
+INC-00186,2026-03-11,05:31, Mérignac,Coupure,Vétusté,111,1463,BT,Oui
+INC-00187,2026-04-06,03:42,pessac,Défaut isolement,Défaut matériel,87,N/A,,Non
+INC-00188,24/04/2026,12:55,agen,Sous-tension,Inconnue,50,658,BT,1
+INC-00189,02/02/2026,09:46,talence,Défaut isolement,Travaux tiers,29,N/A,HTA,O
+INC-00190,2025-08-08,17:11,Pau,Coupure,Inconnue,12,3963,HTA,Oui
+INC-00191,2025-10-23,05:53,BAYONNE,Surtension,Vétusté,N/A,4662,BT,oui
+INC-00192,2026-03-07,21:47,Libourne,Sous-tension,Vétusté,128,1922,HTB,oui
+INC-00193,28/07/2025,14:36,BORDEAUX,Sous-tension,Animal,67,818,HTA,Oui
+INC-00194,22/07/2025,14:32,Agen,Coupure,Intempéries,15,693,HTA,0
+INC-00195,2025-08-31,10:12,Dax,Surcharge,Défaut matériel,64,,N/A,1
+INC-00196,2026-02-03,20:54,Libourne,Coupure,Travaux tiers,139,2778,HTB,Oui
+INC-00197,23/11/2025,10:50,Merrignac,Sous-tension,Intempéries,22,235,HTB,Oui
+INC-00198,10/02/2026,19:31,MERIGNAC,Coupure,Animal,101,3583,BT,OUI
+INC-00199,2025-06-21,10:20,AGEN,Coupure,Intempéries,57,2793,HTA,0
+INC-00200,2026-03-08,03:54,MONT DE MARSAN,Surcharge,Vétusté,17,1545,BT,Oui
+INC-00201,2025-09-09,02:56,Mérignac ,Surcharge,Surcharge,,3150,BT,oui
+INC-00202,2025-10-18,23:05,agen,Défaut isolement,Intempéries,95,3898,HTB,oui
+INC-00203,2025-09-08,08:53,Bayone,Coupure,N/A,161,743,HTB,O
+INC-00204,2026-03-23,03:48,Bayonne,Sous-tension,Inconnue,156,521,HTA,O
+INC-00205,21/11/2025,18:25,Boradeaux,Coupure,Intempéries,13,1068,HTA,Oui
+INC-00206,2025-06-21,21:13,PAU,Surcharge,Intempéries,21,1066,HTA,N
+INC-00207,03/05/2026,06:46,PAU,Surtension,Intempéries,91,1123,HTB,0
+INC-00208,29/01/2026,05:29,dax,Surtension,Surcharge,166,2965,HTB,1
+INC-00209,09/06/2025,00:57,agen,Surcharge,Vétusté,91,1348,HTB,non
+INC-00210,01/03/2026,04:43,BERGERAC,Défaut isolement,Vétusté,2572,2352,HTB,OUI
+INC-00211,05/04/2026,21:29,MONT DE MARSAN,Défaut isolement,Vétusté,96,644,BT,oui
+INC-00212,2025-12-17,13:27,Libourne,Surtension,Vétusté,288,473,HTA,1
+INC-00213,2025-10-09,13:13,MONT DE MARSAN,Défaut isolement,Vétusté,141,2822,,OUI
+INC-00214,03/12/2025,06:17,libourne,Sous-tension,Vétusté,191,970,BT,Oui
+INC-00215,2026-01-31,20:35,DAX,Surcharge,Animal,66,1375,HTA,Oui
+INC-00216,2025-08-22,13:17,Périgueux,Défaut isolement,Animal,116,921,HTB,Oui
+INC-00217,28/08/2025,23:13,Bayone,Sous-tension,Vétusté,25,2084,HTB,0
+INC-00218,2025-10-01,14:20,bordeaux,Coupure,Travaux tiers,43,27,HTA,0
+INC-00219,2026-05-18,10:29,Dax,Surcharge,Vétusté,33,1931,HTA,Non
+INC-00220,01/11/2025,17:40,Libounre,Défaut isolement,N/A,59,1964,HTA,Oui
+INC-00221,2026-03-30,23:01,BERGERAC,Défaut isolement,Inconnue,552,3198,HTB,O
+INC-00222,2026-02-21,12:21,Pessac,Coupure,Défaut matériel,15,4906,BT,1
+INC-00223,2025-06-02,02:26,pessac,Coupure,Intempéries,108,1146,HTA,1
+INC-00224,2025-12-30,20:08,dax,Coupure,Vétusté,18,4199,BT,OUI
+INC-00225,19/06/2025,12:39,pessac,Surcharge,Inconnue,34,3795,HTB,1
+INC-00226,25/10/2025,08:08,Agen,Sous-tension,Défaut matériel,162,704,BT,O
+INC-00227,29/11/2025,05:33,Bergerac,Sous-tension,Animal,58,4751,HTB,N
+INC-00228,2026-02-06,18:14,Bergerac,Coupure,Travaux tiers,31,4997,HTA,oui
+INC-00229,14/01/2026,23:40,TALENCE,Coupure,Intempéries,40,3852,HTA,NON
+INC-00230,2026-03-19,10:51,LIBOURNE,Défaut isolement,Animal,107,466,BT,1
+INC-00231,2025-06-08,11:19,BERGERAC,Défaut isolement,Défaut matériel,26,3443,N/A,0
+INC-00232,17/12/2025,09:53,LIBOURNE,Sous-tension,Intempéries,89,1130,HTB,Oui
+INC-00233,07/04/2026,12:23,bayonne,Surtension,Travaux tiers,57,1928,BT,1
+INC-00234,20/06/2025,21:59,DAX,Sous-tension,Inconnue,28,3673,HTA,oui
+INC-00235,2025-08-19,05:10,mont-de-marsan,Sous-tension,Inconnue,465,2715,HTB,OUI
+INC-00236,2025-11-14,15:37,Bordeaux ,Surtension,Surcharge,102,1401,HTA,OUI
+INC-00237,2026-02-10,04:03,DAX,Surtension,,,4800,HTB,Non
+INC-00238,2025-08-05,13:36,Mont-de-Marsan,Sous-tension,Défaut matériel,65,2327,HTA,Oui
+INC-00239,2025-12-10,19:18,DAX,Défaut isolement,Intempéries,49,2743,HTA,Oui
+INC-00240,21/12/2025,13:04,Pessac,Coupure,Surcharge,234,1685,HTB,oui
+INC-00241,2026-05-04,09:06,PERIGUEUX,Surcharge,Intempéries,24,1800,HTA,Oui
+INC-00242,02/07/2025,09:18,MONT DE MARSAN,Coupure,Surcharge,48,4143,HTB,Non
+INC-00243,2026-04-19,02:14,Agen,Défaut isolement,Surcharge,90,,HTB,Oui
+INC-00244,29/12/2025,14:15,pau,Défaut isolement,Travaux tiers,206,3759,,oui
+INC-00245,11/04/2026,06:22,Bayonne,Coupure,Intempéries,16,2720,BT,Oui
+INC-00246,2026-04-13,22:15, Mérignac,Surtension,Animal,39,1118,BT,Oui
+INC-00247,2025-06-15,04:24,perigueux,Sous-tension,Intempéries,,3815,HTA,Oui
+INC-00248,31/10/2025,13:10,Agen,Coupure,Défaut matériel,28,2514,HTA,OUI
+INC-00249,2025-10-06,18:18,DAX,Coupure,Défaut matériel,319,456,,Non
+INC-00250,15/02/2026,03:10,mont-de-marsan,Sous-tension,Surcharge,137,3728,BT,OUI
+INC-00251,29/03/2026,02:24,agen,Sous-tension,Surcharge,15,2468,HTB,Oui
+INC-00252,31/10/2025,10:09,AGEN,Surtension,Inconnue,136,3553,HTB,Oui
+INC-00253,09/02/2026,15:56,Mont de Marsan,Coupure,Inconnue,741,2715,BT,non
+INC-00254,2025-12-10,13:31,bordeaux,Surtension,Inconnue,238,366,HTB,0
+INC-00255,06/11/2025,15:57,Merrignac,Coupure,Inconnue,11,,HTB,oui
+INC-00256,2026-05-06,23:31,BORDEAUX,Surcharge,Surcharge,33,2451,BT,1
+INC-00257,2025-11-24,22:32,Pesac,Surtension,Inconnue,193,2374,BT,1
+INC-00258,15/05/2026,12:33,bordeaux,Surcharge,Intempéries,26,437,HTA,oui
+INC-00259,02/01/2026,01:36,Bergerac,Surtension,Défaut matériel,130,4779,HTB,Oui
+INC-00260,2026-05-23,02:14,Périgueux,Surtension,Surcharge,118,3395,HTA,oui
+INC-00261,2025-12-09,18:08,BAYONNE,Coupure,Vétusté,31,3320,HTB,N
+INC-00262,24/03/2026,16:30,Mont de Marsan,Surcharge,Inconnue,51,3992,HTB,O
+INC-00263,25/11/2025,20:03,Talence,Sous-tension,Animal,5,1337,BT,oui
+INC-00264,11/07/2025,04:15,dax,Coupure,Intempéries,19,3466,BT,oui
+INC-00265,2025-07-26,18:52,Bergerac,Surcharge,Inconnue,42,4973,HTA,Oui
+INC-00266,2025-12-16,06:00,PERIGUEUX,Défaut isolement,Vétusté,18,1238,HTA,oui
+INC-00267,27/10/2025,02:00,dax,Sous-tension,Intempéries,279,1371,HTB,Oui
+INC-00268,24/02/2026,22:24,pessac,Surtension,Animal,17,3651,HTA,Oui
+INC-00269,2025-06-07,21:53,BAYONNE,Défaut isolement,Inconnue,35,1999,HTB,N
+INC-00270,2026-03-15,20:42,Agen,Coupure,Animal,62,2753,BT,Oui
+INC-00271,16/09/2025,12:25,Dax,Surtension,Défaut matériel,230,3215,HTB,N
+INC-00272,15/11/2025,10:00,Pesac,Surtension,,12,4773,HTB,oui
+INC-00273,2026-02-07,21:47,MERIGNAC,Coupure,Animal,259,2836,BT,Oui
+INC-00274,30/12/2025,01:52,mont-de-marsan,Surtension,Intempéries,85,813,HTA,oui
+INC-00275,17/08/2025,17:38,BERGERAC,Coupure,Surcharge,20,2336,HTA,Oui
+INC-00276,2025-07-08,08:37,Pessac,Défaut isolement,Défaut matériel,86,2697,HTA,oui
+INC-00277,2025-12-29,04:45,Périgeux,Défaut isolement,Intempéries,123,1137,HTB,O
+INC-00278,15/03/2026,06:42,pessac,Sous-tension,Animal,29,2168,HTA,oui
+INC-00279,02/03/2026,20:21,talence,Coupure,Inconnue,58,3589,HTB,0
+INC-00280,2025-12-22,04:13,perigueux,Surcharge,Animal,66,4233,HTB,0
+INC-00281,08/06/2025,02:09,TALENCE,Défaut isolement,Intempéries,61,968,N/A,oui
+INC-00282,2025-06-22,00:42,pau,Surtension,Intempéries,105,3600,BT,0
+INC-00283,23/03/2026,15:27,Pessac,Surtension,Défaut matériel,266,3507,BT,0
+INC-00284,03/12/2025,20:06,TALENCE,Surcharge,Animal,23,17,HTB,Oui
+INC-00285,26/12/2025,08:25,talence,Défaut isolement,Vétusté,731,N/A,HTB,Oui
+INC-00286,09/03/2026,23:15,Libounre,Coupure,Inconnue,7,,HTA,non
+INC-00287,29/03/2026,13:08,BORDEAUX,Sous-tension,Travaux tiers,46,1452,HTA,1
+INC-00288,17/07/2025,03:53,Libourne,Sous-tension,,98,2417,,1
+INC-00289,21/02/2026,12:28,Pau,Surtension,Animal,115,2633,HTA,N
+INC-00290,17/06/2025,03:13,dax,Coupure,Surcharge,29,4552,HTB,Non
+INC-00291,2025-11-27,21:34,Talence,Sous-tension,Animal,44,2416,HTB,Oui
+INC-00292,28/11/2025,23:00,MERIGNAC,Surcharge,Travaux tiers,33,4934,BT,O
+INC-00293,2026-03-29,04:15,dax,Surcharge,Surcharge,30,307,N/A,oui
+INC-00294,2026-02-24,06:49,Bergerac,Sous-tension,Intempéries,211,2632,HTB,Oui
+INC-00295,2026-05-09,16:06,libourne,Surcharge,Vétusté,78,1602,HTA,Oui
+INC-00296,2026-05-28,12:48,AGEN,Défaut isolement,,27,79,HTB,Oui
+INC-00297,2025-09-22,02:52,Périgueux,Défaut isolement,Surcharge,134,1838,HTA,Oui
+INC-00298,2026-05-27,01:55,Dax,Surtension,Intempéries,74,4586,BT,OUI
+INC-00299,2025-09-30,13:00,PERIGUEUX,Défaut isolement,Défaut matériel,123,115,HTA,non
+INC-00300,29/08/2025,10:48,pau,Défaut isolement,Intempéries,102,3106,BT,0
+INC-00301,22/05/2026,07:28,Périgueux,Sous-tension,Inconnue,23,2542,BT,oui
+INC-00302,13/11/2025,20:53,BAYONNE,Surcharge,Surcharge,31,1152,BT,N
+INC-00303,2026-01-08,17:55,bordeaux,Sous-tension,Intempéries,181,2055,HTA,oui
+INC-00304,2025-12-29,19:34,Merrignac,Surtension,Surcharge,180,4368,HTB,Oui
+INC-00305,2026-02-04,07:58,MERIGNAC,Sous-tension,Animal,77,3518,HTB,1
+INC-00306,04/10/2025,04:17,Dax,Sous-tension,Défaut matériel,61,2472,BT,Non
+INC-00307,2025-12-24,20:12,BAYONNE,Surtension,Travaux tiers,264,4465,HTB,N
+INC-00308,22/08/2025,18:59,Mont de Marsan,Défaut isolement,Animal,30,4198,HTA,oui
+INC-00309,16/09/2025,20:17,Pau,Défaut isolement,Surcharge,94,4568,HTA,1
+INC-00310,2026-04-09,23:36,Talence,Sous-tension,Intempéries,44,1279,HTB,0
+INC-00311,2025-09-03,21:37,Mérignac ,Sous-tension,Inconnue,43,2865,HTB,Oui
+INC-00312,2025-11-10,02:16,BAYONNE,Coupure,Intempéries,163,4423,BT,Non
+INC-00313,06/09/2025,19:00,BERGERAC,Sous-tension,Défaut matériel,124,2683,HTB,1
+INC-00314,2026-05-01,06:09,Bayone,Sous-tension,Intempéries,123,1150,HTB,oui
+INC-00315,31/10/2025,01:43,Agen,Surcharge,,201,3600,HTB,Oui
+INC-00316,24/04/2026,14:59,dax,Surtension,Défaut matériel,N/A,2381,,Oui
+INC-00317,2025-08-17,07:13,Pesac,Défaut isolement,Travaux tiers,107,4221,HTB,Oui
+INC-00318,20/04/2026,07:16,Dax,Surtension,Inconnue,40,749,HTB,Oui
+INC-00319,10/12/2025,11:53,Bergerac,Sous-tension,N/A,115,1187,BT,Oui
+INC-00320,23/08/2025,02:48,Bergerac,Coupure,Animal,47,4719,BT,non
+INC-00321,2025-06-23,12:57,bergerac,Coupure,Travaux tiers,60,502,HTA,NON
+INC-00322,12/12/2025,08:04,Bayonne,Coupure,Défaut matériel,189,1108,HTA,O
+INC-00323,09/07/2025,01:55,Talence,Surtension,Animal,24,3537,HTA,Oui
+INC-00324,2026-01-22,21:29,Libourne,Surtension,Surcharge,557,,HTB,oui
+INC-00325,04/01/2026,17:21,Mont-de-Marsan,Surtension,Vétusté,29,782,HTB,Oui
+INC-00326,2025-10-09,18:58,perigueux,Surcharge,Animal,16,,BT,Oui
+INC-00327,2025-07-07,01:32,agen,Surcharge,Inconnue,173,2930,,oui
+INC-00328,07/01/2026,01:30,bergerac,Surtension,Animal,159,382,BT,Oui
+INC-00329,19/05/2026,01:47,MERIGNAC,Surtension,Défaut matériel,101,1392,HTA,O
+INC-00330,25/06/2025,20:25,libourne,Sous-tension,Travaux tiers,102,1910,BT,NON
+INC-00331,2025-09-06,16:26,Mont-de-Marsan,Sous-tension,Inconnue,53,1851,BT,Oui
+INC-00332,2025-06-11,08:59,bayonne,Surcharge,Inconnue,,2735,HTA,O
+INC-00333,2026-02-05,15:16,TALENCE,Sous-tension,Travaux tiers,77,496,HTA,OUI
+INC-00334,16/06/2025,11:25,Libourne,Surcharge,Animal,27,1651,HTB,O
+INC-00335,29/10/2025,12:24,TALENCE,Coupure,Défaut matériel,,2288,BT,Oui
+INC-00336,2025-08-15,17:00,Libourne,Surtension,Défaut matériel,47,64,HTB,NON
+INC-00337,2025-06-03,18:15,bayonne,Sous-tension,Intempéries,23,2517,HTA,Oui
+INC-00338,20/05/2026,17:18,PERIGUEUX,Surcharge,Intempéries,39,3537,BT,O
+INC-00339,2025-10-12,07:21,PERIGUEUX,Surtension,Défaut matériel,82,4544,HTA,1
+INC-00340,06/06/2025,07:38,Dax,Sous-tension,Vétusté,N/A,1723,HTB,O
+INC-00341,2025-09-30,02:05,Pesac,Sous-tension,Surcharge,23,2387,HTB,oui
+INC-00342,01/05/2026,01:17,talence,Surcharge,Surcharge,69,3692,BT,OUI
+INC-00343,22/03/2026,07:39,BERGERAC,Défaut isolement,Intempéries,69,3936,BT,O
+INC-00344,2026-03-25,16:55,bergerac,Coupure,Travaux tiers,32,801,BT,N
+INC-00345,2026-01-29,21:32,Talence,Surcharge,Défaut matériel,64,1333,HTB,oui
+INC-00346,11/11/2025,05:14,Bordeaux ,Défaut isolement,Vétusté,68,4157,HTA,1
+INC-00347,2026-01-17,12:20,Bayone,Défaut isolement,Animal,23,914,BT,OUI
+INC-00348,07/02/2026,20:10,BORDEAUX,Sous-tension,Surcharge,23,4384,HTB,NON
+INC-00349,13/05/2026,11:12,mont-de-marsan,Défaut isolement,Animal,26,4599,BT,Oui
+INC-00350,2025-12-06,15:52,bayonne,Coupure,Défaut matériel,72,4057,HTB,1
+INC-00351,03/06/2025,01:50,Libourne,Défaut isolement,Travaux tiers,74,494,HTA,Oui
+INC-00352,14/01/2026,05:37,Libourne,Défaut isolement,Surcharge,431,4984,HTB,Oui
+INC-00353,19/01/2026,18:45,LIBOURNE,Défaut isolement,Surcharge,248,2200,HTB,NON
+INC-00354,20/05/2026,13:40,DAX,Sous-tension,Travaux tiers,46,1606,HTA,N
+INC-00355,2025-10-03,01:53,agen,Sous-tension,Vétusté,53,3977,HTB,N
+INC-00356,2026-01-22,22:25,Mont de Marsan,Coupure,Inconnue,25,,HTB,Oui
+INC-00357,2025-12-11,09:07,pessac,Surtension,Intempéries,104,492,HTA,O
+INC-00358,27/07/2025,18:45,Mérignac ,Défaut isolement,Intempéries,40,1285,HTA,oui
+INC-00359,2026-05-23,18:46,LIBOURNE,Surcharge,Intempéries,75,3766,HTB,Oui
+INC-00360,09/08/2025,01:09,PAU,Sous-tension,Travaux tiers,23,1385,BT,0
+INC-00361,2026-01-02,10:26,bayonne,Coupure,Inconnue,129,3962,HTA,oui
+INC-00362,2026-01-10,10:45,Agen,Sous-tension,Intempéries,427,3211,HTB,1
+INC-00363,2025-07-18,21:03,Pau,Défaut isolement,Défaut matériel,48,,HTA,oui
+INC-00364,20/08/2025,18:17,pessac,Surtension,Travaux tiers,81,943,BT,N
+INC-00365,2025-12-05,16:02,Bayonne,Sous-tension,Défaut matériel,177,565,BT,Oui
+INC-00366,15/12/2025,04:26,agen,Coupure,N/A,51,2731,BT,Oui
+INC-00367,2026-04-15,17:25,PERIGUEUX,Surcharge,Défaut matériel,68,3069,HTA,Oui
+INC-00368,02/05/2026,17:25,Mont de Marsan,Surcharge,Vétusté,N/A,1429,HTA,Oui
+INC-00369,15/07/2025,22:23,bordeaux,Coupure,Inconnue,60,3963,HTB,Oui
+INC-00370,10/09/2025,10:33,Pesac,Coupure,Animal,25,2198,BT,O
+INC-00371,2025-12-21,10:09,Bergerac,Défaut isolement,Inconnue,78,3095,HTA,Oui
+INC-00372,2026-05-13,00:06,Pau,Sous-tension,Surcharge,89,4188,HTB,Oui
+INC-00373,2026-04-04,14:49, Mérignac,Sous-tension,Surcharge,233,2066,HTB,1
+INC-00374,2026-02-19,00:46,Pesac,Coupure,Surcharge,182,4937,BT,Non
+INC-00375,2025-06-22,08:01,agen,Surtension,,470,4486,HTA,N
+INC-00376,10/12/2025,20:33,merignac,Défaut isolement,Inconnue,49,1823,HTB,NON
+INC-00377,26/05/2026,13:01,Bordeaux ,Surtension,Animal,130,3408,BT,Oui
+INC-00378,2025-08-13,04:45,BERGERAC,Sous-tension,Surcharge,65,4152,HTB,1
+INC-00379,14/03/2026,19:04,dax,Surtension,Défaut matériel,487,2168,BT,1
+INC-00380,07/12/2025,22:57,Mont de Marsan,Coupure,Inconnue,36,2909,HTA,oui
+INC-00381,2026-03-22,09:15,merignac,Surcharge,Surcharge,23,2839,,1
+INC-00382,2025-09-06,07:01,pessac,Défaut isolement,Vétusté,29,1076,HTA,1
+INC-00383,21/07/2025,11:31,Pesac,Sous-tension,Travaux tiers,,1792,HTB,oui
+INC-00384,2025-06-19,11:17,TALENCE,Sous-tension,Inconnue,32,4254,BT,O
+INC-00385,28/08/2025,19:24,Boradeaux,Sous-tension,Défaut matériel,25,134,HTB,Oui
+INC-00386,2026-05-19,07:26,PAU,Surcharge,Vétusté,63,1347,BT,1
+INC-00387,07/04/2026,20:30,dax,Surcharge,,76,,HTB,1
+INC-00388,02/01/2026,00:08,Agen,Défaut isolement,Animal,464,2436,HTB,Oui
+INC-00389,2026-05-23,00:47,AGEN,Surtension,Vétusté,141,2031,BT,N
+INC-00390,23/04/2026,13:40,pau,Défaut isolement,Animal,30,,HTA,oui
+INC-00391,2025-06-01,16:16,merignac,Surtension,Animal,,4526,HTA,1
+INC-00392,2026-04-14,06:55,Mont de Marsan,Sous-tension,Vétusté,89,2842,BT,Non
+INC-00393,31/01/2026,14:16,Périgeux,Sous-tension,Défaut matériel,21,1496,HTB,Non
+INC-00394,18/07/2025,16:19,PERIGUEUX,Défaut isolement,Intempéries,340,827,BT,N
+INC-00395,05/03/2026,05:51,Bayone,Coupure,Inconnue,177,4151,HTB,1
+INC-00396,05/10/2025,14:48,dax,Défaut isolement,Intempéries,34,3028,HTA,OUI
+INC-00397,2025-08-06,10:19,PERIGUEUX,Défaut isolement,Intempéries,9,457,HTA,N
+INC-00398,18/01/2026,06:45,pau,Défaut isolement,Animal,341,569,BT,1
+INC-00399,2026-05-27,22:35,PERIGUEUX,Sous-tension,Animal,48,539,HTA,Oui
+INC-00400,18/09/2025,18:27,Libounre,Surtension,Défaut matériel,188,4059,HTB,Oui
+INC-00401,2026-02-08,22:30,dax,Surcharge,Animal,19,N/A,HTB,Oui
+INC-00402,2025-07-20,16:52,Mérignac,Défaut isolement,Animal,29,2103,HTA,NON
+INC-00403,2025-10-08,18:44,Périgueux,Défaut isolement,Défaut matériel,54,N/A,N/A,O
+INC-00404,19/02/2026,05:42,libourne,Surtension,Défaut matériel,100,1512,HTB,1
+INC-00405,27/05/2026,16:12,BERGERAC,Coupure,Travaux tiers,34,1062,BT,oui
+INC-00406,14/09/2025,07:27,TALENCE,Défaut isolement,Travaux tiers,101,1935,HTB,oui
+INC-00407,19/11/2025,10:03,Pesac,Surtension,Animal,18,4368,BT,Oui
+INC-00408,2025-07-09,13:05,PAU,Surcharge,Surcharge,47,1503,BT,oui
+INC-00409,09/05/2026,04:50,DAX,Coupure,Défaut matériel,61,2246,BT,1
+INC-00410,2025-06-26,11:48,Agen,Surtension,Défaut matériel,91,1796,HTB,oui
+INC-00411,2025-09-14,15:35,BERGERAC,Coupure,Animal,111,2632,BT,O
+INC-00412,2025-10-16,05:43,PAU,Défaut isolement,Intempéries,17,3411,HTA,O
+INC-00413,2026-03-21,14:21,Talence,Défaut isolement,Animal,11,3244,HTA,Oui
+INC-00414,2025-12-19,00:03,DAX,Défaut isolement,Vétusté,372,N/A,HTA,Oui
+INC-00415,15/01/2026,16:06,Libourne,Coupure,Vétusté,122,464,HTB,O
+INC-00416,20/04/2026,11:59,Mont de Marsan,Surtension,Défaut matériel,25,2028,HTB,1
+INC-00417,27/01/2026,09:33,PAU,Surcharge,Surcharge,451,2751,HTB,1
+INC-00418,04/04/2026,09:45,bergerac,Surcharge,Vétusté,61,797,HTA,Oui
+INC-00419,2025-08-05,15:52,BORDEAUX,Sous-tension,Défaut matériel,177,3213,BT,Oui
+INC-00420,2026-02-02,16:17,Périgeux,Surtension,Animal,73,1119,HTB,O
+INC-00421,08/05/2026,17:38,PAU,Surtension,Vétusté,428,2996,BT,O
+INC-00422,2026-01-10,17:49,Agen,Surtension,Surcharge,427,1249,BT,1
+INC-00423,09/12/2025,19:41,Pau,Défaut isolement,Travaux tiers,74,1598,HTA,0
+INC-00424,13/05/2026,01:29,BERGERAC,Surtension,,144,2958,BT,Oui
+INC-00425,07/03/2026,10:25, Mérignac,Sous-tension,Inconnue,104,412,N/A,1
+INC-00426,01/06/2025,15:38,Mérignac,Défaut isolement,Inconnue,214,4614,HTA,Oui
+INC-00427,10/12/2025,12:48,Mont de Marsan,Sous-tension,Vétusté,27,3156,BT,Oui
+INC-00428,2026-02-01,22:27,Talence,Surtension,Surcharge,,1221,BT,O
+INC-00429,04/10/2025,01:20,AGEN,Surtension,Intempéries,157,2371,HTB,Oui
+INC-00430,16/04/2026,05:38,Bergerac,Coupure,Travaux tiers,9,3927,HTA,0
+INC-00431,2025-11-10,19:35,dax,Coupure,Défaut matériel,16,4766,HTA,oui
+INC-00432,25/02/2026,16:47,agen,Surcharge,Animal,10,3699,HTB,Non
+INC-00433,02/03/2026,08:50,agen,Surcharge,Défaut matériel,41,2083,BT,0
+INC-00434,2026-02-03,02:09,PAU,Surtension,Surcharge,157,3602,HTA,non
+INC-00435,08/03/2026,10:23,Dax,Défaut isolement,Surcharge,245,4620,HTB,OUI
+INC-00436,2025-07-01,10:18,Agen,Sous-tension,Animal,58,2661,BT,oui
+INC-00437,20/03/2026,09:59,Dax,Surtension,Travaux tiers,278,1845,HTA,Oui
+INC-00438,05/10/2025,10:15,Dax,Surtension,Travaux tiers,13,463,BT,1
+INC-00439,05/03/2026,05:32,dax,Surtension,Animal,,174,HTB,Oui
+INC-00440,2026-02-14,22:50,Périgeux,Défaut isolement,Vétusté,,4532,HTA,1
+INC-00441,2026-01-10,18:31,BAYONNE,Surcharge,Défaut matériel,150,3384,HTB,1
+INC-00442,28/10/2025,21:02,agen,Défaut isolement,Animal,52,2282,BT,O
+INC-00443,2026-05-18,14:39,Mont-de-Marsan,Surtension,Animal,6,679,BT,O
+INC-00444,30/09/2025,19:19,Libounre,Coupure,Animal,49,138,HTA,oui
+INC-00445,24/08/2025,17:05,Mont de Marsan,Surcharge,N/A,14,2287,HTB,oui
+INC-00446,2025-09-11,11:12,mont-de-marsan,Défaut isolement,Travaux tiers,106,4520,HTB,O
+INC-00447,24/05/2026,02:51,Mérignac ,Surtension,Inconnue,78,206,BT,oui
+INC-00448,08/03/2026,00:52,Périgeux,Surtension,Défaut matériel,21,1995,HTB,0
+INC-00449,21/03/2026,02:14,bordeaux,Défaut isolement,Intempéries,32,1407,N/A,Oui
+INC-00450,18/06/2025,21:58,PERIGUEUX,Surcharge,Vétusté,18,3352,HTA,1
+INC-00451,2026-01-04,12:30,Bayone,Défaut isolement,Travaux tiers,74,3399,HTA,OUI
+INC-00452,02/06/2025,15:57,Libourne,Surtension,Travaux tiers,141,2618,BT,Oui
+INC-00453,13/02/2026,10:33,dax,Défaut isolement,Vétusté,32,221,BT,Non
+INC-00454,11/06/2025,03:01, Mérignac,Sous-tension,Intempéries,90,1262,HTA,Oui
+INC-00455,12/12/2025,21:52,Bordeaux ,Coupure,Intempéries,38,983,HTA,O
+INC-00456,20/10/2025,01:02,Merrignac,Coupure,Inconnue,24,3618,HTA,Non
+INC-00457,2025-06-12,20:24,AGEN,Sous-tension,Surcharge,49,3337,HTA,O
+INC-00458,21/06/2025,06:35,agen,Surtension,Défaut matériel,19,1855,HTA,oui
+INC-00459,2026-02-04,11:04,Mont-de-Marsan,Sous-tension,Inconnue,38,1819,HTB,O
+INC-00460,2025-12-23,01:46,Mont de Marsan,Coupure,Travaux tiers,28,N/A,HTA,Oui
+INC-00461,2026-02-09,09:00,Mont de Marsan,Surcharge,N/A,663,2600,BT,N
+INC-00462,12/02/2026,17:58, Mérignac,Surcharge,Intempéries,110,3270,BT,1
+INC-00463,09/03/2026,01:06,Agen,Défaut isolement,Travaux tiers,27,795,HTA,Oui
+INC-00464,2025-09-21,04:28,pessac,Défaut isolement,Surcharge,67,3464,HTB,oui
+INC-00465,11/02/2026,15:17,DAX,Sous-tension,Intempéries,88,4797,HTB,Oui
+INC-00466,21/09/2025,15:06,talence,Défaut isolement,Intempéries,43,743,HTA,Oui
+INC-00467,15/07/2025,01:54,Libounre,Sous-tension,Travaux tiers,100,3429,BT,oui
+INC-00468,03/04/2026,23:23,MONT DE MARSAN,Sous-tension,Intempéries,116,3402,HTB,O
+INC-00469,23/06/2025,13:08,pau,Coupure,Surcharge,32,2093,BT,1
+INC-00470,07/11/2025,21:26,MONT DE MARSAN,Coupure,Animal,30,1432,HTA,Oui
+INC-00471,2025-08-27,06:22,Libourne,Surtension,Travaux tiers,41,3576,BT,Non
+INC-00472,2025-08-18,17:16,bergerac,Coupure,Inconnue,N/A,733,HTB,oui
+INC-00473,12/08/2025,00:23,AGEN,Défaut isolement,Surcharge,11,3952,HTB,O
+INC-00474,2026-01-11,12:12,Mont-de-Marsan,Surtension,Travaux tiers,283,598,BT,O
+INC-00475,17/08/2025,05:28,MONT DE MARSAN,Surtension,Vétusté,282,3341,BT,1
+INC-00476,2025-11-19,18:40,bergerac,Sous-tension,Inconnue,42,4160,HTA,OUI
+INC-00477,2025-10-16,02:12,pessac,Défaut isolement,Défaut matériel,97,4983,HTA,O
+INC-00478,2026-02-14,21:21,BERGERAC,Surtension,Défaut matériel,104,4954,,oui
+INC-00479,2026-05-31,15:28,Bergerac,Surcharge,,1186,1700,HTA,Oui
+INC-00480,2026-05-07,03:25,bordeaux,Défaut isolement,Travaux tiers,167,795,HTB,1
+INC-00481,2026-02-12,02:07,Dax,Sous-tension,Travaux tiers,77,3003,HTB,1
+INC-00482,2025-11-10,00:43,Libourne,Défaut isolement,Inconnue,20,4759,HTA,Oui
+INC-00483,20/06/2025,20:11,Libounre,Surtension,Travaux tiers,10,1166,HTA,OUI
+INC-00484,23/05/2026,20:06,agen,Surtension,Travaux tiers,66,1209,BT,0
+INC-00485,2026-03-25,12:08,pau,Surcharge,Surcharge,25,4076,BT,Oui
+INC-00486,2025-12-20,17:13,bergerac,Défaut isolement,Surcharge,19,3075,BT,1
+INC-00487,2025-09-24,01:33,Mérignac ,Défaut isolement,Intempéries,28,,,1
+INC-00488,2025-08-30,15:00,Périgeux,Surtension,Animal,18,3268,HTA,oui
+INC-00489,2025-07-03,14:14,MONT DE MARSAN,Surcharge,Intempéries,295,1902,HTA,0
+INC-00490,14/05/2026,08:02,pau,Coupure,Travaux tiers,131,1440,HTB,O
+INC-00491,2025-10-28,16:34,PAU,Défaut isolement,Inconnue,54,N/A,HTA,oui
+INC-00492,2025-10-17,12:26,Dax,Surcharge,Inconnue,239,3520,HTB,Oui
+INC-00493,2025-11-20,17:31,merignac,Sous-tension,Intempéries,58,N/A,,1
+INC-00494,2025-08-14,07:49,Bordeaux ,Sous-tension,Surcharge,23,788,HTB,non
+INC-00495,25/03/2026,00:07,AGEN,Coupure,Intempéries,250,3454,HTA,oui
+INC-00496,04/09/2025,05:11,TALENCE,Défaut isolement,Intempéries,93,68,HTB,OUI
+INC-00497,27/09/2025,03:18,Bergerac,Coupure,,19,968,BT,Oui
+INC-00498,10/11/2025,01:21,DAX,Coupure,Surcharge,45,3820,HTB,O
+INC-00499,29/12/2025,05:51,merignac,Défaut isolement,Vétusté,39,1916,HTA,NON
+INC-00500,2026-04-30,22:11,BORDEAUX,Surcharge,Inconnue,13,240,HTA,oui
+INC-00501,2026-03-25,11:56,pessac,Défaut isolement,Défaut matériel,137,1383,HTA,Oui
+INC-00502,17/08/2025,21:39,PERIGUEUX,Surcharge,Inconnue,368,1062,HTA,O
+INC-00503,2026-02-23,12:52,Bayone,Surcharge,Inconnue,22,4303,BT,Oui
+INC-00504,2025-10-13,09:44,LIBOURNE,Surcharge,Travaux tiers,95,960,HTA,1
+INC-00505,09/07/2025,02:36,TALENCE,Coupure,Animal,28,3859,,oui
+INC-00506,03/06/2025,00:57,pau,Coupure,Animal,33,1583,BT,0
+INC-00507,2025-06-19,21:08,talence,Défaut isolement,Vétusté,30,938,HTB,Oui
+INC-00508,16/06/2025,15:37,Pau,Défaut isolement,N/A,23,2012,HTA,Oui
+INC-00509,27/10/2025,23:03,mont-de-marsan,Défaut isolement,Surcharge,57,1073,BT,1
+INC-00510,2025-11-03,08:56,MONT DE MARSAN,Défaut isolement,Travaux tiers,23,581,HTA,O
+INC-00511,02/07/2025,04:47,PESSAC,Coupure,Inconnue,71,3495,BT,oui
+INC-00512,2025-07-21,07:17,DAX,Défaut isolement,Défaut matériel,51,2778,HTA,Oui
+INC-00513,08/01/2026,00:27,Talence,Coupure,Inconnue,75,2224,HTA,O
+INC-00514,23/09/2025,23:56,Agen,Surtension,,22,2390,,1
+INC-00515,23/03/2026,23:24,Bayone,Coupure,Intempéries,30,2641,HTB,1
+INC-00516,24/04/2026,09:53,perigueux,Défaut isolement,Vétusté,116,2332,BT,Oui
+INC-00517,2026-01-08,03:42,Pau,Défaut isolement,Surcharge,162,3924,HTA,Oui
+INC-00518,11/11/2025,00:50,Mont de Marsan,Surcharge,Vétusté,20,409,HTA,Oui
+INC-00519,16/01/2026,05:36,dax,Coupure,Travaux tiers,,156,HTB,1
+INC-00520,27/02/2026,12:32,Bayonne,Coupure,Défaut matériel,162,1265,BT,N
+INC-00521,17/07/2025,08:02,Agen,Défaut isolement,Vétusté,10,N/A,HTB,oui
+INC-00522,2025-12-19,03:09,Mont-de-Marsan,Coupure,Défaut matériel,150,1659,HTB,Non
+INC-00523,12/07/2025,12:31,Talence,Défaut isolement,Vétusté,28,1528,HTA,Oui
+INC-00524,2026-01-04,08:05,Bergerac,Surtension,Travaux tiers,128,3782,BT,oui
+INC-00525,2026-02-06,21:57,talence,Sous-tension,Animal,N/A,1483,BT,Oui
+INC-00526,29/04/2026,02:39,bordeaux,Surcharge,Travaux tiers,8,4173,BT,Non
+INC-00527,25/04/2026,11:44,PERIGUEUX,Surcharge,Défaut matériel,10,27,HTA,O
+INC-00528,16/09/2025,14:09,Pesac,Surtension,Surcharge,57,3781,HTB,O
+INC-00529,2025-10-01,03:42,Pessac,Coupure,Vétusté,70,2636,HTB,Oui
+INC-00530,31/08/2025,18:17,Agen,Surcharge,Inconnue,22,2141,HTA,N
+INC-00531,27/08/2025,07:33,PESSAC,Sous-tension,Animal,103,283,HTA,Oui
+INC-00532,01/02/2026,17:56,BORDEAUX,Défaut isolement,Surcharge,12,4325,BT,oui
+INC-00533,2025-08-11,16:00,MONT DE MARSAN,Surcharge,Inconnue,51,3088,HTB,Oui
+INC-00534,2025-10-17,17:00,bayonne,Surtension,Défaut matériel,16,4913,HTB,Oui
+INC-00535,2025-09-15,21:16,BORDEAUX,Surcharge,Travaux tiers,28,,HTA,Oui
+INC-00536,12/11/2025,10:41,Mérignac,Surcharge,Surcharge,57,1915,BT,1
+INC-00537,2026-05-08,18:41,Bayonne,Surtension,Surcharge,23,4559,HTA,Oui
+INC-00538,24/08/2025,23:22,dax,Surtension,Défaut matériel,37,2800,BT,0
+INC-00539,2025-06-18,12:26,Talence,Défaut isolement,Animal,149,3665,HTA,Oui
+INC-00540,21/03/2026,22:05,Bordeaux,Coupure,Surcharge,30,575,HTA,Non
+INC-00541,2026-05-17,15:31,TALENCE,Surcharge,Intempéries,125,477,HTA,Oui
+INC-00542,2026-03-03,01:57,Bergerac,Coupure,,17,4767,HTA,non
+INC-00543,31/10/2025,13:35,pau,Sous-tension,Défaut matériel,92,1050,BT,Oui
+INC-00544,2026-03-22,10:45,PERIGUEUX,Surtension,Défaut matériel,,4973,HTA,O
+INC-00545,15/04/2026,17:52,Mont-de-Marsan,Surcharge,Intempéries,5,2841,BT,Non
+INC-00546,30/12/2025,10:27,dax,Sous-tension,Animal,39,2164,HTA,0
+INC-00547,2025-10-29,10:16,PAU,Coupure,Animal,97,1529,HTA,0
+INC-00548,2025-10-22,01:07,BERGERAC,Défaut isolement,Animal,44,88,HTA,1
+INC-00549,2025-09-23,09:55,Mérignac,Coupure,N/A,79,2119,HTB,O
+INC-00550,2025-12-01,01:00,Libounre,Coupure,Travaux tiers,41,2118,BT,Oui
+INC-00551,17/09/2025,11:10,bergerac,Sous-tension,Défaut matériel,59,2432,BT,Oui
+INC-00552,09/11/2025,01:05,Bergerac,Surtension,Surcharge,46,3643,BT,O
+INC-00553,2025-12-14,17:43,Pessac,Coupure,,259,3064,HTB,Non
+INC-00554,10/10/2025,21:17,Bordeaux ,Défaut isolement,Inconnue,70,592,HTA,1
+INC-00555,2026-05-20,22:15,Bordeaux,Coupure,,76,1883,HTA,oui
+INC-00556,21/10/2025,09:23,libourne,Surcharge,Surcharge,36,3120,BT,Oui
+INC-00557,2025-10-02,08:47,Bordeaux,Sous-tension,Inconnue,33,3646,HTA,0
+INC-00558,22/03/2026,09:33,mont-de-marsan,Surcharge,Travaux tiers,35,766,BT,1
+INC-00559,2025-12-25,20:47,bayonne,Sous-tension,Surcharge,112,4761,HTB,1
+INC-00560,21/12/2025,08:54,TALENCE,Surcharge,,60,3920,BT,oui
+INC-00561,19/01/2026,09:28,Boradeaux,Défaut isolement,Inconnue,93,N/A,HTA,oui
+INC-00562,2025-09-06,12:53,Boradeaux,Sous-tension,Vétusté,435,2998,HTA,OUI
+INC-00563,27/02/2026,10:36,Pau,Coupure,Intempéries,238,3454,HTB,oui
+INC-00564,10/05/2026,01:42,dax,Sous-tension,Inconnue,39,3415,HTA,1
+INC-00565,2026-01-17,04:23,merignac,Coupure,Animal,339,3844,BT,oui
+INC-00566,15/04/2026,14:51,dax,Sous-tension,Vétusté,36,4419,HTA,oui
+INC-00567,30/11/2025,22:42,mont-de-marsan,Défaut isolement,Défaut matériel,7,2767,HTB,oui
+INC-00568,14/06/2025,06:49,mont-de-marsan,Coupure,Animal,19,4640,HTA,Oui
+INC-00569,17/12/2025,01:45,Pesac,Surcharge,Surcharge,13,4167,HTA,1
+INC-00570,29/09/2025,19:34,Bergerac,Coupure,Inconnue,38,3366,HTB,Oui
+INC-00571,25/10/2025,01:03,agen,Défaut isolement,Surcharge,55,1620,HTA,1
+INC-00572,10/10/2025,15:06,agen,Défaut isolement,Travaux tiers,291,1153,HTB,0
+INC-00573,2026-05-18,10:38,Périgueux,Surtension,Travaux tiers,75,3866,BT,Oui
+INC-00574,16/02/2026,21:02,pau,Coupure,Surcharge,56,448,BT,Oui
+INC-00575,01/02/2026,18:55,PESSAC,Surtension,Inconnue,N/A,1466,HTA,O
+INC-00576,31/07/2025,13:57,Périgueux,Sous-tension,Intempéries,5,1439,BT,Oui
+INC-00577,09/01/2026,03:05,bordeaux,Surtension,Intempéries,133,4844,BT,1
+INC-00578,08/01/2026,04:13,DAX,Surcharge,Travaux tiers,205,4758,BT,OUI
+INC-00579,2026-02-27,15:46,LIBOURNE,Défaut isolement,Vétusté,19,3163,N/A,O
+INC-00580,30/01/2026,18:13,Pesac,Coupure,Défaut matériel,313,659,BT,oui
+INC-00581,14/08/2025,21:49,dax,Surcharge,Vétusté,76,2286,HTB,oui
+INC-00582,17/02/2026,19:05,Dax,Surtension,Inconnue,68,4323,HTB,0
+INC-00583,2026-04-12,09:01,Bayone,Défaut isolement,Défaut matériel,102,693,HTB,1
+INC-00584,2025-09-02,23:20,BERGERAC,Défaut isolement,,528,2317,BT,O
+INC-00585,2025-07-23,04:38,Mérignac ,Sous-tension,,65,4653,HTB,Oui
+INC-00586,22/09/2025,00:05,Libounre,Surcharge,Vétusté,69,2939,HTA,Oui
+INC-00587,2025-12-07,07:30,bayonne,Coupure,Animal,51,1855,BT,N
+INC-00588,17/01/2026,07:00,Talence,Surtension,Intempéries,34,237,HTB,0
+INC-00589,2026-02-02,00:06,talence,Sous-tension,Surcharge,231,372,BT,oui
+INC-00590,08/06/2025,02:13,pessac,Surcharge,Défaut matériel,23,10,HTA,Oui
+INC-00591,2025-07-14,10:34,AGEN,Coupure,Inconnue,58,2228,,1
+INC-00592,27/06/2025,23:15,libourne,Coupure,Animal,33,689,BT,OUI
+INC-00593,30/06/2025,12:38,AGEN,Surtension,Inconnue,88,1247,HTB,1
+INC-00594,26/06/2025,16:53,BERGERAC,Sous-tension,Défaut matériel,76,2691,BT,Non
+INC-00595,16/12/2025,03:49,Libourne,Défaut isolement,Travaux tiers,257,2168,HTA,1
+INC-00596,2026-03-15,12:03,bordeaux,Sous-tension,Surcharge,32,4581,BT,0
+INC-00597,13/03/2026,15:47,Pau,Surcharge,Défaut matériel,41,1405,HTA,1
+INC-00598,2026-04-16,23:25,LIBOURNE,Défaut isolement,Inconnue,20,2144,HTB,Oui
+INC-00599,2026-01-11,13:32,BORDEAUX,Sous-tension,Surcharge,60,3410,HTA,Oui
+INC-00600,16/08/2025,12:42,bordeaux,Surcharge,N/A,79,55,HTA,O

@@ -1,0 +1,21 @@
+# PyCharm / JetBrains
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Données nettoyées (générées par le script)
+data/clean/
+
+# SQLite
+*.db
+*.sqlite3

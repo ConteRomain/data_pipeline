@@ -1,0 +1,2081 @@
+id_compteur,date_releve,ville,consommation_kwh,type_compteur,puissance_kva,segment_client,option_tarifaire
+LNK-992512,2025-08-03,Boradeaux,31.19,Linky,12,Professionnel,HP/HC
+LNK-340614,2025-10-31,Agen,N/A,Linky,3,Résidentiel,Tempo
+LNK-108082,28/01/2026,PESSAC,67.8,Linky,9,Résidentiel,Base
+LNK-104942,2026-01-18,Périgueux,80.42,Ancien mécanique,6,Résidentiel,Tempo
+LNK-555596,2026-05-24,bergerac,45.17,Linky,12,Collectif,Tempo
+LNK-234072,10-02-2026,Bayonne,66.49,Linky,36,Résidentiel,HP/HC
+LNK-333002,26/11/2025,Bordeaux ,28.81,Linky,24,Collectif,HP/HC
+LNK-140307,13/12/2025,TALENCE,36.56,Linky,9,Professionnel,Tempo
+LNK-262541,08 May 2026,talence,43.44,Linky,12,Professionnel,Tempo
+LNK-892495,2025/06/25,Pau,31.41,Linky,,Collectif,HP/HC
+LNK-204702,16-11-2025,Périgueux,45.15,Ancien électronique,9,,Base
+LNK-546240,23 May 2026,BERGERAC,51.59,Linky,3,,Tempo
+LNK-576327,21/08/2025,Bayonne,13.77,Ancien électronique,15,,Tempo
+LNK-561097,2025-12-15,bergerac,57.31,Linky,15,Résidentiel,Tempo
+LNK-319086,2025-11-29,Talence,34.95,Linky,6,Professionnel,Tempo
+LNK-270814,2026-03-28,PAU,40.94,Linky,NaN,Résidentiel,HP/HC
+LNK-417929,12/04/2026,DAX,40.46,Linky,36,Résidentiel,HP/HC
+LNK-481377,2025-09-10,Pessac,4.65,Ancien mécanique,36,Professionnel,Tempo
+LNK-778929,2026-02-10,PERIGUEUX,38.2,Ancien électronique,36,Collectif,HP/HC
+LNK-670913,2026-04-27,AGEN,28.76,Ancien mécanique,36,N/A,Tempo
+LNK-585995,2025-07-14,merignac,12.55,Ancien mécanique,9,Professionnel,HP/HC
+LNK-125691,2026-05-14,Libounre,23.3,Ancien mécanique,24,Résidentiel,Tempo
+LNK-954266,17/04/2026,Libounre,37.89,Linky,9,Collectif,Base
+LNK-531869,21-05-2026,BORDEAUX,47.42,Linky,15,Collectif,HP/HC
+LNK-734473,2025-08-01,talence,44.03,N/A,24,Professionnel,Tempo
+LNK-205561,07-02-2026,TALENCE,49.17,Linky,,Collectif,HP/HC
+LNK-466281,2026-05-17,DAX,11.85,Ancien mécanique,18,Collectif,Tempo
+LNK-721301,10-11-2025,PESSAC,34.92,Ancien électronique,3,Collectif,Tempo
+LNK-550961,2026/01/18,BAYONNE,45.5,Linky,6,Professionnel,HP/HC
+LNK-898154,2025-11-06,dax,20.64,,15,Professionnel,Base
+LNK-302769,16/09/2025,Bayone,42.18,Ancien électronique,15,Professionnel,HP/HC
+LNK-734594,2025-07-07,Bergerac,32.86,Ancien électronique,36,Professionnel,Tempo
+LNK-958914,2025/10/11,Bayonne,37.34,Ancien mécanique,15,Résidentiel,Base
+LNK-378404,03-02-2026,Pessac,66.25,Linky,36,Résidentiel,Base
+LNK-406439,2025-09-24,Boradeaux,376.84,Ancien électronique,12,Résidentiel,Tempo
+LNK-436655,2025-06-16,Libourne,19.03,Linky,-,Collectif,HP/HC
+LNK-162571,2026-01-08,Libounre,82.39,Linky,18,Professionnel,HP/HC
+LNK-886154,2025-10-30,DAX,37.36,Linky,12,Collectif,Tempo
+LNK-261443,2025/12/09,Bordeaux,95.86,Ancien électronique,12,Professionnel,HP/HC
+LNK-361584,22-10-2025,BAYONNE,26.24,Ancien électronique,12,Collectif,HP/HC
+LNK-755725,2026-02-24,Bayone,-,Linky,15,Professionnel,Base
+LNK-892381,2025-06-21,Pau,645.43,Ancien mécanique,36,Collectif,Tempo
+LNK-283800,14/07/2025,Pessac,42.17,Linky,24,Résidentiel,HP/HC
+LNK-266316,19-04-2026,libourne,34.5,Linky,15,Résidentiel,HP/HC
+LNK-794352,2025-10-28,BERGERAC,48.78,Linky,18,Collectif,Tempo
+LNK-745073,26/08/2025,MONT DE MARSAN,24.11,Ancien électronique,6,Professionnel,HP/HC
+LNK-227091,18/03/2026,Mont de Marsan,45.79,Linky,6,Professionnel,Tempo
+LNK-604884,19/08/2025,Agen,25.28,Linky,24,Collectif,Base
+LNK-466271,15/11/2025,talence,45.28,Linky,18,Collectif,HP/HC
+LNK-756972,2026-05-16,pau,38.21,Ancien mécanique,9,Résidentiel,HP/HC
+LNK-125257,14-03-2026,Boradeaux,30.84,Linky,12,Collectif,Base
+LNK-943610,2025-08-24,talence,18.71,Linky,3,Résidentiel,Tempo
+LNK-961379,2026-02-24,Libounre,54.95,Linky,12,Professionnel,Tempo
+LNK-974955,05/12/2025,TALENCE,71.41,Linky,24,Professionnel,Tempo
+###,date?,,N/A,,abc,,
+LNK-520823,2025-10-10,bordeaux,12.19,Linky,6,Collectif,Tempo
+LNK-278834,21/06/2025,bordeaux,26.07,Linky,15,Résidentiel,HP/HC
+LNK-329049,28-08-2025,Boradeaux,21.23,Linky,6,Résidentiel,Base
+LNK-169327,30-03-2026,bayonne,45.46,Linky,36,Collectif,Tempo
+LNK-492077,22/08/2025,Talence,-,Linky,18,Professionnel,Base
+LNK-136829,07-08-2025,Bordeaux ,29.26,Linky,3,Résidentiel,HP/HC
+LNK-910648,09/06/2025,talence,45.97,Linky,,Professionnel,Tempo
+LNK-745226,2026-01-23,Pau,68.4,Linky,NaN,Collectif,Base
+LNK-562305,2025-10-12,Dax,40.23,Ancien électronique,9,Professionnel,HP/HC
+LNK-887159,2026/01/16,Bergerac,81.07,Ancien électronique,18,Collectif,Base
+LNK-576508,2025-06-09,TALENCE,44.21,Linky,,Résidentiel,Tempo
+LNK-229047,18/11/2025,Mérignac,26.74,N/A,15,Collectif,HP/HC
+LNK-765678,07/05/2026,Bordeaux ,40.05,Ancien mécanique,24,Résidentiel,HP/HC
+LNK-482615,2025/07/29,PESSAC,25.9,Linky,15,Professionnel,Base
+LNK-840058,10/08/2025,Mont-de-Marsan,0.5,Ancien électronique,36,Collectif,HP/HC
+LNK-474236,18/01/2026,mont-de-marsan,50.79,Ancien électronique,3,,HP/HC
+LNK-517987,21-04-2026,libourne,30.07,Linky,36,Collectif,Tempo
+LNK-153620,2026-01-21,Pessac,108.2,Linky,36,Professionnel,Base
+LNK-498280,2025-07-28,Pessac,13.62,Linky,18,Professionnel,Base
+LNK-773920,2026/02/13,merignac,88.68,Ancien mécanique,36,Professionnel,Tempo
+LNK-713805,2025-10-08,bergerac,39.22,Linky,15,Collectif,HP/HC
+LNK-487547,17 Feb 2026,bayonne,60.5,Linky,,Collectif,Tempo
+LNK-475308,27/05/2026,LIBOURNE,,Linky,36,Professionnel,Base
+LNK-620155,2025-10-17,MERIGNAC,27.34,Linky,9,Professionnel,HP/HC
+LNK-182995,25/08/2025,Mont-de-Marsan,21.65,Linky,-,Résidentiel,Tempo
+LNK-225022,07-08-2025,Libourne,12.92,Ancien électronique,6,Collectif,Base
+LNK-925954,2026-05-17,LIBOURNE,36.48,NaN,3,Collectif,Tempo
+LNK-866110,15/06/2025,mont-de-marsan,38.79,Linky,6,Résidentiel,HP/HC
+LNK-234993,22/03/2026,pessac,34.29,Linky,24,Résidentiel,HP/HC
+LNK-711520,2025-08-17,bergerac,22.91,Linky,,Résidentiel,Tempo
+LNK-614591,2025-10-10,TALENCE,NaN,Linky,18,Professionnel,Base
+LNK-912965,07/05/2026,Mérignac,38.61,Ancien mécanique,6,Professionnel,Base
+LNK-727879,22/11/2025,BAYONNE,38.49,Linky,12,Collectif,HP/HC
+LNK-211726,2025-07-17,perigueux,21.07,Linky,36,Collectif,Tempo
+LNK-687789,2025-11-27,libourne,34.81,Ancien mécanique,6,Collectif,HP/HC
+LNK-404283,2025/08/22,MONT DE MARSAN,25.34,Linky,N/A,Collectif,Base
+LNK-156136,2025-12-19,bayonne,,Ancien mécanique,36,Résidentiel,Base
+LNK-445356,2026-04-24,Bergerac,52.53,Ancien mécanique,15,Résidentiel,Base
+LNK-985974,28/11/2025,Merrignac,,Linky,36,Résidentiel,Tempo
+LNK-940383,18/05/2026,Agen,54.23,NaN,,,HP/HC
+LNK-289383,03/12/2025,Périgeux,32.57,Linky,12,Résidentiel,Base
+LNK-569016,12/12/2025,agen,27.41,Ancien mécanique,3,Collectif,HP/HC
+LNK-754096,13/03/2026,pessac,31.73,Linky,3,N/A,HP/HC
+LNK-299623,2025-07-26,Talence,16.31,Linky,-,Professionnel,HP/HC
+LNK-222222,17/07/2025,Bordeaux,37.34,Linky,15,Professionnel,Tempo
+LNK-467373,2026-04-22,pau,33.07,Ancien électronique,9,Professionnel,Base
+LNK-948136,23/03/2026,Dax,30.06,Ancien électronique,24,Professionnel,HP/HC
+LNK-507374,2025-12-24,Talence,57.18,Linky,15,Collectif,Tempo
+LNK-182503,2025-07-06,dax,-,Ancien électronique,18,Professionnel,Base
+LNK-656711,24/11/2025,pau,21.35,Linky,36,Professionnel,HP/HC
+LNK-859984,2025/12/30,Dax,-,,18,Résidentiel,Base
+LNK-968797,27-06-2025,AGEN,23.28,Linky,18,Collectif,Base
+LNK-170064,2026-05-03,Libounre,21.86,Linky,9,-,Tempo
+LNK-538560,28/05/2026,agen,35.86,Linky,36,Collectif,HP/HC
+LNK-833361,17/08/2025,BERGERAC,20.73,Linky,3,Résidentiel,Tempo
+LNK-227341,27/03/2026,Périgueux,34.74,Linky,36,Résidentiel,Base
+LNK-254610,2025/08/01,agen,,Linky,12,Résidentiel,Base
+LNK-491974,2025/10/21,merignac,19.97,Linky,-,Professionnel,HP/HC
+LNK-831666,05/03/2026,libourne,48.08,Ancien électronique,36,Professionnel,Base
+LNK-172636,2025-09-29,PAU,47.32,Ancien mécanique,12,Professionnel,Base
+LNK-381249,10/04/2026,PERIGUEUX,31.97,Linky,18,Collectif,HP/HC
+LNK-509992,2026-03-30,Pesac,37.32,Linky,24,Résidentiel,Tempo
+LNK-490305,2025-06-25,Pessac,31.83,,12,Collectif,Tempo
+LNK-620780,2025-07-12,bayonne,24.97,Ancien électronique,15,,Tempo
+LNK-835630,2025-07-17,BERGERAC,-,Linky,18,Professionnel,HP/HC
+LNK-833592,2026-03-15,agen,37.57,Linky,36,Collectif,Base
+LNK-500604,2026-01-17,BORDEAUX,86.97,Ancien mécanique,6,Collectif,Tempo
+LNK-157792,26-02-2026,agen,44.38,Ancien électronique,N/A,Collectif,HP/HC
+LNK-647579,2025-10-30,Pau,38.3,-,9,Professionnel,Tempo
+LNK-390946,2025-07-13,Dax,22.69,Linky,6,Professionnel,Tempo
+LNK-993419,2025-08-21,Mérignac,20.61,Linky,18,Résidentiel,Tempo
+LNK-147682,26/11/2025,Boradeaux,54.73,Linky,3,Résidentiel,Base
+LNK-511972,14/05/2026,LIBOURNE,37.77,,12,Professionnel,HP/HC
+LNK-112582,16/08/2025,Mérignac ,11.38,Ancien mécanique,3,Collectif,HP/HC
+LNK-943298,29/07/2025,libourne,35.32,Linky,24,Collectif,HP/HC
+LNK-629959,2026-02-06,AGEN,124.89,Linky,15,Résidentiel,Base
+LNK-556367,2025-11-14,Mont de Marsan,15.42,Ancien électronique,15,Professionnel,HP/HC
+LNK-599288,2026-02-01,MONT DE MARSAN,30.71,Linky,15,Professionnel,HP/HC
+LNK-437809,01-10-2025,BAYONNE,46.21,Linky,9,Professionnel,Base
+LNK-202046,2025-08-07,Bayone,8.96,Linky,15,Professionnel,Tempo
+LNK-833448,10-01-2026,pessac,63.99,Linky,15,Professionnel,HP/HC
+LNK-566679,2025-10-19,BAYONNE,34.69,Linky,,-,Base
+LNK-108203,08-05-2026,agen,29.59,Linky,6,Résidentiel,Tempo
+LNK-745594,27/12/2025,Mérignac ,66.06,Linky,36,Résidentiel,Tempo
+LNK-722876,06-06-2025,LIBOURNE,N/A,Linky,-,Professionnel,HP/HC
+LNK-733469,16/09/2025,BERGERAC,41.73,Linky,12,Résidentiel,HP/HC
+LNK-620566,2025-07-17,bayonne,32.12,Linky,24,Collectif,Tempo
+LNK-158496,2026/04/24,agen,32.7,Linky,N/A,Résidentiel,HP/HC
+LNK-351236,06-12-2025,LIBOURNE,96.33,Linky,6,Professionnel,Base
+LNK-426229,13/04/2026,Mérignac,45.28,Linky,24,Professionnel,Base
+LNK-592841,26/11/2025,Pau,32.56,Linky,36,Professionnel,Tempo
+LNK-681230,2025-10-27,dax,,Linky,36,NaN,Tempo
+LNK-430779,2026/02/04,Mont-de-Marsan,,Linky,36,Collectif,Tempo
+LNK-797335,07/08/2025,talence,15.97,Linky,12,Résidentiel,HP/HC
+LNK-243172,2026-02-14,Libourne,18.97,Ancien électronique,15,Collectif,Tempo
+LNK-698889,24/04/2026,Pau,515.8,Ancien électronique,6,Professionnel,Base
+LNK-121753,11-05-2026,dax,30.02,Ancien mécanique,9,Professionnel,Tempo
+LNK-242827,25 Dec 2025,libourne,38.22,,24,Professionnel,Tempo
+LNK-712879,2025-07-23,DAX,56.45,N/A,15,Professionnel,Tempo
+LNK-345843,08-09-2025,Bergerac,30.43,Linky,36,Résidentiel,Base
+LNK-303442,2026/01/15,Bordeaux ,46.39,Linky,3,Professionnel,Tempo
+LNK-733760,2026-05-27,talence,25.64,Linky,15,Professionnel,HP/HC
+LNK-423851,30-09-2025,Dax,28.01,Linky,3,Résidentiel,HP/HC
+LNK-480990,28-12-2025,LIBOURNE,38.71,NaN,24,Collectif,Tempo
+LNK-502370,2026-03-07,DAX,21.89,Linky,3,Professionnel,HP/HC
+LNK-183810,14-01-2026,PESSAC,48.32,Ancien mécanique,18,Collectif,Base
+LNK-483744,12/10/2025,PESSAC,42.5,Linky,,Collectif,HP/HC
+LNK-886099,10/11/2025,DAX,39.82,Linky,NaN,Professionnel,HP/HC
+LNK-526282,2025-06-03,dax,29.05,Ancien électronique,12,Professionnel,HP/HC
+LNK-966024,31/01/2026,bergerac,,Linky,18,Collectif,Base
+LNK-408467,2026-01-16,MONT DE MARSAN,53.28,Linky,24,NaN,Tempo
+LNK-612027,05/10/2025,Dax,465.58,Linky,15,Résidentiel,Tempo
+LNK-608608,2026-01-28,Mont de Marsan,47.56,Linky,18,Résidentiel,Base
+LNK-733084,2026-04-20,MONT DE MARSAN,21.0,-,18,Résidentiel,HP/HC
+LNK-817718,2026/05/15,Libourne,29.55,Ancien mécanique,36,Résidentiel,HP/HC
+LNK-616934,08/12/2025,perigueux,54.69,NaN,15,Résidentiel,Tempo
+LNK-459251,2025-10-31,Pau,24.68,Ancien électronique,9,Professionnel,Base
+LNK-943025,28 Mar 2026,Pau,30.61,-,15,Professionnel,HP/HC
+LNK-691845,24/04/2026,BERGERAC,28.6,Ancien mécanique,6,Professionnel,HP/HC
+LNK-841452,2025-08-21,Talence,34.57,Linky,15,Professionnel,Base
+LNK-517588,29/06/2025,talence,36.27,Ancien mécanique,12,Résidentiel,Tempo
+LNK-936313,2025-06-18,TALENCE,24.71,Ancien mécanique,9,Collectif,HP/HC
+LNK-735388,2025-07-07,PERIGUEUX,-,Ancien électronique,6,Professionnel,Tempo
+LNK-313934,12/12/2025,Pesac,64.26,Linky,36,Résidentiel,Tempo
+LNK-692592,2025-08-29,agen,15.57,Linky,12,Collectif,Tempo
+LNK-697467,04/10/2025,TALENCE,44.01,Linky,15,Professionnel,Tempo
+LNK-979381,2026-02-02,PAU,79.28,Ancien électronique,12,Collectif,Base
+LNK-278468,2026-04-30,libourne,30.24,Linky,36,Collectif,HP/HC
+LNK-337926,2025-06-01,Dax,34.46,Linky,24,N/A,Tempo
+LNK-506648,2025-10-09,Pesac,1235.14,Linky,6,Professionnel,Base
+LNK-302769,16/09/2025,Bayone,42.18,Ancien électronique,15,Professionnel,HP/HC
+LNK-821347,21/07/2025,PERIGUEUX,321.48,Ancien électronique,12,Résidentiel,Tempo
+LNK-815595,18/01/2026,dax,N/A,Ancien mécanique,,NaN,Base
+LNK-636854,14/04/2026,Bergerac,50.3,Linky,24,Résidentiel,Base
+LNK-134191,2025/08/20,PAU,26.39,Linky,24,Résidentiel,Base
+LNK-649217,2026-01-15,Mérignac ,,Linky,9,Professionnel,Tempo
+LNK-287953,2025-12-06,Mont-de-Marsan,78.68,N/A,12,Professionnel,HP/HC
+LNK-538446,06 Oct 2025,bergerac,9.94,Ancien mécanique,18,Résidentiel,Base
+LNK-772561,2025-12-15,agen,NaN,Linky,36,Professionnel,Base
+LNK-938234,15/11/2025,Bordeaux ,20.24,Linky,12,Résidentiel,HP/HC
+LNK-906527,27-12-2025,Bayone,136.6,Linky,18,Résidentiel,Tempo
+LNK-597680,23/12/2025,AGEN,39.69,Linky,3,Résidentiel,Base
+LNK-843775,23/02/2026,TALENCE,68.34,Linky,6,Résidentiel,Tempo
+LNK-387173,02/03/2026,Mérignac,26.29,Ancien électronique,3,Collectif,Base
+LNK-840854,02/02/2026,agen,44.01,Ancien mécanique,36,,HP/HC
+LNK-947073,2026-03-29,Libourne,55.44,Ancien mécanique,24,Collectif,Tempo
+LNK-848344,2026-02-23,PAU,3501.26,Ancien électronique,18,N/A,Base
+LNK-438438,2025-06-09,PESSAC,9.83,Ancien mécanique,9,Professionnel,Tempo
+LNK-511967,15-01-2026,agen,26.23,Linky,24,Résidentiel,Base
+LNK-343867,17-02-2026,pessac,117.54,Linky,,Résidentiel,Tempo
+LNK-440310,29-12-2025,Pessac,95.93,Linky,18,Collectif,Tempo
+LNK-773218,29-12-2025,BORDEAUX,54.08,Linky,3,Professionnel,Tempo
+LNK-678805,2025-07-09,Talence,312.53,Linky,36,Résidentiel,Tempo
+LNK-552663,2025-09-04,perigueux,45.08,Linky,9,Résidentiel,Tempo
+LNK-602005,01-03-2026,PERIGUEUX,27.58,Ancien électronique,9,Collectif,Tempo
+LNK-863209,14-01-2026,BORDEAUX,66.48,Linky,24,Collectif,HP/HC
+LNK-506945,2026/01/27,bayonne,80.61,Ancien électronique,15,Collectif,HP/HC
+LNK-788801,2025-12-19,bergerac,62.38,Linky,-,Résidentiel,Tempo
+LNK-370625,2025/12/25,TALENCE,67.19,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-195948,28/04/2026,DAX,48.14,Ancien mécanique,15,Résidentiel,Tempo
+LNK-332135,2026-05-01,Dax,41.56,Ancien électronique,18,NaN,Base
+LNK-123813,2025-06-07,BERGERAC,41.23,Linky,24,Professionnel,Tempo
+LNK-898337,14/02/2026,Boradeaux,73.97,Linky,,Collectif,Tempo
+LNK-507261,2025-07-08,LIBOURNE,30.18,Ancien électronique,15,Résidentiel,HP/HC
+LNK-999492,16 Nov 2025,Bayone,30.78,Linky,36,,HP/HC
+LNK-554914,2025-07-31,Bergerac,36.81,Ancien électronique,18,Collectif,Tempo
+LNK-953189,2025-12-30,Agen,48.99,Linky,12,Professionnel,HP/HC
+LNK-476395,2026-03-22,bergerac,38.96,Linky,24,-,Base
+LNK-639285,2025-10-20,bergerac,27.11,Linky,24,Résidentiel,Tempo
+LNK-191062,2026-03-31,Pau,46.07,Linky,9,Professionnel,HP/HC
+LNK-698643,29/01/2026,Bergerac,94.72,Linky,36,Résidentiel,HP/HC
+LNK-209128,2025-07-23,PAU,38.0,Linky,-,Collectif,Base
+LNK-251631,31-08-2025,PESSAC,27.45,Ancien mécanique,36,N/A,Tempo
+LNK-719019,26 Apr 2026,Dax,36.44,Linky,12,Professionnel,Tempo
+LNK-431145,07-05-2026,pessac,43.87,Linky,36,Collectif,Tempo
+LNK-146489,28/11/2025,PERIGUEUX,34.88,Linky,NaN,,HP/HC
+LNK-274872,01/08/2025,Pau,17.31,,6,Résidentiel,Base
+LNK-302077,25/10/2025,bayonne,N/A,Linky,9,Résidentiel,Base
+LNK-544410,2026/01/15,PESSAC,75.55,Linky,36,Collectif,Tempo
+LNK-143884,01/08/2025,PESSAC,29.07,Linky,36,Résidentiel,Base
+LNK-487939,2025-07-06,Périgueux,33.83,Ancien électronique,6,Collectif,Base
+LNK-237353,2026-03-22,Pessac,15.65,Linky,9,Résidentiel,HP/HC
+LNK-131127,2025-09-10,Périgueux,43.53,Ancien électronique,9,Professionnel,Tempo
+LNK-382406,2025-09-20,libourne,46.33,Linky,9,Collectif,HP/HC
+LNK-799992,2026-05-15,dax,15.47,Linky,12,Collectif,HP/HC
+LNK-417758,06/05/2026,agen,19.43,Ancien électronique,12,Collectif,Base
+LNK-730255,28/12/2025,PAU,34.69,Linky,24,Résidentiel,Tempo
+LNK-105506,2025-07-11,pau,32.16,Linky,15,Résidentiel,HP/HC
+,01/13/2025,,abc,,,,
+LNK-687993,2025-11-16,TALENCE,56.78,Linky,,Résidentiel,HP/HC
+LNK-135418,18-10-2025,MONT DE MARSAN,42.29,Linky,-,Résidentiel,Tempo
+LNK-925116,12/04/2026,Bergerac,29.62,Linky,24,Professionnel,Tempo
+LNK-971284,02/11/2025,Pesac,33.32,Linky,12,Collectif,Tempo
+LNK-379714,15/06/2025,Pau,15.27,Linky,N/A,Résidentiel,HP/HC
+LNK-717265,2025-11-04,bergerac,39.52,Ancien mécanique,18,Professionnel,Tempo
+LNK-972068,25/03/2026,pau,49.82,Ancien mécanique,3,Professionnel,Base
+LNK-358237,25/11/2025,Bordeaux,48.32,Linky,36,Résidentiel,Base
+LNK-854701,2026-03-31,Talence,18.7,Linky,36,Résidentiel,Base
+LNK-453784,17/08/2025,LIBOURNE,51.1,Ancien mécanique,36,Résidentiel,Tempo
+LNK-648530,2026/01/21,agen,115.42,Ancien mécanique,-,,Base
+LNK-318525,2026-03-02,BERGERAC,36.29,Linky,15,Collectif,Base
+LNK-550418,2025-12-17,pau,54.11,Ancien mécanique,6,Collectif,Base
+LNK-916091,29/09/2025,LIBOURNE,55.62,Ancien électronique,36,Résidentiel,HP/HC
+LNK-996398,30/03/2026,PESSAC,,Linky,NaN,Résidentiel,HP/HC
+LNK-209200,2026-05-28,dax,55.28,Ancien mécanique,6,,Tempo
+LNK-488885,2025-08-21,dax,0.5,Linky,18,Collectif,Base
+LNK-642047,2025-12-23,TALENCE,56.73,,24,Professionnel,Base
+LNK-913149,2026-01-25,BAYONNE,78.53,Linky,36,Collectif,Base
+LNK-746036,12-05-2026,Pau,NaN,Linky,15,Collectif,Tempo
+LNK-884588,2025-06-24,dax,,Ancien électronique,18,Résidentiel,Tempo
+LNK-378727,2026-02-26, Mérignac,108.13,Linky,12,Collectif,HP/HC
+LNK-851113,2025-07-20,pau,46.57,Linky,12,Professionnel,Base
+LNK-233056,2025-09-14,pau,18.59,Linky,12,Résidentiel,Tempo
+LNK-458865,12-02-2026,agen,,Linky,36,-,Base
+LNK-648815,2025-07-14,Bordeaux,19.18,Linky,15,N/A,Base
+LNK-842557,06-12-2025,DAX,2049.26,Linky,24,Professionnel,HP/HC
+LNK-913024,12/07/2025,Bayonne,6.79,-,18,Collectif,Base
+LNK-289074,2026-01-13,Bayone,65.55,Linky,9,Collectif,HP/HC
+LNK-840532,17/01/2026,Bordeaux,113.95,Linky,9,Professionnel,Tempo
+LNK-441919,2026-03-28,bayonne,40.97,Ancien électronique,18,Collectif,Tempo
+LNK-938077,2025-07-11,libourne,26.05,Linky,6,Résidentiel,HP/HC
+LNK-851470,2026-05-03,DAX,31.08,Linky,12,Résidentiel,HP/HC
+LNK-369804,2026-04-23,Libounre,44.41,Linky,18,Collectif,Tempo
+LNK-479742,2025/12/14,AGEN,81.47,Linky,6,Collectif,Base
+LNK-751834,2025-09-26,Agen,25.38,Linky,36,Professionnel,HP/HC
+LNK-435299,20/01/2026,AGEN,89.03,Ancien mécanique,15,Professionnel,HP/HC
+LNK-727325,2025-08-17,Agen,34.19,Linky,18,Résidentiel,Tempo
+LNK-963760,2026/05/17,Bayonne,33.95,Linky,3,Résidentiel,Base
+LNK-692942,2026-05-10,Mont de Marsan,49.36,Ancien électronique,24,Résidentiel,Base
+LNK-253832,2025-07-28,agen,21.02,Linky,3,Collectif,Base
+LNK-861252,2025/08/26,Dax,31.75,Linky,3,Résidentiel,HP/HC
+LNK-133276,25/10/2025,Bordeaux ,40.1,Ancien mécanique,24,Professionnel,HP/HC
+LNK-638428,04-01-2026,Libourne,104.93,Ancien mécanique,12,Résidentiel,Tempo
+LNK-376477,2025-09-21,AGEN,30.3,Ancien électronique,15,Professionnel,Base
+LNK-601718,2025-09-11,Libounre,30.81,Linky,12,Résidentiel,Tempo
+LNK-833087,2025-10-29,libourne,38.64,Ancien mécanique,36,Professionnel,Tempo
+LNK-790580,31 Aug 2025,MONT DE MARSAN,38.27,Linky,24,Professionnel,Base
+LNK-875952,11/06/2025,pessac,448.79,Ancien électronique,12,Professionnel,Base
+LNK-931016,2025-09-01,dax,44.86,Ancien électronique,12,Professionnel,Tempo
+LNK-710256,2025-06-21,Pau,28.04,Ancien électronique,6,Résidentiel,Base
+LNK-606428,22/06/2025,dax,33.35,Linky,15,Résidentiel,Base
+LNK-506351,2025-09-03,Boradeaux,19.97,Linky,3,,HP/HC
+LNK-435197,02/03/2026,Agen,39.75,Linky,24,Collectif,HP/HC
+LNK-306143,27 Dec 2025,DAX,2414.75,Linky,3,Résidentiel,Base
+LNK-318016,02/10/2025,Mérignac ,44.48,Ancien mécanique,3,Collectif,Tempo
+LNK-580542,2025-07-15,BAYONNE,20.69,N/A,24,Résidentiel,HP/HC
+LNK-521386,2025-06-21,BAYONNE,-,Linky,18,Collectif,Tempo
+LNK-668054,2026-05-21,pessac,14.68,Linky,6,Résidentiel,Tempo
+LNK-767837,26-10-2025,TALENCE,40.1,Linky,9,Collectif,Tempo
+LNK-318525,2026-03-02,BERGERAC,36.29,Linky,15,Collectif,Base
+LNK-189121,2026-04-09,PESSAC,NaN,Linky,15,Résidentiel,Base
+LNK-193665,20/02/2026,Bergerac,76.52,Ancien mécanique,18,Professionnel,Tempo
+LNK-709970,2026/01/07,Libourne,123.29,Ancien mécanique,36,Résidentiel,HP/HC
+LNK-737343,2025-10-27,Mont de Marsan,N/A,Linky,12,Professionnel,HP/HC
+LNK-718722,2026-03-02,Libourne,38.42,Linky,18,Collectif,Base
+LNK-475125,05-05-2026,MONT DE MARSAN,17.14,Ancien électronique,24,Résidentiel,Base
+LNK-251729,30-10-2025,PAU,21.76,Linky,3,Collectif,HP/HC
+LNK-388319,2025-09-14,Pessac,,Ancien mécanique,18,-,Tempo
+LNK-101142,26-08-2025,Pesac,21.97,Ancien électronique,3,Résidentiel,Base
+LNK-118369,2026-01-15,Périgeux,87.54,Linky,3,Collectif,Tempo
+LNK-540888,2026-04-02,bayonne,66.77,Linky,24,Professionnel,HP/HC
+LNK-613742,2026-05-19,pau,26.29,Linky,24,Collectif,HP/HC
+LNK-811451,09 Nov 2025,PAU,38.06,Linky,18,Professionnel,Tempo
+LNK-700534,2025-07-29,Bayonne,0.5,Ancien mécanique,36,Collectif,Base
+LNK-474968,2025-07-18,Talence,22.54,,12,Résidentiel,Base
+LNK-441053,28/11/2025,Pessac,13.77,Linky,24,Résidentiel,Tempo
+LNK-707135,2025-07-19,MONT DE MARSAN,43.1,Linky,36,Résidentiel,Tempo
+LNK-378017,2025-08-16,Libourne,NaN,Linky,12,Professionnel,Base
+LNK-829062,2026-05-11,Bergerac,26.88,Ancien électronique,24,Professionnel,Tempo
+LNK-126146,2026/02/03,pau,81.72,Linky,18,Résidentiel,Base
+LNK-142759,2025-12-17,Bordeaux ,86.9,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-569661,2025-09-10,PERIGUEUX,26.44,Linky,36,Résidentiel,HP/HC
+LNK-824679,2026-05-22,Périgeux,41.26,Linky,6,Professionnel,HP/HC
+LNK-898940,13/12/2025,Pau,103.75,Linky,9,Professionnel,HP/HC
+LNK-535670,29/12/2025,Mont de Marsan,72.11,Linky,,Résidentiel,HP/HC
+LNK-870571,22/05/2026,perigueux,55.52,Linky,24,Professionnel,Base
+LNK-878399,06 Aug 2025,Bergerac,13.9,Linky,12,Collectif,Base
+LNK-224562,02/01/2026,AGEN,90.16,Linky,24,Collectif,Tempo
+LNK-162033,2025-10-08,Agen,28.62,Ancien mécanique,6,Résidentiel,HP/HC
+LNK-593248,2026-03-01,Bordeaux ,,Linky,9,Résidentiel,Base
+LNK-555989,2026-04-03,libourne,24.33,Linky,3,Résidentiel,Base
+LNK-507135,19/06/2025,BERGERAC,40.12,Linky,36,Collectif,HP/HC
+LNK-702466,30 Jun 2025,Agen,48.6,Linky,15,Collectif,Tempo
+LNK-857311,11-06-2025,Bayonne,32.45,Ancien électronique,6,Collectif,Base
+LNK-660118,13/06/2025,dax,31.19,Ancien mécanique,3,Professionnel,HP/HC
+LNK-284888,21/08/2025,PAU,41.63,Linky,24,Professionnel,HP/HC
+LNK-890871,2026-02-22,perigueux,126.92,Linky,9,Résidentiel,Base
+LNK-683021,2025-12-13,MONT DE MARSAN,57.92,Linky,N/A,Résidentiel,Tempo
+LNK-396835,2025-08-13,AGEN,23.32,,15,-,Base
+LNK-976522,24-01-2026,Bordeaux,56.68,Linky,9,Résidentiel,HP/HC
+LNK-279820,28/01/2026,Bergerac,92.01,Linky,6,Professionnel,Base
+LNK-652145,2025-09-17,Bayone,38.01,Ancien mécanique,24,Professionnel,HP/HC
+LNK-563421,2025-06-02,Bergerac,36.93,Linky,6,Collectif,HP/HC
+LNK-921716,03/03/2026,Bordeaux ,50.86,Linky,9,Professionnel,HP/HC
+LNK-717112,2025/12/01,BAYONNE,74.34,Linky,3,Collectif,HP/HC
+LNK-403578,29/07/2025,Mont de Marsan,29.58,Ancien électronique,36,Collectif,HP/HC
+LNK-208691,2025-07-11,Bergerac,23.92,Linky,-,NaN,Tempo
+LNK-662093,09/06/2025,pau,32.19,Linky,3,Collectif,HP/HC
+LNK-982304,13/03/2026,PERIGUEUX,47.63,Linky,3,Résidentiel,Base
+LNK-834887,01/08/2025,BERGERAC,25.46,Linky,-,Collectif,Tempo
+LNK-383091,15/04/2026,agen,33.03,Ancien mécanique,6,Collectif,Tempo
+LNK-115457,05/03/2026,Bergerac,46.32,N/A,15,Professionnel,HP/HC
+LNK-326936,2025/09/01,Libourne,42.87,Linky,24,Collectif,Base
+LNK-457572,21-12-2025,PESSAC,54.11,Linky,9,-,Base
+LNK-372642,06-07-2025,libourne,16.18,Ancien mécanique,12,Résidentiel,Tempo
+LNK-513064,2025/07/05,AGEN,20.66,Linky,15,Résidentiel,Tempo
+LNK-352288,28-03-2026,BAYONNE,29.67,-,3,Résidentiel,HP/HC
+LNK-688291,24-09-2025,PAU,30.47,Linky,12,Résidentiel,HP/HC
+LNK-760049,2025/12/01,Mont-de-Marsan,87.22,Linky,-,Professionnel,Base
+LNK-355537,08-12-2025,Pessac,89.82,,3,Professionnel,HP/HC
+,01/13/2025,TEST_VILLE,abc,,-1,,???
+LNK-410127,2025-10-16,Pesac,37.11,Linky,3,Collectif,HP/HC
+LNK-521730,2025/08/23,bayonne,40.09,Ancien électronique,24,Professionnel,Base
+LNK-629818,27-07-2025,Libounre,24.54,Linky,6,N/A,Tempo
+LNK-543391,23/01/2026,perigueux,62.9,Linky,36,Résidentiel,HP/HC
+LNK-737063,01/10/2025,Bordeaux ,,Linky,36,Professionnel,HP/HC
+LNK-310297,2025-09-07,TALENCE,-,Linky,9,Professionnel,Base
+LNK-667092,09/04/2026,MONT DE MARSAN,36.12,Linky,24,Collectif,HP/HC
+LNK-146999,2025/11/13,TALENCE,39.48,Linky,9,Professionnel,Base
+LNK-684929,05-12-2025,perigueux,1223.19,Linky,36,Collectif,HP/HC
+LNK-665287,2025-08-28,Pau,14.52,Linky,18,Professionnel,Tempo
+LNK-476738,18/08/2025,mont-de-marsan,27.82,Linky,24,Professionnel,Base
+LNK-157854,11-01-2026,Bordeaux,97.0,-,24,Résidentiel,Base
+LNK-715656,2026-02-12,PERIGUEUX,41.63,Linky,,Collectif,HP/HC
+LNK-184076,16-07-2025,Dax,25.45,Ancien mécanique,12,Résidentiel,Tempo
+LNK-148933,05/08/2025,LIBOURNE,5.83,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-220213,21/07/2025,Libourne,7.46,N/A,9,Professionnel,HP/HC
+LNK-104942,2026-01-18,Périgueux,80.42,Ancien mécanique,6,Résidentiel,Tempo
+LNK-624255,2025-06-16,agen,34.63,Linky,9,Collectif,Tempo
+LNK-419082,2026/04/15,AGEN,31.9,Linky,24,Professionnel,HP/HC
+LNK-506777,2026-02-23,Libourne,36.22,Linky,15,Collectif,Tempo
+LNK-937045,25/10/2025,MERIGNAC,18.01,Ancien mécanique,N/A,Professionnel,HP/HC
+LNK-710862,20/04/2026,agen,21.55,Ancien mécanique,24,Professionnel,HP/HC
+LNK-560688,2025/12/29,Périgueux,74.75,Linky,6,Professionnel,Tempo
+LNK-414970,01/05/2026,BORDEAUX,56.03,Linky,24,Collectif,HP/HC
+LNK-987237,09/04/2026,DAX,37.53,Linky,15,Professionnel,HP/HC
+LNK-414933,25/12/2025,bergerac,49.14,Linky,12,Résidentiel,HP/HC
+LNK-511564,2025/09/23,pessac,14.98,Linky,6,Professionnel,HP/HC
+LNK-373336,13/12/2025,bayonne,N/A,Ancien électronique,9,Collectif,Base
+LNK-525642,2026-01-08,Mérignac ,2017.48,Linky,12,Professionnel,HP/HC
+LNK-735604,02 Jul 2025,Libourne,6.93,-,3,Résidentiel,HP/HC
+LNK-605108,2025-10-16,perigueux,27.5,Linky,NaN,NaN,Tempo
+LNK-314125,03-02-2026,agen,96.14,Linky,24,Professionnel,Tempo
+LNK-714015,29/10/2025,perigueux,37.94,Linky,6,Professionnel,Base
+LNK-974132,2025-11-17,BORDEAUX,32.85,Linky,,Professionnel,HP/HC
+LNK-237529,29-10-2025,Mont de Marsan,32.67,Linky,18,Professionnel,Base
+LNK-291154,05-08-2025,talence,11.57,Linky,3,Professionnel,Tempo
+LNK-752788,2025/09/03,TALENCE,14.63,Linky,12,Collectif,Tempo
+LNK-480990,28-12-2025,LIBOURNE,38.71,NaN,24,Collectif,Tempo
+LNK-179995,2026-04-12,libourne,17.54,Linky,9,Résidentiel,HP/HC
+LNK-578376,11/01/2026,PAU,25.94,Ancien mécanique,9,Professionnel,Base
+LNK-916818,2025-10-15,TALENCE,48.25,Linky,9,Professionnel,Base
+LNK-311184,2025/10/18,pau,27.21,Ancien électronique,18,Professionnel,HP/HC
+LNK-699828,26/07/2025,Pesac,32.46,Linky,15,Professionnel,Tempo
+LNK-494691,28/03/2026,talence,34.33,Ancien électronique,36,Collectif,Base
+LNK-329389,2026-04-21,PAU,36.23,Linky,3,Professionnel,HP/HC
+LNK-520770,2025-06-19,Dax,36.79,Linky,3,Professionnel,HP/HC
+LNK-401244,2025-07-18,LIBOURNE,29.73,Linky,9,Professionnel,HP/HC
+LNK-643269,2025-08-18,Mérignac,32.02,Linky,15,Résidentiel,HP/HC
+LNK-185090,29/04/2026,bergerac,10.4,Linky,6,Professionnel,HP/HC
+LNK-824424,28/11/2025,Pessac,42.75,Ancien électronique,24,Professionnel,HP/HC
+LNK-875985,01/06/2025,Talence,27.3,Linky,15,Professionnel,Base
+LNK-288536,2025-10-06,Pesac,687.46,N/A,24,Résidentiel,Tempo
+LNK-254311,01/09/2025,bayonne,17.14,,9,Professionnel,Tempo
+LNK-777423,2026-04-22,Bayone,26.97,Linky,3,Professionnel,Base
+LNK-927094,14/11/2025,pessac,48.38,Linky,9,Professionnel,HP/HC
+LNK-275490,20/10/2025,Périgueux,19.85,Linky,3,Collectif,Tempo
+LNK-192026,2025-12-17,Périgueux,71.28,Linky,36,Résidentiel,Base
+LNK-504375,19/07/2025,PAU,14.27,,6,Collectif,HP/HC
+LNK-898625,2025/11/11,Bordeaux ,26.47,Linky,9,Résidentiel,HP/HC
+LNK-146316,30/01/2026,BAYONNE,1728.49,Ancien mécanique,12,Professionnel,HP/HC
+LNK-870341,2026-03-26,PAU,34.88,Linky,6,Résidentiel,Base
+LNK-759816,27/11/2025,BERGERAC,30.22,Linky,24,Résidentiel,Base
+LNK-757685,2025-11-09,DAX,NaN,Linky,N/A,,Tempo
+LNK-668609,2025-12-26,pau,39.01,Ancien électronique,18,Professionnel,Tempo
+LNK-619900,02-12-2025,BAYONNE,58.07,Linky,15,Collectif,HP/HC
+LNK-131236,2025/11/22,AGEN,32.44,Linky,24,Résidentiel,Base
+LNK-927004,2026-02-19,MERIGNAC,40.91,Linky,24,N/A,Tempo
+LNK-604487,2026-04-29,MERIGNAC,22.69,Ancien mécanique,12,Résidentiel,HP/HC
+LNK-506773,2025/07/19,PAU,626.11,Linky,12,Professionnel,Tempo
+LNK-976203,2026-04-17,Bayone,32.53,Linky,18,Résidentiel,Base
+LNK-837391,25/02/2026,AGEN,27.18,Linky,12,Professionnel,Base
+LNK-397604,2025-09-14,Bordeaux ,32.54,Linky,9,Professionnel,HP/HC
+LNK-170332,2025-12-11,Dax,70.57,Linky,24,Collectif,Tempo
+LNK-972815,22/05/2026,merignac,,Linky,6,Collectif,Tempo
+LNK-509010,19 May 2026,Merrignac,N/A,Linky,24,Résidentiel,Base
+LNK-595616,2025-12-18,pau,56.73,Ancien mécanique,24,Professionnel,HP/HC
+LNK-109287,2025/11/03,dax,42.97,Ancien électronique,36,Résidentiel,Base
+LNK-144512,27/12/2025,talence,61.03,Linky,15,Professionnel,Tempo
+LNK-647770,2026-02-27,DAX,66.1,Linky,3,Résidentiel,Tempo
+LNK-500021,2026-05-22,talence,45.3,Ancien mécanique,12,Collectif,Tempo
+LNK-313701,07/03/2026,MONT DE MARSAN,11.54,Linky,9,Collectif,Tempo
+LNK-397167,08-12-2025,TALENCE,45.73,Linky,3,,HP/HC
+LNK-475130,2025-09-03,Bayone,24.14,Ancien mécanique,-,Professionnel,Base
+LNK-394322,12/12/2025,Périgueux,131.8,Ancien électronique,12,Collectif,Tempo
+LNK-415499,2025-06-20,PERIGUEUX,54.25,Linky,18,Collectif,Tempo
+LNK-682471,2026-01-22,dax,55.61,Linky,24,Professionnel,Tempo
+LNK-544740,16/07/2025,Mont de Marsan,25.77,Linky,12,NaN,Tempo
+LNK-690341,2025-07-22,pau,28.9,Ancien électronique,6,Résidentiel,HP/HC
+LNK-218661,23/03/2026,Pau,34.02,Linky,24,Professionnel,HP/HC
+LNK-375378,2026-05-07,BORDEAUX,63.67,,3,Professionnel,HP/HC
+###,,,,,,,???
+LNK-600149,2025/06/04,DAX,27.25,Linky,12,Professionnel,Base
+LNK-518731,29-01-2026,bergerac,62.43,Linky,24,Professionnel,Base
+LNK-301603,2025-10-05,Libounre,19.13,Ancien électronique,15,Professionnel,Tempo
+LNK-575606,2025/12/13,agen,31.59,,36,Résidentiel,Tempo
+LNK-305597,03-05-2026,perigueux,51.79,Linky,24,Résidentiel,HP/HC
+LNK-267044,16/12/2025,DAX,77.92,Linky,6,Professionnel,Tempo
+LNK-994258,21 Mar 2026,BAYONNE,37.49,Linky,18,Professionnel,Base
+LNK-355073,2026-04-03,Talence,41.12,Linky,15,Résidentiel,Tempo
+LNK-580747,11-12-2025,BERGERAC,62.08,Linky,3,Résidentiel,HP/HC
+LNK-481086,2025-07-12,Mérignac,32.48,NaN,NaN,Résidentiel,Base
+LNK-125239,09-11-2025,PAU,15.49,Ancien mécanique,15,Collectif,Base
+LNK-853258,11-11-2025,pessac,55.94,Linky,6,Professionnel,Base
+LNK-520040,27/06/2025,Périgueux,25.07,Linky,36,Collectif,HP/HC
+LNK-130919,2026/04/29,PESSAC,41.57,Linky,6,Professionnel,Tempo
+LNK-795076,13-02-2026,Dax,69.24,Ancien électronique,18,Professionnel,Base
+LNK-603601,2026-01-25,Périgeux,55.49,Linky,12,Collectif,HP/HC
+LNK-185927,2025-07-18,BERGERAC,14.25,Linky,18,Collectif,Tempo
+LNK-766542,2025-11-03,PERIGUEUX,50.76,Linky,3,Collectif,Base
+LNK-962050,04/07/2025,Pau,30.87,Linky,15,Résidentiel,Base
+LNK-750618,2026-02-18,BERGERAC,95.96,Linky,15,Collectif,Tempo
+LNK-422266,20/07/2025,Agen,36.07,Linky,12,Résidentiel,Base
+LNK-922366,14/09/2025,Périgeux,19.16,Linky,36,Professionnel,Base
+LNK-602593,27/09/2025,PERIGUEUX,30.41,Linky,3,Professionnel,Tempo
+LNK-633816,09/02/2026,Mont-de-Marsan,67.33,Linky,12,Professionnel,Base
+LNK-577456,2026-03-24,MONT DE MARSAN,NaN,Ancien électronique,6,Professionnel,Tempo
+LNK-972872,2025-11-17,pau,49.16,Ancien mécanique,,Résidentiel,Base
+LNK-130416,06/06/2025,Mont de Marsan,23.04,Linky,-,Résidentiel,HP/HC
+LNK-614496,27 Nov 2025,Périgeux,34.36,Linky,18,Professionnel,Tempo
+LNK-481453,01/07/2025,LIBOURNE,934.95,Linky,9,Professionnel,HP/HC
+LNK-614958,11/01/2026,TALENCE,,Linky,12,Résidentiel,Tempo
+LNK-934904,17-03-2026,Dax,51.7,NaN,18,Résidentiel,Tempo
+LNK-430926,06/11/2025,Talence,49.98,N/A,12,Professionnel,HP/HC
+LNK-431573,30-05-2026,merignac,31.82,Ancien mécanique,36,Résidentiel,Tempo
+LNK-685005,09/01/2026,Agen,55.32,Ancien électronique,18,Collectif,HP/HC
+LNK-751031,2026-02-11,talence,88.19,Linky,9,Professionnel,Tempo
+LNK-509718,2025-08-23,DAX,44.3,Ancien mécanique,24,Collectif,Base
+LNK-880679,14/02/2026,AGEN,,Linky,9,Collectif,HP/HC
+LNK-102954,2026-04-30,Boradeaux,49.22,Linky,36,Résidentiel,Base
+LNK-116284,2025-06-14,Bergerac,23.88,Ancien mécanique,18,Professionnel,Base
+LNK-406327,2026/05/24, Mérignac,50.79,Ancien mécanique,6,Résidentiel,Tempo
+LNK-765490,2026-05-03,BERGERAC,35.75,Linky,18,Professionnel,Base
+LNK-997146,13-02-2026,Bayonne,107.81,Ancien mécanique,12,Professionnel,Base
+LNK-975048,2026/05/03,MONT DE MARSAN,,N/A,N/A,Résidentiel,Base
+LNK-949840,2026/02/05,Bergerac,35.18,Linky,6,Professionnel,Base
+LNK-396951,12-05-2026,BERGERAC,43.9,Linky,-,Professionnel,HP/HC
+LNK-140465,2025-12-22,BORDEAUX,N/A,Linky,36,Professionnel,HP/HC
+LNK-606075,2026-02-18,PERIGUEUX,73.16,Linky,36,Résidentiel,HP/HC
+LNK-454861,2026-04-17,Boradeaux,30.73,Linky,36,Résidentiel,HP/HC
+LNK-175310,27/02/2026,PESSAC,2104.41,,24,Professionnel,Base
+LNK-288085,2026/02/07,Libounre,75.26,Ancien électronique,18,Collectif,HP/HC
+LNK-788049,2026-02-22,bergerac,88.72,Linky,3,Résidentiel,Tempo
+LNK-402311,2025-07-19,PESSAC,806.71,Linky,18,Résidentiel,HP/HC
+LNK-643398,19/06/2025,Talence,10.73,Ancien mécanique,9,Résidentiel,Tempo
+LNK-131350,20/06/2025,AGEN,36.56,Linky,6,N/A,Tempo
+LNK-743226,20-05-2026,talence,20.4,Ancien mécanique,6,N/A,HP/HC
+LNK-700896,06/11/2025,BERGERAC,51.42,Ancien mécanique,36,Collectif,Tempo
+###,date?,,,,,,
+LNK-700660,2025/12/18,Merrignac,71.3,Linky,18,Collectif,Base
+LNK-813884,22/05/2026,dax,N/A,Linky,36,Professionnel,HP/HC
+LNK-799061,05 Apr 2026,Périgeux,14.39,Linky,9,Professionnel,Base
+LNK-401769,02/08/2025,mont-de-marsan,7.48,Ancien mécanique,9,Professionnel,Base
+LNK-910143,09-09-2025,DAX,14.51,Ancien électronique,3,Résidentiel,Tempo
+LNK-498339,2025-06-07,Périgeux,48.44,Linky,9,Professionnel,Tempo
+LNK-913537,21 May 2026,Mont de Marsan,32.52,Ancien mécanique,24,Professionnel,Tempo
+LNK-454375,2026-05-14,Périgueux,38.44,Ancien mécanique,-,Professionnel,HP/HC
+LNK-435948,25/10/2025,DAX,50.33,Linky,18,,Base
+LNK-386050,2025-09-11,Talence,46.38,Linky,15,Résidentiel,HP/HC
+LNK-296243,2026-03-08,perigueux,31.41,Ancien électronique,18,Professionnel,Base
+LNK-526539,2026-05-06,Bayonne,37.69,Linky,9,Résidentiel,Base
+LNK-315803,2026-02-21,Bergerac,60.39,Linky,9,-,Tempo
+LNK-305376,13/11/2025,AGEN,38.5,Ancien mécanique,9,Professionnel,Tempo
+LNK-773699,13-02-2026,AGEN,134.31,Linky,36,Résidentiel,Base
+LNK-342143,2025/10/17,Bordeaux,24.66,Linky,3,Professionnel,HP/HC
+LNK-526090,2025-10-21,agen,27.61,Linky,18,Professionnel,HP/HC
+LNK-220351,2026-03-06,TALENCE,44.98,Linky,9,Résidentiel,Base
+LNK-353580,2025-12-25,bordeaux,,Ancien électronique,12,Résidentiel,Base
+LNK-726068,18 Jul 2025,talence,NaN,Ancien mécanique,3,Professionnel,HP/HC
+LNK-397026,2026/04/03,Talence,28.48,Ancien mécanique,6,Collectif,Base
+LNK-248533,27-07-2025,dax,34.06,Linky,24,Collectif,Base
+LNK-668016,2025/09/15,Pau,-,NaN,15,Professionnel,HP/HC
+LNK-252117,2026/04/01,Périgueux,39.79,Linky,24,Professionnel,Base
+LNK-558304,2025-11-15,talence,51.64,Ancien mécanique,12,Professionnel,Base
+LNK-810526,2026-03-07,PAU,24.68,Linky,24,Collectif,HP/HC
+LNK-764909,24-10-2025,Libounre,NaN,Linky,6,Résidentiel,Tempo
+LNK-571831,29/03/2026,BERGERAC,N/A,Linky,3,Professionnel,Tempo
+LNK-936101,2026-03-10,bergerac,,NaN,12,Professionnel,Tempo
+LNK-702656,2025-10-29,Mérignac ,10.27,Linky,12,Professionnel,HP/HC
+LNK-640776,16 Nov 2025,talence,19.41,Linky,24,Professionnel,Tempo
+LNK-920910,2025-08-12,BAYONNE,42.52,Ancien électronique,36,Résidentiel,Base
+LNK-746839,2025-12-14,Talence,53.94,Linky,12,Professionnel,Base
+LNK-948210,2026-05-20,Talence,42.53,Ancien mécanique,36,Professionnel,Base
+LNK-331389,2026-02-10,Périgeux,77.97,Linky,3,Résidentiel,Base
+LNK-914231,2025-06-05,BERGERAC,19.42,Linky,36,,Tempo
+LNK-328994,11/04/2026,Bayone,51.23,Linky,15,Professionnel,Base
+LNK-704664,01-09-2025,bordeaux,53.32,Linky,9,N/A,Base
+LNK-813361,19/10/2025,agen,46.88,Linky,12,Professionnel,HP/HC
+LNK-169187,17 Oct 2025,MERIGNAC,30.48,Linky,6,Collectif,Tempo
+LNK-198657,2025-10-17,merignac,51.56,NaN,6,Professionnel,Base
+LNK-135316,2026-02-27,Bergerac,79.5,Linky,9,Professionnel,Base
+LNK-375581,2025/11/26,Mérignac ,25.16,Ancien électronique,6,Résidentiel,Base
+LNK-719682,2026-03-08,pau,48.25,Linky,6,Professionnel,HP/HC
+LNK-373718,08/10/2025,DAX,48.48,Linky,36,,Tempo
+LNK-297509,16/08/2025,mont-de-marsan,23.45,Ancien électronique,24,Collectif,HP/HC
+LNK-451888,17-06-2025,merignac,26.21,Linky,9,Collectif,Tempo
+LNK-561941,29/01/2026,Mont de Marsan,58.81,Linky,15,Collectif,HP/HC
+LNK-555791,20/10/2025,BORDEAUX,30.22,Linky,36,Collectif,Tempo
+LNK-114778,2026-01-13,bayonne,56.8,Linky,3,Professionnel,Base
+LNK-249380,2025/12/29,bordeaux,80.56,Linky,12,NaN,Tempo
+LNK-663204,20/10/2025,bordeaux,39.61,Linky,24,NaN,Base
+LNK-150083,09-07-2025,Mérignac ,-,Linky,15,Collectif,Tempo
+LNK-655149,01-12-2025,Mérignac ,107.88,Linky,3,Résidentiel,Tempo
+LNK-578987,2026-03-16,Pesac,13.84,N/A,3,Collectif,Base
+LNK-256224,10/03/2026,PAU,23.24,Linky,3,Collectif,HP/HC
+LNK-635441,17-10-2025,Bayone,33.63,Linky,6,,Base
+LNK-848022,14 Jan 2026,Pau,116.03,Ancien mécanique,15,Professionnel,Base
+LNK-708449,2025-07-11,Mérignac,22.48,Linky,15,Résidentiel,HP/HC
+LNK-701788,20-09-2025,Libounre,33.33,Ancien mécanique,15,Résidentiel,Base
+LNK-236543,11/07/2025,PESSAC,21.49,Linky,,Résidentiel,Base
+LNK-200932,23/02/2026,Périgueux,1491.63,Linky,3,Collectif,Tempo
+LNK-508875,2026-01-03,bergerac,110.33,NaN,6,Collectif,Base
+LNK-526090,2025-10-21,agen,27.61,Linky,18,Professionnel,HP/HC
+LNK-447730,2025-06-06,MERIGNAC,8.57,Linky,3,Professionnel,Tempo
+LNK-292913,16/12/2025,mont-de-marsan,54.91,Linky,3,Professionnel,HP/HC
+LNK-663703,01-08-2025,Dax,31.78,Linky,9,Collectif,Tempo
+LNK-367235,2026-01-18,Agen,58.18,Linky,24,Professionnel,Base
+SUPPRIMÉ,32/01/2025,TEST_VILLE,,Inconnu,-1,,???
+LNK-789305,26/03/2026,Bordeaux ,31.22,Linky,15,Professionnel,Base
+LNK-346117,2026-04-23,agen,58.24,Ancien électronique,15,Résidentiel,HP/HC
+LNK-625245,2026/02/14,Bayonne,57.7,Linky,18,Collectif,HP/HC
+LNK-989121,31/01/2026,dax,1095.85,Ancien mécanique,-,Résidentiel,Tempo
+LNK-115040,2025-07-28,Pau,24.31,Linky,15,Professionnel,Base
+LNK-561105,14/05/2026,TALENCE,44.2,Ancien mécanique,3,Professionnel,Base
+LNK-144618,2025-09-26,Boradeaux,51.96,Linky,N/A,,HP/HC
+LNK-820020,2026-01-26,merignac,86.51,,6,Collectif,HP/HC
+LNK-534661,12/03/2026,PAU,36.41,Linky,24,Collectif,Tempo
+LNK-662111,25/04/2026,BERGERAC,23.0,Linky,18,Collectif,Tempo
+LNK-166594,2026-04-12,Dax,27.44,Ancien électronique,9,Professionnel,Base
+LNK-942875,2025-11-28,Mérignac ,26.02,Ancien électronique,12,Professionnel,Base
+LNK-971803,2025-08-25,libourne,14.7,Linky,15,Collectif,Tempo
+LNK-377238,2025-07-30,Merrignac,16.12,Ancien électronique,12,Professionnel,Tempo
+LNK-168110,07-09-2025,Agen,15.61,Linky,15,Collectif,Base
+LNK-499987,2026-04-20,pessac,27.72,Linky,NaN,Résidentiel,Tempo
+LNK-716386,2025/10/04,Libourne,41.02,Linky,15,Résidentiel,Base
+LNK-863336,05-05-2026,Merrignac,42.93,Linky,36,Résidentiel,Base
+LNK-380028,22/05/2026,pau,35.19,Ancien électronique,12,Collectif,HP/HC
+LNK-480632,2025-06-19,TALENCE,33.48,Ancien mécanique,24,Résidentiel,HP/HC
+LNK-578804,2025-10-08,Merrignac,30.94,Linky,12,Professionnel,HP/HC
+LNK-785584,2025/10/10,Bordeaux ,24.91,Linky,15,Résidentiel,Tempo
+LNK-706889,2026-05-26,Périgeux,34.74,Linky,36,Collectif,Base
+LNK-144070,2025-11-28,mont-de-marsan,30.98,Linky,36,Professionnel,HP/HC
+LNK-753557,01/03/2026,Mérignac,56.02,Ancien mécanique,36,Professionnel,Tempo
+LNK-433196,2025-12-13,bergerac,102.86,Linky,3,Résidentiel,HP/HC
+LNK-112940,28/10/2025,Périgeux,45.58,Ancien mécanique,12,Collectif,Tempo
+LNK-785280,2025-11-26,BAYONNE,46.98,Ancien électronique,3,Résidentiel,HP/HC
+LNK-539033,2025-11-16,DAX,28.78,Ancien mécanique,3,Professionnel,Base
+LNK-117497,2026-05-11,Libourne,50.19,Ancien mécanique,36,Collectif,Base
+LNK-729575,2025-11-07,merignac,13.12,Linky,36,Résidentiel,Base
+LNK-382406,2025-09-20,libourne,46.33,Linky,9,Collectif,HP/HC
+LNK-905671,17-11-2025,pau,,Linky,3,Résidentiel,HP/HC
+LNK-423595,05 Jun 2025,Périgueux,33.13,Linky,18,Professionnel,Tempo
+LNK-377238,2025-07-30,Merrignac,16.12,Ancien électronique,12,Professionnel,Tempo
+LNK-804444,10/10/2025,pessac,41.73,Linky,,Professionnel,Tempo
+LNK-799352,18 Apr 2026,AGEN,2141.36,Linky,24,Résidentiel,HP/HC
+LNK-287677,27/05/2026,BERGERAC,15.94,Linky,15,Professionnel,Base
+LNK-180084,2025-10-03,Talence,41.51,Linky,12,Résidentiel,Tempo
+LNK-671598,17/09/2025,BERGERAC,27.35,Ancien électronique,24,,HP/HC
+LNK-154301,13-02-2026,pau,46.89,Linky,,Résidentiel,HP/HC
+LNK-829799,27 Jul 2025,PAU,21.15,Linky,36,-,Tempo
+LNK-503348,2026-01-14,Mérignac ,N/A,Linky,3,Collectif,HP/HC
+LNK-529776,05/11/2025,Pau,26.52,Linky,6,Collectif,Base
+LNK-858464,2026-03-12,BORDEAUX,19.45,Linky,12,Résidentiel,Tempo
+LNK-996915,2025-06-09,BERGERAC,,Linky,24,Résidentiel,Base
+LNK-951739,06-12-2025,talence,3289.85,N/A,3,Résidentiel,Base
+LNK-288627,2026-03-20,Libounre,27.32,Linky,12,Collectif,HP/HC
+LNK-614290,10/11/2025,Bergerac,30.93,Linky,24,Professionnel,HP/HC
+LNK-938095,03/01/2026, Mérignac,40.3,Linky,,Collectif,Tempo
+LNK-549770,15-10-2025,agen,440.61,Linky,N/A,Résidentiel,Base
+LNK-568127,03/04/2026,Dax,1136.79,Linky,3,Résidentiel,Tempo
+LNK-990682,2026-03-14,Dax,15.91,Linky,24,Professionnel,Tempo
+,,,,Inconnu,,,???
+LNK-866224,2026-03-03,Bordeaux ,32.51,Linky,12,,Tempo
+LNK-768460,2026-03-14,pessac,31.81,Ancien électronique,9,Résidentiel,Base
+LNK-429372,12/12/2025,Dax,1213.74,Ancien électronique,24,Professionnel,Tempo
+LNK-452508,05/01/2026,Talence,80.17,Linky,15,Professionnel,HP/HC
+LNK-676289,24-10-2025,Bordeaux,20.21,Ancien mécanique,,Collectif,Base
+LNK-886519,12-08-2025,Bayone,29.82,Linky,24,Professionnel,HP/HC
+LNK-931338,2025-09-26,bergerac,11.79,Ancien mécanique,15,,Base
+LNK-168108,07/09/2025,dax,25.38,Ancien mécanique,6,Collectif,Tempo
+LNK-922157,2026-01-19,BERGERAC,65.31,Linky,12,Professionnel,Base
+LNK-910175,2026-02-03,libourne,91.75,Linky,NaN,,Tempo
+LNK-803787,23/04/2026,Mérignac,41.36,Ancien mécanique,9,Résidentiel,Base
+LNK-864923,2025-08-05,Agen,N/A,Ancien mécanique,12,Résidentiel,HP/HC
+LNK-779855,2026-01-15,Mont-de-Marsan,38.57,Ancien mécanique,18,Collectif,Base
+LNK-913432,04/04/2026,Talence,41.47,Linky,6,Résidentiel,Base
+LNK-429733,04 Jun 2025,agen,41.92,Linky,6,Collectif,HP/HC
+LNK-135843,18/07/2025,Bordeaux ,9.97,Linky,24,Résidentiel,Tempo
+LNK-842011,2026-03-30,pau,6.84,Linky,18,Collectif,Tempo
+LNK-313137,2026/05/20,Mont-de-Marsan,42.11,Linky,12,-,Base
+LNK-909713,2026/02/15,BAYONNE,51.46,Linky,3,Collectif,Tempo
+LNK-420509,26-12-2025,Libourne,70.31,Linky,3,NaN,Tempo
+LNK-884114,2026-01-13,Mont-de-Marsan,71.28,Linky,12,Collectif,HP/HC
+LNK-498222,15-02-2026,BAYONNE,149.72,Linky,6,Professionnel,Base
+LNK-780261,06/03/2026,Bayone,36.37,Linky,15,Résidentiel,Base
+LNK-624385,2025-07-13,talence,30.66,Linky,3,Professionnel,Base
+LNK-114590,19 Jul 2025,dax,29.43,Linky,24,Collectif,Base
+LNK-989633,07/11/2025,Mérignac,1792.23,Ancien mécanique,,Professionnel,Base
+LNK-669902,03/06/2025,PAU,21.24,Linky,3,Résidentiel,Tempo
+LNK-115626,2025-09-03,Mérignac,,Linky,24,Professionnel,Base
+LNK-172965,12-08-2025,Pesac,29.28,Linky,24,Professionnel,HP/HC
+LNK-241800,2026-05-28,BORDEAUX,11.51,Ancien électronique,-,Résidentiel,HP/HC
+LNK-142420,18-10-2025,BERGERAC,-,-,NaN,Professionnel,Tempo
+LNK-300022,2026/01/04,pessac,39.21,Linky,NaN,Professionnel,Base
+LNK-847427,2025-11-08,PERIGUEUX,45.6,,36,Résidentiel,Base
+LNK-244455,26/03/2026,MONT DE MARSAN,51.75,Ancien électronique,24,Collectif,HP/HC
+LNK-576089,2026/02/18,Mérignac ,47.01,Linky,9,Résidentiel,Tempo
+LNK-654735,28-12-2025,Merrignac,54.73,Linky,36,Professionnel,HP/HC
+LNK-488212,2025/12/04,Libounre,83.06,Linky,12,Collectif,Tempo
+LNK-935434,31-07-2025,pau,26.51,Linky,,Professionnel,HP/HC
+LNK-880850,02/06/2025,pau,30.22,Linky,-,Professionnel,Base
+LNK-670511,15-02-2026,Boradeaux,1969.24,Linky,3,Professionnel,Base
+LNK-249642,05/02/2026,merignac,20.74,Linky,15,Professionnel,Base
+LNK-231320,07-01-2026,bergerac,47.47,,18,NaN,HP/HC
+LNK-700521,2026-03-02,BAYONNE,13.43,Linky,6,Collectif,Base
+LNK-208806,2026-01-19,Pau,49.56,Linky,36,Collectif,Tempo
+LNK-623637,17-11-2025,mont-de-marsan,19.58,Ancien électronique,18,Résidentiel,HP/HC
+LNK-451121,30/11/2025,dax,37.75,Linky,,Professionnel,HP/HC
+LNK-312653,13/05/2026,PESSAC,35.87,Linky,NaN,Collectif,Base
+LNK-587112,06/06/2025,DAX,0.5,Ancien électronique,6,Collectif,Base
+LNK-768706,2026/05/08, Mérignac,31.12,-,3,Résidentiel,Tempo
+LNK-481019,02/01/2026,perigueux,NaN,Linky,36,Professionnel,HP/HC
+LNK-570795,2026-04-14,BERGERAC,61.77,Linky,3,Collectif,Base
+LNK-875165,2025-11-16,Mont de Marsan,1096.37,Linky,15,Résidentiel,Base
+LNK-882033,2025-11-21,BERGERAC,35.87,Linky,12,Professionnel,HP/HC
+LNK-501393,2025-12-16,Libourne,41.12,Linky,36,Résidentiel,HP/HC
+LNK-623285,2026-02-21,MONT DE MARSAN,75.04,Linky,36,Résidentiel,Tempo
+LNK-873276,2025-06-09,agen,24.35,Ancien électronique,9,Collectif,Tempo
+LNK-426825,2025-08-25,Pesac,27.4,Linky,3,Collectif,Base
+LNK-558155,14/04/2026,Périgueux,24.33,Ancien mécanique,18,,Tempo
+LNK-637559,2025/12/22,PAU,63.37,Ancien mécanique,15,Professionnel,Base
+LNK-976561,24/10/2025,Bordeaux ,466.77,Linky,6,Collectif,Base
+LNK-145240,05/08/2025,MERIGNAC,14.12,Linky,9,Résidentiel,Base
+LNK-547308,14/10/2025,Merrignac,33.16,Linky,18,Résidentiel,HP/HC
+LNK-351338,2025-08-20,Mont-de-Marsan,24.57,Ancien mécanique,12,,HP/HC
+LNK-705355,14-03-2026,agen,35.8,Linky,3,Collectif,HP/HC
+LNK-116730,2026/04/15,DAX,28.65,Linky,,Collectif,Base
+LNK-266521,2026/03/30,bordeaux,42.15,Linky,6,Collectif,Base
+LNK-677279,2025-08-10,Bordeaux,21.61,Ancien électronique,9,Résidentiel,Tempo
+LNK-127147,2025-10-11,BERGERAC,NaN,Ancien électronique,15,Résidentiel,Base
+LNK-216211,2025-08-20,Périgueux,17.78,Linky,9,Collectif,Tempo
+LNK-122232,15/08/2025,BORDEAUX,N/A,Linky,15,Professionnel,HP/HC
+LNK-356773,2025-12-26,libourne,129.25,Ancien mécanique,N/A,Résidentiel,HP/HC
+LNK-963508,24/01/2026,libourne,49.53,Linky,18,Professionnel,Tempo
+LNK-107222,2026-05-31,Libounre,55.04,Linky,24,Professionnel,HP/HC
+LNK-786727,2026/03/08,AGEN,15.22,Ancien électronique,36,Résidentiel,HP/HC
+LNK-775282,2025-11-05,BERGERAC,50.12,Linky,36,Professionnel,Tempo
+LNK-104236,2025/10/09,Boradeaux,28.85,Linky,12,Collectif,Tempo
+LNK-818791,17-11-2025,talence,43.55,Linky,3,Professionnel,HP/HC
+LNK-910208,2025-12-30,bordeaux,55.93,Ancien mécanique,36,Résidentiel,HP/HC
+LNK-349338,14/08/2025,PERIGUEUX,37.09,Linky,18,Professionnel,Tempo
+LNK-215552,2025-11-17,Dax,44.72,Ancien électronique,12,Collectif,HP/HC
+LNK-827659,18-08-2025,TALENCE,34.37,Linky,24,Résidentiel,Base
+LNK-869194,2026-02-10,Pau,104.86,Ancien mécanique,3,N/A,Base
+LNK-884746,2025-06-30,PERIGUEUX,28.44,Linky,9,Résidentiel,Tempo
+LNK-630669,2026-01-05,dax,71.89,Ancien mécanique,3,Professionnel,Tempo
+LNK-691690,18/09/2025,PAU,54.46,Linky,3,Résidentiel,Tempo
+LNK-285923,12 Mar 2026,Talence,45.79,Ancien électronique,24,Collectif,Base
+LNK-109717,31/10/2025,Libourne,61.76,Ancien électronique,36,Résidentiel,Tempo
+LNK-275496,10 Oct 2025,pessac,30.97,Linky,15,Résidentiel,Base
+LNK-709773,02-03-2026,bergerac,-,Linky,15,Professionnel,HP/HC
+LNK-589097,19 Jun 2025,Pau,32.78,Linky,3,,Base
+LNK-213349,2026-03-24,pessac,28.15,Linky,12,Résidentiel,Tempo
+LNK-401926,04/10/2025,pau,16.0,Linky,15,Professionnel,Base
+LNK-176319,05-09-2025,Dax,19.74,Linky,18,Professionnel,Base
+LNK-226672,2025-09-27,BERGERAC,30.4,Linky,24,Résidentiel,HP/HC
+LNK-870396,08/01/2026,Mont-de-Marsan,47.27,N/A,12,Collectif,Tempo
+LNK-904711,15/04/2026,bergerac,33.27,Ancien mécanique,15,Résidentiel,Base
+LNK-424065,29/08/2025,pau,28.2,Linky,12,Résidentiel,HP/HC
+LNK-600646,2025/11/13,PESSAC,46.79,N/A,18,,Tempo
+LNK-979725,2026-04-19,Libounre,34.68,Linky,15,Professionnel,Base
+LNK-918946,29/09/2025,Pessac,8.65,Linky,9,Résidentiel,HP/HC
+LNK-771088,19/05/2026,BERGERAC,25.78,Linky,3,Professionnel,HP/HC
+LNK-458388,19/12/2025,Talence,115.49,Ancien électronique,12,Professionnel,Base
+LNK-968941,19/09/2025,pau,35.01,Linky,18,Résidentiel,Tempo
+LNK-561999,23-01-2026,agen,112.56,Linky,9,Résidentiel,Tempo
+LNK-994889,2025/12/02,bordeaux,45.92,Linky,36,Résidentiel,HP/HC
+LNK-727320,26/07/2025,Bergerac,40.99,Linky,3,Résidentiel,Base
+LNK-829019,2025-06-07,pau,NaN,Linky,9,Collectif,Base
+LNK-883460,13 Mar 2026,perigueux,58.26,Linky,18,Résidentiel,Tempo
+LNK-382323,2026-01-28,PAU,82.89,Ancien mécanique,15,Professionnel,Tempo
+LNK-226169,2025-12-28,Mérignac ,30.19,Ancien électronique,18,NaN,HP/HC
+LNK-330120,2025-09-10,Talence,30.59,NaN,24,Professionnel,HP/HC
+LNK-868332,2026/02/04,bordeaux,64.54,Ancien électronique,6,Résidentiel,HP/HC
+LNK-715914,13/03/2026,Pau,33.8,Linky,12,Résidentiel,Base
+LNK-106319,25-11-2025,TALENCE,34.66,Ancien électronique,9,Professionnel,Base
+LNK-939609,16/06/2025,perigueux,41.13,Linky,24,Résidentiel,Tempo
+LNK-170813,2025-06-08, Mérignac,19.27,Ancien mécanique,15,Collectif,Tempo
+LNK-910377,2025-07-22,Bordeaux,31.02,Ancien mécanique,18,,Base
+LNK-831531,27/02/2026,Périgueux,50.14,Ancien mécanique,18,Collectif,Tempo
+LNK-136518,12 Oct 2025,AGEN,8.38,Linky,6,Professionnel,Base
+LNK-210060,19-04-2026,Merrignac,35.4,Linky,-,Collectif,Tempo
+LNK-160045,17-04-2026,libourne,57.35,Linky,15,Résidentiel,HP/HC
+LNK-194191,03/02/2026,mont-de-marsan,,Linky,24,N/A,HP/HC
+LNK-737347,2025-09-05,bergerac,43.1,Ancien électronique,,Collectif,Tempo
+LNK-151185,17/04/2026,Boradeaux,474.39,Linky,18,Professionnel,HP/HC
+LNK-696850,13-10-2025,Périgueux,33.18,Linky,36,Professionnel,HP/HC
+LNK-196118,2025/11/30,AGEN,36.39,Linky,-,NaN,Tempo
+LNK-391476,19/01/2026,Bordeaux ,51.69,Linky,15,Collectif,Tempo
+LNK-862760,2025/07/09,Libourne,21.98,Ancien mécanique,24,Collectif,Base
+LNK-254518,2025-07-22,Talence,33.56,Linky,24,Collectif,HP/HC
+LNK-596925,25/11/2025,BAYONNE,62.27,Linky,12,Résidentiel,Base
+LNK-882371,10/05/2026,libourne,26.41,Linky,9,Collectif,Base
+LNK-321314,2025-08-15,BAYONNE,34.25,Linky,24,Collectif,Tempo
+LNK-681868,25/08/2025,Agen,30.61,Linky,3,Professionnel,Base
+LNK-392193,02/07/2025,Mérignac,44.15,Ancien mécanique,6,,HP/HC
+LNK-688153,2025-06-05,Mont de Marsan,835.2,Linky,24,Résidentiel,Base
+LNK-364650,08-04-2026,MERIGNAC,48.36,Ancien électronique,15,Professionnel,HP/HC
+LNK-225453,23-09-2025,bergerac,1105.86,Linky,36,Collectif,Tempo
+LNK-178471,28/10/2025,PAU,53.42,Ancien électronique,12,Collectif,HP/HC
+LNK-844984,2025-10-08,Bayone,40.46,Linky,36,Résidentiel,Tempo
+LNK-196931,2026-01-06,Pessac,59.25,Linky,24,Professionnel,HP/HC
+LNK-591269,2026/02/25,agen,68.57,Ancien mécanique,18,Résidentiel,Tempo
+LNK-936587,14-12-2025,Libounre,81.88,Linky,18,Collectif,HP/HC
+LNK-354276,16-09-2025,Bayone,NaN,Linky,9,Professionnel,Tempo
+LNK-836038,2026/03/09,Périgeux,36.0,Ancien mécanique,6,Collectif,HP/HC
+LNK-580542,2025-07-15,BAYONNE,20.69,N/A,24,Résidentiel,HP/HC
+LNK-297045,2026-02-05,PAU,79.32,Ancien mécanique,15,Collectif,HP/HC
+LNK-293134,2025-06-24,BERGERAC,25.92,Linky,36,Résidentiel,HP/HC
+LNK-472253,25/08/2025,agen,26.57,Linky,24,Professionnel,HP/HC
+LNK-368862,30-12-2025,Périgeux,116.49,Ancien électronique,6,Professionnel,Tempo
+LNK-595727,04/12/2025,AGEN,103.94,Ancien mécanique,24,Collectif,Tempo
+LNK-533377,17-11-2025,Mérignac,1652.57,Ancien électronique,24,Collectif,HP/HC
+LNK-118276,17/03/2026,Talence,48.36,Ancien électronique,18,Professionnel,HP/HC
+LNK-104913,2025/11/23,BERGERAC,30.94,,6,Collectif,Tempo
+LNK-235134,17-11-2025,BERGERAC,41.06,Linky,3,Résidentiel,HP/HC
+LNK-799061,05 Apr 2026,Périgeux,14.39,Linky,9,Professionnel,Base
+LNK-943135,16/11/2025,DAX,35.47,Ancien mécanique,9,Professionnel,HP/HC
+LNK-650912,22 Mar 2026,perigueux,31.16,Linky,36,Professionnel,Base
+LNK-157287,16/10/2025,BERGERAC,1069.06,Linky,9,Collectif,Base
+LNK-167540,2026-01-25,PAU,105.76,Linky,18,Résidentiel,Base
+LNK-311802,2025-08-21,Agen,25.51,Linky,,Collectif,Base
+LNK-685431,27-03-2026,TALENCE,32.31,Linky,36,Professionnel,Base
+LNK-904040,2025-06-17,Bayonne,15.5,Linky,18,Professionnel,Base
+LNK-919613,26-09-2025,TALENCE,20.0,Linky,18,Résidentiel,Tempo
+LNK-733355,2025-08-24,bordeaux,19.82,Linky,12,Collectif,Tempo
+LNK-326636,2025-11-26,Pesac,41.54,Linky,18,Résidentiel,HP/HC
+LNK-586903,2025/08/18,Talence,21.99,Linky,15,N/A,Base
+LNK-424065,29/08/2025,pau,28.2,Linky,12,Résidentiel,HP/HC
+LNK-333752,13/06/2025,LIBOURNE,31.96,Linky,15,Professionnel,Tempo
+LNK-954008,25/04/2026,PESSAC,43.32,Linky,3,Résidentiel,Base
+LNK-718069,18 Mar 2026,agen,26.55,Ancien électronique,12,Collectif,HP/HC
+LNK-507765,17-06-2025,bordeaux,N/A,Linky,NaN,Professionnel,HP/HC
+LNK-647045,2025-10-15,Agen,28.45,Linky,15,Professionnel,HP/HC
+LNK-321487,12/07/2025,talence,32.47,Linky,18,Collectif,Tempo
+LNK-102650,15/01/2026,Libounre,NaN,Linky,-,Collectif,Tempo
+LNK-312460,2025/11/24,PERIGUEUX,23.87,Linky,6,Professionnel,Base
+LNK-810860,2026-01-14,mont-de-marsan,35.37,Ancien électronique,36,Collectif,Tempo
+LNK-355709,24/01/2026,Libounre,8.73,Linky,18,Résidentiel,HP/HC
+LNK-988578,2025-10-06,MERIGNAC,1363.84,Linky,36,Résidentiel,Base
+LNK-411345,09/02/2026,PESSAC,2064.19,Linky,18,Résidentiel,HP/HC
+LNK-222456,16/12/2025,Bordeaux,76.05,Ancien mécanique,N/A,Résidentiel,Base
+LNK-188642,15 Jul 2025,BORDEAUX,,Linky,NaN,Collectif,Tempo
+LNK-557616,19/03/2026,PAU,NaN,Linky,12,Résidentiel,Base
+LNK-625814,01/06/2025,perigueux,28.0,Linky,12,Professionnel,HP/HC
+LNK-890042,22-02-2026,dax,65.87,Ancien électronique,9,Collectif,Base
+LNK-319084,2026-05-09,dax,24.34,Linky,12,Résidentiel,HP/HC
+LNK-593171,2025-12-27,Talence,1447.23,Linky,18,Collectif,HP/HC
+LNK-860294,12 Mar 2026,BORDEAUX,40.96,Ancien mécanique,18,Collectif,HP/HC
+LNK-469899,2025-10-24,dax,N/A,Ancien mécanique,18,Collectif,Tempo
+LNK-551574,2025-08-29,pau,20.34,Linky,N/A,Collectif,Base
+LNK-328856,2026-01-26,TALENCE,80.05,Linky,36,Résidentiel,HP/HC
+LNK-865979,2025-08-05,PESSAC,18.12,Linky,12,Professionnel,HP/HC
+LNK-772572,2025-08-17,PESSAC,27.81,Linky,18,Résidentiel,HP/HC
+LNK-150350,10 Sep 2025,bergerac,881.8,Ancien mécanique,12,Résidentiel,HP/HC
+LNK-724756,2025-12-04,PERIGUEUX,76.16,Linky,9,Professionnel,HP/HC
+LNK-440310,29-12-2025,Pessac,95.93,Linky,18,Collectif,Tempo
+LNK-596162,2025-11-29,Talence,29.85,Ancien électronique,15,Professionnel,Tempo
+LNK-959834,2025-08-10,Agen,16.06,Linky,3,Professionnel,Tempo
+LNK-368109,2025-11-24,bergerac,61.51,NaN,3,Professionnel,HP/HC
+LNK-267570,30/11/2025,Bergerac,35.73,Linky,3,Collectif,Tempo
+LNK-402575,2026/03/05,Dax,31.31,Linky,3,Professionnel,Base
+LNK-556943,2025-08-24,libourne,35.62,Linky,N/A,Résidentiel,Base
+LNK-875232,01/11/2025,bergerac,48.59,Linky,36,Collectif,Tempo
+LNK-328472,26/02/2026,Dax,33.18,Linky,15,N/A,Tempo
+LNK-170635,2025/08/10,Mérignac,1461.34,Linky,15,Collectif,HP/HC
+LNK-625986,20 Feb 2026,MONT DE MARSAN,46.19,Ancien mécanique,36,NaN,HP/HC
+LNK-464671,2026-01-03,Boradeaux,63.8,Linky,12,Résidentiel,Tempo
+LNK-821819,2025-09-11,Bordeaux,33.33,Ancien électronique,9,Professionnel,Base
+LNK-905962,03 Jul 2025,BERGERAC,27.02,Linky,3,Collectif,Base
+LNK-467355,2025-11-01,MONT DE MARSAN,39.12,Ancien mécanique,12,Résidentiel,HP/HC
+LNK-819400,2026/02/13,Pesac,84.78,Linky,15,Professionnel,Tempo
+LNK-391897,2026-01-19,Pau,49.27,Linky,N/A,Collectif,Base
+LNK-177775,02/10/2025,dax,30.05,Linky,6,Professionnel,HP/HC
+LNK-541996,2026-02-11,MERIGNAC,74.27,Linky,,Professionnel,HP/HC
+LNK-709594,30-08-2025,talence,34.75,Linky,9,Professionnel,Base
+LNK-673131,2025-07-07,bergerac,18.46,Linky,12,Collectif,HP/HC
+LNK-894036,2025-06-15,LIBOURNE,29.94,Ancien mécanique,3,Résidentiel,Tempo
+LNK-242799,2026/01/05,Bayone,24.49,Linky,9,Collectif,HP/HC
+LNK-880523,2025-07-16,PERIGUEUX,45.76,Linky,36,Collectif,Base
+LNK-433025,14-08-2025,BORDEAUX,22.91,Linky,24,Professionnel,HP/HC
+LNK-853250,25-12-2025,dax,45.78,Ancien mécanique,12,Résidentiel,Tempo
+LNK-210766,16-03-2026,Dax,29.73,Ancien électronique,18,N/A,HP/HC
+LNK-106619,04/02/2026,BORDEAUX,NaN,Linky,9,Résidentiel,Tempo
+LNK-838568,24/10/2025,LIBOURNE,,Linky,18,Collectif,HP/HC
+LNK-608515,27/12/2025,AGEN,35.17,Linky,36,Professionnel,Tempo
+LNK-956397,2026-02-05,LIBOURNE,63.45,,36,Résidentiel,Tempo
+LNK-133643,30 Jun 2025,Pau,,Linky,-,Collectif,Tempo
+LNK-549210,19-11-2025,libourne,23.09,Linky,3,Résidentiel,HP/HC
+LNK-866151,09 Dec 2025,BAYONNE,66.32,Linky,3,Collectif,Base
+LNK-642717,2026-01-18,Périgeux,,Linky,6,,Tempo
+LNK-444528,2025-06-01,Bayonne,480.0,Ancien électronique,,Professionnel,Tempo
+LNK-848190,2026/04/25,Pessac,44.54,Ancien électronique,12,Résidentiel,Base
+LNK-359178,28/06/2025,pessac,25.45,Linky,6,Professionnel,Tempo
+LNK-187203,15/11/2025,Bordeaux,15.0,Linky,15,Collectif,Tempo
+LNK-769944,20-01-2026,Mont-de-Marsan,54.78,Ancien mécanique,36,Professionnel,HP/HC
+LNK-220306,01/11/2025,Bordeaux ,44.27,Ancien électronique,15,Résidentiel,Tempo
+LNK-318937,2025-10-07,Boradeaux,45.94,Linky,6,Résidentiel,HP/HC
+LNK-544909,09/03/2026,TALENCE,24.25,Linky,3,Résidentiel,HP/HC
+LNK-901995,10/07/2025,bergerac,11.77,Linky,3,Résidentiel,HP/HC
+LNK-648285,2025-06-15,Libourne,N/A,Ancien électronique,24,Professionnel,Tempo
+LNK-282112,31/03/2026,Pessac,37.28,Linky,36,Professionnel,Base
+LNK-286255,2025-12-22,Pau,58.65,Linky,9,Collectif,Base
+LNK-807334,28-12-2025,perigueux,33.54,Linky,6,Résidentiel,Tempo
+LNK-380028,22/05/2026,pau,35.19,Ancien électronique,12,Collectif,HP/HC
+LNK-414662,2025-07-17,Talence,35.63,NaN,12,Collectif,HP/HC
+LNK-455340,2026-03-17,agen,32.08,Linky,6,Résidentiel,HP/HC
+LNK-804655,2026/05/18,Bergerac,20.0,Ancien mécanique,18,Collectif,HP/HC
+LNK-841666,18/08/2025,AGEN,21.68,Linky,36,Professionnel,HP/HC
+LNK-273989,22/11/2025,Dax,25.43,Linky,18,Collectif,Tempo
+LNK-923861,2026-02-27,Mérignac ,70.3,Linky,12,Collectif,HP/HC
+LNK-685606,08/03/2026,PESSAC,33.83,Linky,36,Résidentiel,HP/HC
+LNK-534572,19/04/2026,Bordeaux ,32.67,Linky,3,Résidentiel,HP/HC
+LNK-935457,19/05/2026,DAX,27.27,Ancien électronique,12,Collectif,Base
+LNK-745594,27/12/2025,Mérignac ,66.06,Linky,36,Résidentiel,Tempo
+LNK-502834,29-08-2025,Libourne,15.7,Linky,12,Résidentiel,Base
+LNK-336176,03/09/2025,Libourne,42.65,Ancien mécanique,3,Professionnel,Base
+LNK-430365,2025-09-09,AGEN,36.4,Ancien mécanique,,Collectif,HP/HC
+LNK-860636,2025-07-11,bergerac,21.1,Linky,NaN,Collectif,HP/HC
+LNK-855608,11/02/2026,Dax,703.56,N/A,9,Résidentiel,Tempo
+LNK-325582,2026-03-03,Dax,17.64,Linky,15,Collectif,Tempo
+LNK-300845,19-09-2025,MONT DE MARSAN,32.35,Linky,-,Résidentiel,HP/HC
+LNK-418801,28-10-2025,bayonne,22.15,Linky,18,Collectif,HP/HC
+LNK-680020,2026-05-19,merignac,15.96,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-965837,2025/06/19,agen,932.84,Linky,6,Résidentiel,HP/HC
+LNK-130310,26/12/2025,Bordeaux ,4934.77,Linky,6,Résidentiel,Tempo
+LNK-346636,07/12/2025,Bayonne,88.23,Linky,-,Résidentiel,Base
+LNK-168744,08/01/2026,PESSAC,100.95,Ancien mécanique,12,Résidentiel,Base
+LNK-433325,2026-04-29,Bordeaux ,1257.21,Linky,6,Professionnel,Tempo
+LNK-970847,01-06-2025,Périgeux,33.68,Ancien électronique,18,Professionnel,HP/HC
+LNK-883661,2026-01-03,MERIGNAC,67.59,Linky,24,Collectif,Tempo
+LNK-483943,2026-04-26,dax,45.89,Ancien mécanique,6,Résidentiel,Base
+LNK-835325,2025-08-26,TALENCE,30.55,Linky,18,Résidentiel,Tempo
+LNK-441993,23/09/2025,pessac,13.98,Linky,3,N/A,Tempo
+LNK-187203,15/11/2025,Bordeaux,15.0,Linky,15,Collectif,Tempo
+LNK-813745,2026/03/14,bayonne,47.67,Linky,18,Professionnel,HP/HC
+LNK-628370,05/03/2026,Agen,32.39,Linky,24,Collectif,Tempo
+LNK-260183,2025-09-29,Mérignac ,30.3,Linky,,Résidentiel,HP/HC
+LNK-903966,26-08-2025,Agen,23.32,N/A,12,Collectif,Tempo
+LNK-205242,12/07/2025,Talence,29.3,Ancien électronique,24,Résidentiel,Tempo
+LNK-849591,2025-12-15,AGEN,,Linky,24,Résidentiel,HP/HC
+LNK-434537,05/08/2025,LIBOURNE,,Linky,6,Résidentiel,Base
+LNK-460212,11/06/2025,pessac,15.39,Linky,18,Résidentiel,Tempo
+LNK-660453,2025-12-15,Bergerac,13.76,Linky,-,Résidentiel,Base
+LNK-302299,27/05/2026,Agen,58.3,,36,Résidentiel,Tempo
+LNK-660892,29/05/2026,TALENCE,29.04,Ancien mécanique,15,Professionnel,HP/HC
+LNK-899918,2026/02/07,bayonne,75.73,Linky,18,Collectif,Tempo
+LNK-463519,24/10/2025,bordeaux,38.77,Linky,15,Collectif,Base
+LNK-185103,2026-01-31,PERIGUEUX,64.11,Linky,9,Collectif,Tempo
+LNK-130181,31/01/2026,BERGERAC,105.29,Ancien mécanique,9,Professionnel,Base
+LNK-386578,2026-04-03,Mérignac ,33.07,Ancien électronique,12,,Tempo
+LNK-884330,22/08/2025,PERIGUEUX,,Ancien électronique,3,Professionnel,Tempo
+LNK-114768,20-11-2025,LIBOURNE,56.38,Ancien mécanique,9,Collectif,Tempo
+LNK-527442,2025-10-31,mont-de-marsan,51.02,Linky,9,Professionnel,Tempo
+LNK-960365,17/02/2026,agen,88.93,Ancien électronique,24,Professionnel,Base
+LNK-511003,27 Feb 2026,Dax,83.46,Linky,6,Professionnel,HP/HC
+LNK-256338,2025-06-11,Bayonne,401.03,Linky,15,Collectif,HP/HC
+LNK-335445,2025-06-15,bordeaux,16.03,Linky,9,Résidentiel,Base
+LNK-191549,2025-07-12,TALENCE,29.96,Linky,9,Professionnel,Base
+LNK-574239,23/09/2025,Périgueux,55.36,Linky,6,Collectif,HP/HC
+LNK-802821,2025-12-20,bergerac,,Linky,,Résidentiel,Tempo
+LNK-904812,23-03-2026,agen,18.78,Ancien électronique,18,Collectif,Tempo
+LNK-742039,2026-04-08,Bordeaux ,34.43,Linky,9,Résidentiel,Base
+LNK-955076,2025-08-23,DAX,19.92,Linky,3,Résidentiel,Base
+LNK-567432,2025-12-09,MONT DE MARSAN,74.49,Linky,6,Professionnel,HP/HC
+LNK-133104,2026/03/21,PESSAC,29.61,Linky,18,Professionnel,Base
+LNK-838364,14/01/2026,perigueux,3396.02,Linky,12,,HP/HC
+LNK-447270,13 May 2026,Mont-de-Marsan,22.32,Ancien mécanique,3,Collectif,Base
+LNK-472752,2026-01-14,Merrignac,80.65,Linky,24,Résidentiel,Base
+LNK-299193,18/05/2026,mont-de-marsan,31.46,Linky,9,Résidentiel,Tempo
+LNK-216775,2026-05-17,Périgueux,32.76,Ancien mécanique,18,Professionnel,Base
+LNK-459462,25/11/2025,Mérignac,42.15,Linky,9,Collectif,Tempo
+LNK-710852,04 Sep 2025,dax,28.56,Linky,9,Résidentiel,Tempo
+LNK-561457,2026/05/19,AGEN,2.77,Linky,9,Professionnel,Tempo
+LNK-673429,2025-12-30,PAU,40.82,Linky,9,Collectif,Base
+LNK-156023,2026-02-01,bergerac,44.28,Linky,,Professionnel,Tempo
+LNK-843449,2025-11-14,Talence,20.18,Linky,24,N/A,Tempo
+LNK-309795,30/12/2025,bayonne,58.11,Linky,9,Collectif,HP/HC
+LNK-851728,2026/03/02,PESSAC,12.41,-,12,Résidentiel,Base
+LNK-513391,18 Jan 2026,Agen,25.95,-,24,Résidentiel,Base
+LNK-659730,2026/02/08,Agen,69.52,Linky,24,Résidentiel,Tempo
+LNK-571727,2026-05-10,Libourne,43.1,Linky,N/A,-,Base
+LNK-758784,2025-09-08,Pessac,45.41,Linky,18,Collectif,HP/HC
+LNK-531869,21-05-2026,BORDEAUX,47.42,Linky,15,Collectif,HP/HC
+LNK-683051,2026-02-18,agen,-,Linky,24,Collectif,Tempo
+LNK-752944,2026-04-27,Bordeaux ,34.2,Linky,18,Professionnel,Base
+LNK-469124,20/09/2025,Bayone,26.45,Linky,18,Collectif,Tempo
+LNK-587686,23-10-2025,Bergerac,46.21,Linky,36,Résidentiel,HP/HC
+LNK-262595,22/12/2025,bayonne,44.82,Ancien mécanique,9,Professionnel,Tempo
+LNK-108657,06/10/2025,pau,40.7,Linky,12,NaN,Tempo
+LNK-514461,2025-09-04,PESSAC,2007.7,Linky,24,NaN,HP/HC
+LNK-489862,01/06/2025,Boradeaux,37.93,Linky,N/A,Professionnel,Base
+LNK-228244,2025-06-05,pessac,33.79,Ancien électronique,6,Professionnel,HP/HC
+LNK-894758,24-03-2026,pessac,31.28,Linky,24,Collectif,HP/HC
+LNK-846087,23 May 2026,merignac,38.58,Linky,12,Collectif,Tempo
+LNK-997097,2025-08-20,talence,16.38,Linky,9,Résidentiel,HP/HC
+LNK-414870,15/02/2026,bordeaux,65.32,Linky,3,Résidentiel,Base
+LNK-394475,24/01/2026,Libounre,72.72,Ancien mécanique,18,Professionnel,HP/HC
+LNK-164100,2026-05-29,dax,47.2,-,12,Résidentiel,HP/HC
+LNK-990361,18/01/2026,TALENCE,61.13,Linky,24,N/A,Tempo
+LNK-403627,26-04-2026,Bergerac,16.97,Linky,,Résidentiel,Tempo
+LNK-829630,16/09/2025,BAYONNE,39.58,Ancien mécanique,6,Professionnel,Tempo
+LNK-484531,21 Apr 2026,Bergerac,26.41,Ancien électronique,24,Résidentiel,Tempo
+LNK-893202,2026-03-29,Périgeux,46.01,,36,Collectif,Base
+LNK-863986,29/09/2025,Libounre,N/A,Linky,3,Collectif,Tempo
+LNK-149439,17/06/2025,perigueux,18.29,Linky,9,Résidentiel,Base
+LNK-975365,2026-01-29,MERIGNAC,56.06,Linky,12,Résidentiel,Tempo
+LNK-938772,02-11-2025,BORDEAUX,28.79,Linky,18,Professionnel,Base
+LNK-247852,2025-07-20,AGEN,27.77,,12,Résidentiel,HP/HC
+LNK-257538,2025-09-04,LIBOURNE,17.28,Linky,18,Collectif,Base
+LNK-636854,14/04/2026,Bergerac,50.3,Linky,24,Résidentiel,Base
+LNK-274740,2025-09-04,Agen,5.49,Linky,3,N/A,HP/HC
+LNK-134156,2025-10-22,talence,35.49,Linky,12,,Base
+LNK-224269,23-09-2025,AGEN,43.71,Linky,36,Professionnel,Base
+LNK-309385,2026-05-17,MERIGNAC,36.14,Linky,9,Professionnel,Base
+LNK-845502,09 Feb 2026,BERGERAC,48.31,Linky,18,Professionnel,Base
+LNK-415076,13-01-2026,Talence,91.08,Linky,6,Résidentiel,HP/HC
+LNK-113595,2025-10-07,Bayonne,20.16,Ancien électronique,36,Résidentiel,Tempo
+LNK-603671,2025-10-03,mont-de-marsan,36.87,Linky,N/A,Professionnel,HP/HC
+LNK-585188,25/03/2026,Bayone,40.39,Ancien électronique,36,Collectif,Tempo
+LNK-102600,31-08-2025,bayonne,26.78,Ancien électronique,15,Professionnel,Tempo
+LNK-744652,08 Aug 2025,dax,26.17,Linky,12,,HP/HC
+LNK-372151,20-04-2026,Périgueux,11.7,N/A,6,Collectif,Base
+LNK-294589,17-07-2025,Mont-de-Marsan,N/A,Linky,12,Résidentiel,Tempo
+LNK-976303,15/12/2025,PAU,67.13,,9,Résidentiel,Base
+LNK-501078,01/12/2025,Bayonne,106.94,Linky,18,Professionnel,HP/HC
+LNK-481136,01/10/2025,DAX,39.51,Linky,18,Professionnel,Tempo
+LNK-780714,2025-11-10,AGEN,53.1,Ancien mécanique,12,Collectif,Tempo
+LNK-735173,2026-02-07,Talence,3.54,Linky,3,Professionnel,HP/HC
+LNK-757916,12/06/2025,BORDEAUX,15.04,Linky,6,Résidentiel,Base
+LNK-418544,2026/04/08,bergerac,42.87,Linky,18,Professionnel,Tempo
+LNK-567863,2026-04-26,Pesac,32.31,Ancien mécanique,36,Collectif,HP/HC
+LNK-288274,02-09-2025,Bordeaux ,46.95,Linky,36,Collectif,HP/HC
+LNK-196321,02 Dec 2025,PESSAC,64.12,Linky,24,Collectif,HP/HC
+LNK-383571,27/06/2025,LIBOURNE,638.57,Linky,18,Professionnel,Base
+LNK-583671,27/04/2026, Mérignac,33.87,Ancien mécanique,36,Professionnel,HP/HC
+LNK-597484,28/09/2025,MONT DE MARSAN,39.53,Linky,6,Professionnel,Base
+LNK-117229,2026-05-20,bergerac,29.02,-,36,Professionnel,Tempo
+LNK-840036,2026-04-22,Agen,17.04,Linky,36,Professionnel,Base
+LNK-278190,23 Mar 2026,agen,38.12,Linky,NaN,Résidentiel,Tempo
+LNK-632724,15-07-2025,DAX,25.57,Linky,24,Professionnel,HP/HC
+LNK-784167,10/08/2025,PESSAC,20.37,Ancien électronique,9,-,Base
+LNK-737347,2025-09-05,bergerac,43.1,Ancien électronique,,Collectif,Tempo
+LNK-925026,22/10/2025,Périgeux,44.75,Linky,12,Résidentiel,HP/HC
+LNK-837244,2025-06-19,dax,38.0,Ancien électronique,36,Résidentiel,HP/HC
+LNK-772124,26/08/2025,Boradeaux,-,Linky,3,Résidentiel,Base
+LNK-889727,2025-06-21,BERGERAC,16.58,Linky,18,Résidentiel,HP/HC
+LNK-409745,2026-05-30,Périgeux,22.24,Ancien mécanique,3,Collectif,Base
+LNK-853308,2025-06-25,BORDEAUX,33.96,Linky,6,Résidentiel,Tempo
+LNK-746401,31/12/2025,AGEN,71.27,,6,Professionnel,Base
+LNK-728218,06/08/2025,Dax,23.16,Linky,36,Résidentiel,Base
+LNK-676966,2026-03-09,perigueux,26.92,Linky,36,Collectif,HP/HC
+LNK-473178,2026-04-27,dax,59.94,Linky,15,Collectif,Base
+LNK-641722,2025-09-06,Libourne,32.4,Linky,36,Professionnel,Base
+LNK-531709,12/04/2026,MONT DE MARSAN,38.26,Ancien mécanique,24,Professionnel,HP/HC
+LNK-957915,2025-06-14,Dax,24.84,Ancien électronique,12,NaN,Base
+LNK-532723,31/12/2025, Mérignac,40.45,Linky,6,Professionnel,HP/HC
+LNK-230775,2026-02-15,Mérignac,104.53,Linky,3,Collectif,HP/HC
+LNK-859909,2025/08/17,bergerac,14.34,Linky,NaN,-,HP/HC
+LNK-237386,06/03/2026,TALENCE,31.11,Linky,6,-,Tempo
+LNK-281930,2025-09-02,Bayonne,25.14,Linky,-,,Tempo
+LNK-234159,11-10-2025,Bordeaux ,34.27,Ancien électronique,18,Collectif,Base
+LNK-457948,2025-12-03,Bayonne,97.45,N/A,36,Résidentiel,Base
+LNK-987014,25-08-2025,dax,9.33,Linky,9,Collectif,HP/HC
+LNK-707615,2025/09/22,Périgeux,29.29,Linky,3,Résidentiel,HP/HC
+LNK-603231,06/03/2026,PERIGUEUX,57.45,Linky,6,Professionnel,Base
+LNK-293134,2025-06-24,BERGERAC,25.92,Linky,36,Résidentiel,HP/HC
+LNK-728098,2026-02-03,Bordeaux ,77.25,Ancien mécanique,6,Professionnel,Base
+LNK-290514,2025-09-28,bayonne,772.38,Linky,3,Professionnel,HP/HC
+LNK-168872,2025-08-04,PERIGUEUX,17.34,Linky,36,Collectif,Tempo
+LNK-834120,02/07/2025,PAU,45.21,Linky,9,Résidentiel,HP/HC
+LNK-479230,2025-09-29,BAYONNE,37.59,Linky,24,Collectif,Base
+LNK-416181,03/04/2026,TALENCE,40.81,Ancien mécanique,9,Professionnel,Base
+LNK-848298,27-11-2025,TALENCE,40.8,Linky,12,Professionnel,Base
+LNK-425156,10/02/2026,BERGERAC,66.96,Linky,12,Résidentiel,Base
+LNK-826187,15-09-2025,Mérignac ,29.01,Ancien mécanique,24,Résidentiel,HP/HC
+LNK-957479,20/10/2025,AGEN,64.65,Linky,9,Collectif,Tempo
+LNK-263097,24/11/2025,MERIGNAC,35.96,Linky,3,Professionnel,HP/HC
+LNK-580290,2025-11-11,Pau,53.06,Linky,18,Collectif,Tempo
+LNK-891044,2025-11-27,libourne,28.95,Linky,36,Résidentiel,HP/HC
+LNK-840581,04/09/2025,pau,33.14,Linky,3,Résidentiel,Base
+LNK-206928,2026-04-09,pau,38.41,Ancien mécanique,15,Professionnel,Tempo
+LNK-272602,2025-11-11,Mont-de-Marsan,6.42,Ancien électronique,-,Collectif,HP/HC
+LNK-176287,2026-03-20,Agen,41.18,Ancien électronique,3,Collectif,Tempo
+LNK-577801,24/07/2025,PESSAC,19.49,Linky,15,Professionnel,Base
+LNK-113554,22-07-2025,Périgueux,12.75,Linky,36,Collectif,Tempo
+LNK-408545,2025/11/22,Boradeaux,29.24,Ancien électronique,15,Collectif,HP/HC
+LNK-881981,2025-06-02,Mont-de-Marsan,18.92,Ancien mécanique,18,Professionnel,Base
+LNK-384964,2026-01-25,PESSAC,43.11,Linky,N/A,Professionnel,Tempo
+LNK-627812,25-03-2026,AGEN,25.08,Ancien électronique,12,Résidentiel,HP/HC
+LNK-781403,2025/07/12,Mont de Marsan,27.96,Linky,18,Collectif,Tempo
+LNK-590262,08/01/2026,BERGERAC,92.87,,9,Professionnel,Base
+LNK-238197,18-07-2025,pau,19.65,Linky,36,Professionnel,Base
+LNK-519238,12/03/2026,Mont de Marsan,,Linky,9,N/A,HP/HC
+LNK-391835,08-04-2026,Talence,39.25,Linky,3,,Tempo
+LNK-946335,23-06-2025,perigueux,2.54,,18,Collectif,Base
+LNK-910555,2025-07-20,bayonne,23.59,Linky,24,,HP/HC
+LNK-766870,2025-07-03,DAX,26.14,Linky,9,Professionnel,Base
+LNK-797385,2025-12-22,TALENCE,,Linky,24,Collectif,Base
+LNK-564122,2025-08-20,Dax,21.19,Linky,24,Professionnel,Tempo
+LNK-629435,2026-03-19,PESSAC,,Ancien mécanique,15,Résidentiel,Tempo
+LNK-558408,2025-12-16,Bordeaux ,80.38,Ancien mécanique,3,Résidentiel,Base
+LNK-630930,2025-07-04,pessac,14.28,Linky,3,,Tempo
+LNK-637693,06/04/2026,PESSAC,33.59,Linky,3,NaN,HP/HC
+LNK-232385,2026-02-24,LIBOURNE,109.97,-,9,Professionnel,HP/HC
+LNK-328515,08/08/2025,Bordeaux ,11.23,Linky,36,Professionnel,HP/HC
+LNK-805898,16-10-2025,PAU,24.77,Linky,15,Résidentiel,Tempo
+LNK-902271,2026/02/02,Talence,25.45,Linky,6,Professionnel,Base
+LNK-346617,2025-12-03,Mont-de-Marsan,76.63,Ancien électronique,3,Professionnel,HP/HC
+LNK-167141,20/12/2025,libourne,91.32,Linky,24,Collectif,Base
+LNK-230751,2026-05-04,dax,10.62,Linky,18,Professionnel,HP/HC
+LNK-585168,2025/12/07,Mérignac,56.21,Linky,15,Collectif,Tempo
+LNK-745394,2026-03-17,pau,30.39,Linky,9,NaN,Tempo
+LNK-707274,31/05/2026,PAU,31.36,Ancien électronique,18,Résidentiel,HP/HC
+LNK-834061,2025/11/16,LIBOURNE,25.07,Linky,36,,HP/HC
+LNK-574548,10/01/2026,perigueux,158.24,N/A,12,Résidentiel,Tempo
+LNK-580995,2025-12-20,pessac,55.06,Ancien électronique,15,Professionnel,Base
+LNK-687997,30-05-2026,Pessac,41.99,Linky,12,Collectif,Base
+LNK-720615,2025-11-20,Dax,10.61,Linky,24,Résidentiel,HP/HC
+LNK-118179,21 Oct 2025,MERIGNAC,,Linky,18,Résidentiel,HP/HC
+LNK-462723,2025-11-15,Pau,60.24,NaN,12,Collectif,Base
+LNK-918941,29-01-2026,bayonne,78.09,Linky,9,-,Tempo
+LNK-724781,2025-08-04,Merrignac,42.49,,9,Résidentiel,Tempo
+LNK-443272,11/09/2025,Talence,,Linky,NaN,Professionnel,Base
+LNK-888845,2025-06-21,Bordeaux ,28.14,Linky,NaN,N/A,Base
+LNK-680343,2025-09-28,bergerac,23.67,Linky,24,,Base
+LNK-862729,2025-12-18,Pesac,1940.22,Linky,36,Professionnel,HP/HC
+LNK-566624,2025-12-27,MONT DE MARSAN,42.15,Ancien électronique,36,Collectif,Base
+LNK-152343,01 May 2026,TALENCE,30.6,Linky,18,Professionnel,HP/HC
+LNK-933206,2026-05-16,pau,551.29,Linky,6,,HP/HC
+LNK-402020,2026/01/11,BAYONNE,68.39,Ancien mécanique,15,Collectif,Base
+LNK-591130,29/11/2025,perigueux,782.05,Ancien électronique,24,Résidentiel,Base
+LNK-907483,2025-11-01,Libourne,-,Ancien électronique,24,Collectif,Tempo
+LNK-366975,2025-12-17,pau,55.92,Linky,15,Collectif,Base
+LNK-975844,2026-02-07,pau,,Linky,9,Collectif,Base
+LNK-665797,2025/06/25,Bayone,31.6,Ancien électronique,18,Collectif,Tempo
+LNK-286410,2026-02-13,mont-de-marsan,121.27,Ancien électronique,24,N/A,Base
+LNK-832964,2025-11-05,Mont de Marsan,41.85,Ancien mécanique,24,Collectif,HP/HC
+LNK-665427,07-08-2025,Pau,39.57,Linky,36,Professionnel,Base
+LNK-465973,2025-06-19,Merrignac,21.55,Linky,18,Résidentiel,Base
+LNK-680642,12-09-2025,pau,43.97,Linky,6,Professionnel,Base
+LNK-881028,2025-12-30,Pau,26.51,Linky,6,Résidentiel,Tempo
+LNK-408261,2026-02-04,perigueux,92.42,Linky,15,Résidentiel,Base
+LNK-610634,09-08-2025,pau,48.23,Linky,12,Professionnel,HP/HC
+LNK-851062,05 Jan 2026,Pau,66.15,N/A,3,Résidentiel,Tempo
+LNK-525909,03/02/2026,PESSAC,44.98,Linky,24,Professionnel,Tempo
+LNK-125687,19/12/2025,pessac,110.48,Ancien électronique,18,Professionnel,HP/HC
+LNK-171942,2026-03-11,PESSAC,,Ancien électronique,18,Résidentiel,Tempo
+LNK-567830,03/01/2026,PAU,53.97,Linky,18,Professionnel,Tempo
+LNK-913166,2025-08-14,dax,31.75,Linky,3,Collectif,Tempo
+LNK-292667,2026-05-18,Dax,23.88,Linky,18,Collectif,Base
+LNK-748388,18/05/2026,Périgeux,38.96,Linky,N/A,Résidentiel,Tempo
+LNK-450741,17-12-2025, Mérignac,86.25,Linky,-,Collectif,HP/HC
+LNK-880431,22-09-2025,Périgueux,28.35,Linky,6,Collectif,Tempo
+LNK-936979,27/06/2025,Boradeaux,18.87,Linky,12,Professionnel,Base
+LNK-833361,17/08/2025,BERGERAC,20.73,Linky,3,Résidentiel,Tempo
+LNK-224956,2026-04-30,Libounre,51.05,Linky,24,Résidentiel,Base
+LNK-509593,2026-05-20,Mont-de-Marsan,36.1,,12,Professionnel,Base
+LNK-245699,2026/03/23,merignac,15.31,Ancien mécanique,36,Collectif,HP/HC
+LNK-810725,2025-07-29,Agen,20.94,Linky,24,Collectif,HP/HC
+LNK-538669,09-09-2025,agen,26.81,Ancien électronique,15,Professionnel,Tempo
+LNK-543721,2025-12-08,Agen,74.43,Linky,15,Professionnel,Base
+LNK-503150,2026-03-05,Bayone,49.97,Ancien électronique,36,Collectif,Base
+LNK-524209,03 Feb 2026,bordeaux,91.79,Linky,6,Professionnel,Base
+LNK-234921,2025-09-24,Mont de Marsan,53.09,-,NaN,Collectif,HP/HC
+LNK-754699,05/04/2026,PAU,24.29,Ancien électronique,18,Collectif,Base
+LNK-471581,05/08/2025,BERGERAC,N/A,Ancien électronique,6,Collectif,Base
+LNK-561535,2026/04/21,perigueux,1219.7,Linky,36,Collectif,Base
+LNK-156405,26-09-2025,MONT DE MARSAN,11.85,Linky,9,Résidentiel,Tempo
+LNK-376505,2026-05-07,Bordeaux,47.75,Linky,12,Collectif,HP/HC
+LNK-834543,10/08/2025,bergerac,-,Ancien électronique,15,Collectif,Tempo
+LNK-892729,13-02-2026,BAYONNE,38.96,Linky,3,Professionnel,HP/HC
+LNK-274444,2026/04/13,Libounre,32.15,Linky,9,Collectif,Tempo
+LNK-132390,14/09/2025,Libourne,17.39,Linky,9,Professionnel,Tempo
+LNK-251631,31-08-2025,PESSAC,27.45,Ancien mécanique,36,N/A,Tempo
+LNK-443848,2026-05-05,Bordeaux,17.01,Linky,36,Résidentiel,Tempo
+LNK-833007,30-06-2025,PAU,18.15,Linky,36,Professionnel,Base
+LNK-794791,2025-08-22,dax,32.61,Linky,6,Collectif,Base
+LNK-525502,2025-12-30,merignac,34.6,Linky,6,Professionnel,Base
+LNK-364369,31/07/2025,Bordeaux,22.2,Ancien électronique,6,Professionnel,Tempo
+LNK-265722,15/06/2025,BAYONNE,44.09,Linky,12,Collectif,Tempo
+LNK-507989,2025-11-26,Mont-de-Marsan,58.19,Linky,12,Professionnel,Base
+LNK-792511,2025-11-12,Mérignac,9.16,Linky,-,Professionnel,HP/HC
+LNK-743530,29/03/2026,TALENCE,67.24,Ancien électronique,12,Professionnel,HP/HC
+LNK-846601,2025-08-08,mont-de-marsan,18.54,Linky,,Collectif,Base
+LNK-541157,31/05/2026,PAU,-,Ancien électronique,24,Résidentiel,Base
+LNK-970795,2026-01-30,AGEN,54.9,Ancien électronique,9,Professionnel,HP/HC
+LNK-532928,2025-12-28,TALENCE,40.06,Linky,15,Professionnel,Tempo
+LNK-790387,09 Nov 2025,Périgeux,39.14,Ancien électronique,9,Résidentiel,Base
+LNK-789525,02/08/2025,BERGERAC,39.79,Ancien mécanique,12,Professionnel,Tempo
+LNK-233755,07-08-2025,LIBOURNE,31.53,Linky,6,Collectif,Base
+LNK-663543,2025-07-06,pau,17.37,Linky,12,Collectif,HP/HC
+LNK-247425,2025-08-29,Bergerac,6.15,Linky,15,Collectif,Base
+LNK-489843,2025-12-23,Bergerac,88.21,Linky,15,Résidentiel,Tempo
+LNK-443226,22/11/2025,Libourne,14.22,Ancien mécanique,3,NaN,Base
+LNK-949833,2026-05-02,Bergerac,36.36,Ancien mécanique,18,Résidentiel,Tempo
+LNK-828610,29/09/2025,merignac,21.54,Ancien électronique,15,Collectif,HP/HC
+LNK-645478,10/08/2025,Agen,97.9,Linky,3,Professionnel,HP/HC
+LNK-385320,2025-06-21,mont-de-marsan,29.27,Ancien électronique,36,Professionnel,Base
+LNK-901995,10/07/2025,bergerac,11.77,Linky,3,Résidentiel,HP/HC
+LNK-517326,2026-04-24,Pau,1045.73,Ancien mécanique,15,Collectif,Tempo
+LNK-362188,24 Nov 2025,pau,26.05,Linky,18,Résidentiel,Base
+LNK-234628,04/05/2026,BAYONNE,20.48,Linky,24,Résidentiel,Tempo
+LNK-604793,2025-06-10,Périgueux,16.43,Linky,12,Collectif,HP/HC
+LNK-277292,2026-03-21,pau,30.17,Ancien mécanique,3,Professionnel,HP/HC
+LNK-435604,2026-01-28,Bergerac,59.64,Linky,6,Professionnel,HP/HC
+LNK-459915,2025-12-15,dax,57.69,Ancien électronique,9,Résidentiel,HP/HC
+LNK-785173,2026-01-08,PAU,67.84,Linky,3,Professionnel,Base
+LNK-700986,28/05/2026,bergerac,41.9,Ancien mécanique,6,Professionnel,Base
+LNK-115532,2025-08-14,LIBOURNE,NaN,Linky,N/A,,Tempo
+LNK-599288,2026-02-01,MONT DE MARSAN,30.71,Linky,15,Professionnel,HP/HC
+LNK-783362,2025-08-12,bayonne,-,Linky,15,Collectif,Base
+LNK-809893,2025-09-11,Talence,61.93,Linky,6,Collectif,Base
+LNK-974132,2025-11-17,BORDEAUX,32.85,Linky,,Professionnel,HP/HC
+LNK-162796,13/06/2025,pessac,19.92,-,18,Collectif,HP/HC
+LNK-451023,2026/03/02,PERIGUEUX,48.99,-,15,Résidentiel,HP/HC
+LNK-469438,09/11/2025,DAX,58.16,Linky,18,Collectif,Base
+LNK-786727,2026/03/08,AGEN,15.22,Ancien électronique,36,Résidentiel,HP/HC
+LNK-746311,2025/07/25,Talence,53.9,Ancien électronique,15,Résidentiel,HP/HC
+LNK-688161,26/06/2025,Bayone,1562.29,Linky,24,Professionnel,Tempo
+LNK-723532,2026-02-13,bergerac,106.11,Ancien électronique,9,Résidentiel,Base
+LNK-736818,2026-01-09,Agen,66.79,Linky,15,Collectif,HP/HC
+LNK-705073,13/03/2026,PAU,51.08,Linky,9,Collectif,Tempo
+LNK-864750,2025-11-04,bergerac,42.39,Ancien électronique,12,Résidentiel,Tempo
+LNK-448176,29/08/2025,MONT DE MARSAN,36.64,Linky,36,Professionnel,Tempo
+LNK-965814,20-05-2026,Pesac,42.82,Linky,15,Résidentiel,Tempo
+LNK-734473,2025-08-01,talence,44.03,N/A,24,Professionnel,Tempo
+LNK-912824,2026-04-15,mont-de-marsan,19.19,Ancien électronique,36,Résidentiel,Tempo
+LNK-627537,2025/08/23,Pau,29.15,Ancien électronique,15,Résidentiel,Base
+LNK-894993,2025-09-15,Bordeaux,39.9,Linky,6,Résidentiel,Base
+LNK-675932,15/08/2025,Périgueux,23.34,Linky,24,Collectif,HP/HC
+LNK-109944,2026-04-04,DAX,26.17,Linky,36,Professionnel,Base
+LNK-579441,2025-10-02,bergerac,,Ancien électronique,36,Professionnel,Tempo
+LNK-844321,2025-06-17,libourne,17.37,Linky,15,Résidentiel,Tempo
+LNK-503895,2026-03-14,TALENCE,54.15,Linky,NaN,Professionnel,HP/HC
+LNK-600607,08/11/2025,Bordeaux ,31.01,Linky,3,Professionnel,Tempo
+LNK-680210,25/11/2025,Libourne,,N/A,36,Professionnel,Base
+LNK-654787,18/04/2026,TALENCE,413.39,Linky,18,Professionnel,Tempo
+LNK-169778,05-09-2025,Bergerac,34.58,Linky,15,Collectif,Tempo
+LNK-302376,18-02-2026,bordeaux,109.47,Linky,9,Professionnel,Base
+LNK-601718,2025-09-11,Libounre,30.81,Linky,12,Résidentiel,Tempo
+LNK-253868,2025-06-10,Agen,14.5,Linky,-,Professionnel,HP/HC
+LNK-887700,2025-11-30,dax,43.82,Ancien mécanique,3,Professionnel,Tempo
+LNK-765189,05-07-2025,libourne,33.4,Ancien mécanique,9,Collectif,Base
+LNK-581924,2025-11-30,PAU,40.35,Linky,12,Résidentiel,Base
+LNK-115582,01-12-2025,MERIGNAC,59.94,Ancien mécanique,6,Collectif,Base
+LNK-742209,08-02-2026,agen,49.9,Ancien électronique,24,Résidentiel,HP/HC
+LNK-291551,2025-09-23,merignac,29.24,Ancien mécanique,12,Collectif,HP/HC
+LNK-336830,2025-12-20,pessac,66.36,Linky,36,Collectif,HP/HC
+LNK-883317,2026-04-06,Pessac,38.49,Linky,3,Résidentiel,HP/HC
+LNK-729602,27 Jan 2026,TALENCE,94.88,Linky,6,Professionnel,Tempo
+LNK-245303,09/04/2026,Dax,51.23,Ancien électronique,18,Collectif,Base
+LNK-248809,07-05-2026,Libourne,31.96,,36,Professionnel,Base
+LNK-771350,2025-11-23,Pesac,51.82,N/A,18,Collectif,Base
+LNK-245303,09/04/2026,Dax,51.23,Ancien électronique,18,Collectif,Base
+LNK-910075,2025/12/24,Périgueux,4173.0,Linky,3,Résidentiel,Tempo
+LNK-291315,17/05/2026,Mont-de-Marsan,33.57,Ancien électronique,9,Résidentiel,Base
+LNK-820216,17-09-2025,Mont de Marsan,29.94,Linky,3,Résidentiel,HP/HC
+LNK-178760,2026-02-11,bayonne,3237.71,Linky,6,Résidentiel,Tempo
+LNK-940713,2025/06/08,Bayonne,N/A,Linky,36,Résidentiel,HP/HC
+LNK-504630,2025-07-28,TALENCE,678.32,Linky,24,Collectif,HP/HC
+LNK-147609,2025-08-18,libourne,3.7,Linky,9,Résidentiel,HP/HC
+LNK-385631,17/03/2026,Mont de Marsan,40.21,Ancien électronique,18,Résidentiel,Tempo
+LNK-124060,2025-09-15,Talence,49.02,Linky,24,Professionnel,Base
+LNK-453894,2025-12-12,PAU,109.67,Ancien mécanique,3,Professionnel,Base
+LNK-361281,2025-08-20,Libourne,30.66,Linky,9,Résidentiel,Tempo
+LNK-230614,2025-07-19,Libounre,21.58,Ancien électronique,15,Résidentiel,Base
+LNK-306440,2025-08-24,BORDEAUX,30.73,Linky,18,N/A,Base
+LNK-580501,30/05/2026,Mont-de-Marsan,35.31,Linky,36,Collectif,HP/HC
+LNK-153097,2025/08/26,Mérignac ,31.41,Linky,24,Collectif,HP/HC
+LNK-592718,13/01/2026,talence,57.81,Linky,36,Professionnel,Base
+LNK-815001,22/08/2025,Bordeaux ,20.31,Linky,24,Professionnel,Base
+LNK-514850,26/04/2026,AGEN,13.84,Linky,15,Collectif,Tempo
+LNK-266699,2025-10-19,AGEN,31.33,Linky,9,Résidentiel,HP/HC
+LNK-835571,2025-12-18,MONT DE MARSAN,56.08,Linky,18,Collectif,Base
+LNK-741439,2025-12-19,bayonne,55.11,Ancien mécanique,N/A,Collectif,Base
+LNK-270081,17/08/2025,BERGERAC,NaN,Linky,36,Résidentiel,Tempo
+LNK-657463,2025-12-01,merignac,3033.75,Linky,12,,Tempo
+LNK-180674,2025-11-01,Mont de Marsan,16.51,Ancien mécanique,24,Collectif,Tempo
+LNK-882351,25-07-2025,Mont de Marsan,30.43,Ancien mécanique,24,Résidentiel,Base
+LNK-867476,2025-12-05,BERGERAC,74.42,Linky,-,Collectif,HP/HC
+LNK-157450,02/11/2025,Mérignac ,29.94,Linky,24,Professionnel,Base
+LNK-859619,31-05-2026,talence,35.19,Linky,24,Collectif,HP/HC
+LNK-718753,19/06/2025,Boradeaux,29.66,Ancien mécanique,12,Résidentiel,HP/HC
+LNK-999529,2025-10-10,libourne,40.68,Linky,36,Professionnel,Base
+LNK-223025,2025/09/01,talence,-,Linky,36,Professionnel,Base
+LNK-552423,2025-12-11,Pessac,40.17,Linky,12,N/A,Tempo
+LNK-126225,2025-10-19,Agen,38.57,Linky,24,Résidentiel,Base
+LNK-570815,23-04-2026,TALENCE,33.09,Ancien mécanique,9,Professionnel,Tempo
+LNK-178641,18/08/2025,dax,24.44,Linky,6,-,Base
+LNK-753959,2026-05-19,Mérignac ,31.05,Linky,-,Collectif,Base
+LNK-435281,2025-07-05,DAX,17.77,Ancien électronique,3,Collectif,Tempo
+LNK-865285,2025-08-21,PAU,N/A,Linky,12,Résidentiel,Base
+LNK-289131,27-12-2025,TALENCE,87.5,Linky,36,Résidentiel,HP/HC
+LNK-678231,21-11-2025,agen,48.47,Linky,24,Professionnel,Tempo
+LNK-466227,16 Sep 2025,Périgueux,37.95,Ancien mécanique,18,Collectif,Base
+LNK-910143,09-09-2025,DAX,14.51,Ancien électronique,3,Résidentiel,Tempo
+LNK-194511,2025-10-30,MONT DE MARSAN,43.48,Linky,18,Collectif,Tempo
+LNK-622584,28/10/2025,BORDEAUX,35.28,Ancien mécanique,36,Résidentiel,HP/HC
+LNK-446198,22-03-2026,Bayone,,Ancien électronique,36,Résidentiel,Base
+LNK-408340,2025-06-02,Agen,39.96,Linky,24,Résidentiel,Base
+LNK-785216,31-10-2025,dax,28.02,NaN,15,Professionnel,Base
+LNK-146316,30/01/2026,BAYONNE,1728.49,Ancien mécanique,12,Professionnel,HP/HC
+LNK-708792,2025-10-14,LIBOURNE,25.92,NaN,-,Professionnel,Tempo
+LNK-694095,28-06-2025,PESSAC,15.24,Linky,9,Résidentiel,Base
+LNK-515811,2025-12-16,libourne,29.03,Linky,3,Résidentiel,HP/HC
+LNK-609763,31/03/2026,perigueux,20.14,Linky,15,Résidentiel,HP/HC
+LNK-672401,2025-08-10,agen,43.67,Linky,9,Professionnel,Base
+LNK-435948,25/10/2025,DAX,50.33,Linky,18,,Base
+LNK-496452,2025-06-04,Pesac,16.92,Ancien mécanique,24,Résidentiel,Base
+LNK-323226,10/05/2026,Libounre,18.32,Ancien mécanique,12,Professionnel,Tempo
+LNK-788091,30/05/2026,BAYONNE,28.37,Linky,12,Collectif,Base
+LNK-255539,2026-02-01,BERGERAC,39.78,Ancien électronique,12,Collectif,HP/HC
+LNK-896360,09/06/2025,libourne,19.3,Ancien mécanique,12,Professionnel,HP/HC
+LNK-143083,2026-01-10,talence,,Ancien électronique,N/A,,Tempo
+LNK-572398,2026-01-13,Bayone,88.95,Linky,3,Collectif,Tempo
+LNK-280463,10/03/2026,Libounre,31.26,Linky,9,Collectif,Base
+LNK-955580,06/09/2025,Bergerac,54.75,Ancien mécanique,15,Résidentiel,Base
+LNK-140481,2026-04-12,Périgeux,33.93,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-177623,2026-01-27,agen,91.18,Ancien électronique,12,Résidentiel,Base
+LNK-945328,2025-08-31,Bayone,26.7,Ancien mécanique,15,Professionnel,Base
+LNK-776128,2026-03-11,bordeaux,52.57,Linky,6,Professionnel,Tempo
+LNK-278056,27-11-2025,Bergerac,41.68,Linky,12,Collectif,Tempo
+LNK-635949,05/02/2026,AGEN,75.85,Linky,24,Collectif,Tempo
+LNK-737107,24-10-2025,dax,31.06,Ancien mécanique,15,Résidentiel,Tempo
+LNK-159751,2026-03-21,Bayone,53.08,Linky,6,Professionnel,HP/HC
+LNK-489264,01-10-2025,pessac,24.27,Linky,36,Collectif,Tempo
+LNK-565734,2025-12-30,PERIGUEUX,39.52,N/A,3,Résidentiel,HP/HC
+LNK-130700,2026-02-08,Pau,1299.52,Ancien électronique,15,Collectif,Base
+LNK-598190,05/04/2026,Périgueux,34.6,Ancien mécanique,6,Résidentiel,Tempo
+LNK-833222,2025-07-10,Bordeaux ,41.29,Ancien mécanique,9,Résidentiel,HP/HC
+LNK-561023,11 May 2026,MONT DE MARSAN,16.55,Linky,24,Professionnel,Base
+LNK-851909,2026-01-18,mont-de-marsan,N/A,Ancien électronique,18,Résidentiel,HP/HC
+LNK-699975,2025/06/16,Libourne,43.91,Linky,36,Résidentiel,HP/HC
+LNK-691419,2025-11-30,dax,20.84,Linky,12,Professionnel,Base
+LNK-983708,2025-06-21,Pessac,17.84,Linky,18,Collectif,HP/HC
+LNK-392736,2025-11-09,Pesac,25.16,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-294708,2026-04-23,perigueux,52.37,Ancien mécanique,24,Résidentiel,Base
+LNK-535353,31/07/2025,PESSAC,30.75,Linky,36,Collectif,HP/HC
+LNK-196573,2025-07-04,bordeaux,13.97,Ancien mécanique,36,Collectif,Base
+LNK-921316,2025-06-14,Périgueux,1195.18,Ancien électronique,3,Collectif,HP/HC
+LNK-201561,2025-06-19,TALENCE,28.37,Ancien électronique,36,Résidentiel,Base
+LNK-930924,02/11/2025,Périgueux,37.58,Linky,12,Collectif,Base
+LNK-871526,30-10-2025,Pessac,,Ancien électronique,12,Professionnel,Tempo
+LNK-850541,18/10/2025,Pau,57.13,Linky,12,Collectif,Base
+LNK-465779,28/05/2026,BAYONNE,51.33,Linky,9,Professionnel,Tempo
+LNK-224980,25/04/2026,MERIGNAC,746.95,-,18,Résidentiel,Tempo
+LNK-539128,03/06/2025,libourne,42.49,Ancien électronique,12,Professionnel,Tempo
+LNK-857009,17/07/2025,Libourne,10.38,Linky,24,Résidentiel,HP/HC
+LNK-891203,20-07-2025,Libourne,,Ancien électronique,9,Collectif,HP/HC
+LNK-104000,2026-01-05,merignac,84.22,Linky,15,Résidentiel,HP/HC
+LNK-772050,18/07/2025,DAX,39.37,Linky,24,Professionnel,Base
+LNK-428987,2026-03-17,Pesac,,Linky,24,Collectif,Base
+LNK-978425,14/05/2026,DAX,1713.08,Linky,3,Collectif,Tempo
+LNK-728635,2025-11-16,TALENCE,,Linky,3,Collectif,HP/HC
+LNK-583291,03/02/2026,Pessac,60.67,,6,Professionnel,HP/HC
+LNK-785491,29-04-2026,Agen,,Linky,36,Résidentiel,Tempo
+LNK-583757,25/08/2025,libourne,24.13,Ancien mécanique,36,Résidentiel,Tempo
+LNK-678009,2026-04-29,Mont-de-Marsan,28.35,Linky,12,Collectif,Tempo
+LNK-353645,2025-09-20,BERGERAC,43.23,Linky,36,Résidentiel,Tempo
+LNK-105184,2026-01-31,bayonne,89.53,Linky,24,Professionnel,Tempo
+LNK-543601,30 Mar 2026,Pesac,28.15,Linky,3,Collectif,Base
+LNK-544167,04/12/2025,libourne,83.86,Linky,36,Professionnel,HP/HC
+LNK-784902,20/08/2025,Merrignac,28.3,Linky,6,Professionnel,Base
+LNK-914165,26/12/2025,BAYONNE,61.41,Linky,24,Professionnel,Tempo
+LNK-395268,2026-05-14,Pessac,11.97,Ancien électronique,18,Collectif,Tempo
+LNK-164934,2026-04-10,Bergerac,54.43,Linky,3,Résidentiel,HP/HC
+LNK-414465,2025-11-23,Agen,41.13,Linky,6,Résidentiel,HP/HC
+LNK-844638,14/01/2026,PAU,2755.33,Linky,15,Résidentiel,Tempo
+LNK-580728,14/07/2025,mont-de-marsan,12.87,Linky,9,Résidentiel,HP/HC
+LNK-682949,2025-11-05,TALENCE,26.25,Ancien mécanique,36,Collectif,Tempo
+LNK-437807,24/04/2026,Talence,,Linky,12,Résidentiel,HP/HC
+LNK-796862,2025-07-02,TALENCE,26.86,N/A,3,Résidentiel,HP/HC
+LNK-388039,24 Nov 2025,PAU,31.64,-,36,Résidentiel,Base
+LNK-432731,30/05/2026,Pessac,585.85,Ancien électronique,15,Collectif,HP/HC
+LNK-254228,02/03/2026,Dax,17.35,Ancien mécanique,24,Collectif,Tempo
+LNK-626570,2025-08-16,Bayonne,550.71,Linky,6,Collectif,Base
+LNK-751517,2025-08-18,Talence,23.16,Ancien électronique,36,Collectif,HP/HC
+LNK-135479,2025-12-04,pau,56.04,Linky,9,Professionnel,HP/HC
+LNK-243790,13-12-2025,perigueux,60.69,Ancien électronique,9,Résidentiel,Tempo
+LNK-526899,2025/07/31,mont-de-marsan,NaN,Ancien mécanique,12,N/A,HP/HC
+LNK-576768,2026-03-28,Bordeaux,18.13,Linky,9,Professionnel,Tempo
+LNK-551538,29/07/2025,bordeaux,34.52,Linky,18,Professionnel,Base
+LNK-776624,2025-11-01,bayonne,51.14,Linky,15,-,HP/HC
+LNK-619389,2025-06-19,Agen,28.69,Linky,36,N/A,Tempo
+TEST,,???,abc,,abc,,
+LNK-107790,23/03/2026,bergerac,32.73,Ancien électronique,18,Résidentiel,Base
+LNK-872841,2025-07-19,AGEN,NaN,Linky,15,Résidentiel,HP/HC
+LNK-971733,2026/04/03,PAU,30.73,Linky,15,Collectif,HP/HC
+LNK-811500,28/02/2026,dax,74.87,Ancien mécanique,6,Collectif,Base
+LNK-894464,31-01-2026,BERGERAC,63.36,Linky,6,Résidentiel,Base
+LNK-656322,04/06/2025,PERIGUEUX,36.32,Linky,NaN,,Base
+LNK-877039,04/10/2025,Agen,43.31,Linky,NaN,Professionnel,HP/HC
+LNK-305389,2026-02-08,merignac,41.2,Linky,3,Résidentiel,Base
+LNK-460002,27/02/2026,MONT DE MARSAN,NaN,Linky,24,Professionnel,HP/HC
+LNK-310026,23/11/2025,PESSAC,37.69,Ancien électronique,36,Résidentiel,HP/HC
+LNK-275073,2025-12-08,mont-de-marsan,-,Linky,24,Professionnel,Tempo
+LNK-635124,25-06-2025,Boradeaux,26.18,Linky,18,Professionnel,HP/HC
+LNK-663335,2025-10-09,Bordeaux ,26.11,Linky,,Résidentiel,Base
+LNK-871233,2025-07-23, Mérignac,30.79,Ancien électronique,15,Résidentiel,Base
+LNK-726481,2025/09/02,dax,34.81,Ancien mécanique,24,Résidentiel,Base
+LNK-644624,2026-02-10,Pau,83.79,Linky,24,Résidentiel,Tempo
+LNK-143931,03/07/2025,Périgeux,24.69,Linky,15,Professionnel,Base
+LNK-804005,06/06/2025,Pessac,26.68,Linky,3,Collectif,Tempo
+LNK-192873,2026-03-17,agen,588.15,-,9,Résidentiel,HP/HC
+LNK-232101,23/04/2026,talence,26.54,Linky,9,Résidentiel,Base
+LNK-465797,15/05/2026,Bordeaux,36.92,Ancien mécanique,12,Résidentiel,Tempo
+LNK-587521,2026-02-20,pessac,38.71,Linky,6,Collectif,Tempo
+LNK-990247,2025-11-05,AGEN,28.83,Linky,36,Résidentiel,Base
+LNK-417508,13-04-2026,Mont de Marsan,21.35,Linky,15,Résidentiel,Base
+LNK-603810,08/11/2025,talence,32.07,Ancien électronique,,Professionnel,Tempo
+LNK-246346,2025-06-14,bergerac,41.52,Linky,24,Résidentiel,Base
+LNK-660481,2026-02-07,BERGERAC,51.79,Linky,12,-,Tempo
+LNK-736553,2025-11-28,LIBOURNE,38.35,Ancien mécanique,9,Collectif,Base
+LNK-498895,26/06/2025,MONT DE MARSAN,20.31,Linky,9,Collectif,Tempo
+LNK-400799,2026/05/07,Périgueux,43.69,NaN,3,,Tempo
+LNK-361912,2025-09-24,Libourne,33.73,Linky,15,Résidentiel,HP/HC
+LNK-244900,14 Jul 2025,perigueux,28.41,,9,Professionnel,HP/HC
+LNK-862569,04/05/2026,Dax,45.58,Ancien électronique,3,Professionnel,HP/HC
+LNK-346287,27/11/2025,pessac,32.59,Linky,24,Collectif,Base
+LNK-645940,26/07/2025,Mont-de-Marsan,1579.72,Linky,24,N/A,Base
+LNK-903199,30/07/2025,Libounre,26.57,Linky,36,Résidentiel,HP/HC
+LNK-527703,17-09-2025,MERIGNAC,42.56,Linky,36,Collectif,Tempo
+LNK-305884,2026-05-17,BERGERAC,8.67,Ancien mécanique,24,Professionnel,Base
+LNK-703070,23/06/2025,DAX,34.68,Ancien électronique,3,Collectif,Base
+LNK-223375,24-04-2026,BERGERAC,9.28,-,,N/A,HP/HC
+LNK-955076,2025-08-23,DAX,19.92,Linky,3,Résidentiel,Base
+LNK-361650,2026-05-08,talence,28.78,Ancien électronique,24,Collectif,Tempo
+LNK-712011,13 Jun 2025,dax,,Ancien électronique,36,Collectif,Tempo
+LNK-159364,19-06-2025,agen,30.99,Ancien mécanique,36,Résidentiel,Tempo
+LNK-548915,2025-10-16,Périgueux,10.43,Linky,3,Collectif,Tempo
+LNK-394040,19-12-2025,AGEN,94.56,Ancien électronique,15,Résidentiel,HP/HC
+LNK-808000,2025/12/29,Bergerac,25.42,Linky,36,Professionnel,HP/HC
+LNK-899665,2026-02-05,MONT DE MARSAN,121.55,Ancien mécanique,,Collectif,Base
+LNK-567896,2025-08-21,PESSAC,19.78,Ancien électronique,N/A,Professionnel,Base
+LNK-774885,2025-10-23,Périgueux,33.32,Linky,3,Collectif,Tempo
+LNK-236243,2025-09-14,Bergerac,31.15,Linky,9,Collectif,Tempo
+LNK-832987,2025-06-04,agen,30.3,Linky,9,Professionnel,Base
+LNK-738015,25-07-2025,Talence,NaN,,24,Professionnel,Base
+LNK-166994,2025/11/05,bordeaux,23.51,Linky,6,Résidentiel,Base
+LNK-395068,27/02/2026,PESSAC,77.37,Ancien mécanique,3,Résidentiel,Tempo
+LNK-200519,2025-11-07,PERIGUEUX,28.46,Linky,24,Résidentiel,Base
+LNK-454098,2026-01-01,libourne,2303.98,Ancien mécanique,9,Collectif,Tempo
+LNK-970645,05/07/2025,Mont-de-Marsan,33.16,Linky,6,Résidentiel,Tempo
+LNK-474509,05/01/2026,AGEN,28.49,Linky,15,Résidentiel,Base
+LNK-391537,2026-04-12,Mérignac,42.4,Linky,15,Résidentiel,HP/HC
+LNK-536135,06/03/2026,BAYONNE,42.11,Linky,18,Professionnel,Base
+LNK-269737,03/01/2026,Bordeaux ,46.17,,18,Professionnel,Base
+LNK-927154,25-07-2025,Bayonne,11.23,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-734875,2025-08-04,Libounre,21.77,Linky,15,Collectif,Tempo
+LNK-557949,2025-08-09,pau,28.71,Linky,24,Collectif,Base
+LNK-522866,2025-09-29,Bayone,12.54,Linky,6,NaN,HP/HC
+LNK-913712,2026-04-14,DAX,33.48,Linky,24,Résidentiel,Tempo
+LNK-673261,05 Mar 2026,Libourne,44.29,N/A,36,Collectif,Base
+LNK-310445,23/05/2026,merignac,1316.63,Linky,18,Résidentiel,Base
+LNK-268546,17 Dec 2025,Périgueux,34.69,Linky,24,Résidentiel,Base
+LNK-811152,2025-10-24,Bergerac,27.89,Linky,24,Collectif,Base
+LNK-542412,01/12/2025,Pau,94.29,Linky,36,Collectif,Tempo
+LNK-221875,2025-12-29,Pau,62.56,Ancien mécanique,12,-,Base
+LNK-921825,09/09/2025,Libounre,28.88,Linky,15,Résidentiel,Tempo
+LNK-333752,13/06/2025,LIBOURNE,31.96,Linky,15,Professionnel,Tempo
+LNK-574065,18/09/2025,DAX,33.96,Linky,18,Professionnel,Base
+LNK-232307,2026-01-19,pau,28.86,Ancien mécanique,36,Professionnel,HP/HC
+LNK-252846,22/11/2025,BERGERAC,22.08,Ancien électronique,6,Collectif,HP/HC
+LNK-690913,03-12-2025,TALENCE,80.05,Linky,15,Professionnel,Tempo
+LNK-900345,2026-02-21,AGEN,109.26,Linky,9,Résidentiel,Base
+LNK-432591,26/04/2026,pau,2320.87,Ancien mécanique,36,Professionnel,Tempo
+LNK-981334,2026/01/26,MONT DE MARSAN,115.05,Ancien électronique,3,Résidentiel,Tempo
+LNK-314845,2025/06/21,AGEN,23.46,Linky,24,Résidentiel,Base
+LNK-865305,04/10/2025,libourne,49.84,Linky,6,Professionnel,HP/HC
+LNK-251448,06-08-2025,Bordeaux,34.9,Linky,24,Collectif,Base
+LNK-410184,28 Nov 2025,dax,29.07,Ancien électronique,3,Professionnel,HP/HC
+LNK-102188,2026-01-28,Pessac,41.98,Linky,18,Collectif,Tempo
+LNK-124069,11/03/2026,Talence,34.31,Linky,24,Résidentiel,Tempo
+LNK-591246,25/04/2026,Périgeux,37.4,N/A,24,Professionnel,Base
+LNK-659030,2026-04-07,agen,38.92,Linky,18,Résidentiel,Base
+LNK-511309,2025-08-21,Bayone,24.66,Ancien mécanique,12,Résidentiel,Base
+LNK-453511,25 Aug 2025,libourne,25.24,Ancien mécanique,6,NaN,Base
+LNK-481088,10/05/2026,Bordeaux ,59.23,Linky,6,Collectif,Tempo
+LNK-874011,02/09/2025,bergerac,52.15,Linky,24,Professionnel,Tempo
+LNK-375568,22-02-2026,AGEN,74.79,Ancien électronique,36,Collectif,Tempo
+LNK-262931,27-02-2026,Bergerac,76.62,Linky,15,Professionnel,Base
+LNK-596450,2025-11-11,BERGERAC,28.64,Linky,24,Professionnel,HP/HC
+LNK-821783,2025-12-03,agen,61.12,Linky,15,Professionnel,HP/HC
+LNK-186994,04-10-2025,Libourne,N/A,Ancien mécanique,12,Collectif,HP/HC
+LNK-639302,18/08/2025,Boradeaux,727.89,Linky,36,Professionnel,HP/HC
+LNK-797229,12/12/2025,TALENCE,87.51,Linky,15,Résidentiel,HP/HC
+LNK-182533,06/12/2025,AGEN,106.67,Linky,9,Collectif,HP/HC
+LNK-646271,31/10/2025,merignac,23.91,Linky,3,Collectif,Base
+LNK-855608,11/02/2026,Dax,703.56,N/A,9,Résidentiel,Tempo
+LNK-802855,24/01/2026,pessac,84.96,Linky,15,Résidentiel,Base
+LNK-719887,2025-12-14,pessac,85.07,Linky,36,Professionnel,Base
+LNK-504390,25/11/2025,Bergerac,59.31,Linky,18,Résidentiel,Base
+LNK-381521,16/03/2026,BERGERAC,17.52,Linky,N/A,Collectif,Base
+LNK-860480,2025-10-24,PERIGUEUX,537.64,Linky,12,Collectif,Tempo
+LNK-439173,2026-01-17,BERGERAC,63.26,Ancien électronique,36,Résidentiel,HP/HC
+LNK-193946,28/07/2025,agen,33.82,Linky,3,Professionnel,Base
+LNK-221531,2025/07/19,bergerac,23.28,Linky,36,Collectif,HP/HC
+LNK-356092,2025-10-05,Merrignac,N/A,NaN,6,Professionnel,Base
+LNK-832695,08 Nov 2025,AGEN,23.33,N/A,6,Collectif,Tempo
+LNK-104750,20-06-2025,BAYONNE,16.51,Linky,36,Résidentiel,HP/HC
+LNK-871457,18-04-2026,Agen,69.92,Linky,3,Professionnel,Tempo
+LNK-135217,2025-10-19,Boradeaux,42.51,Linky,18,Résidentiel,HP/HC
+LNK-282994,18/02/2026,pessac,NaN,Linky,6,Résidentiel,Base
+LNK-575797,2026-05-24,talence,35.6,Ancien mécanique,24,Professionnel,Base
+LNK-624792,20/11/2025,Périgeux,43.73,Ancien mécanique,36,Professionnel,Base
+LNK-366659,2026-03-29,PAU,16.8,Linky,36,Collectif,Base
+LNK-690660,2026/01/27,TALENCE,47.84,Linky,36,NaN,Tempo
+LNK-728455,05-05-2026,agen,42.08,Ancien électronique,6,Professionnel,Tempo
+LNK-987060,2025-12-29,BORDEAUX,72.96,Linky,9,Résidentiel,Base
+LNK-159250,27/01/2026,Pau,71.55,Linky,9,Professionnel,Base
+LNK-299559,17/11/2025,DAX,19.08,Linky,24,Résidentiel,Tempo
+LNK-124394,2026-05-09,talence,33.67,Linky,15,Professionnel,Tempo
+LNK-822730,2025-12-11,Talence,66.15,Linky,36,Collectif,HP/HC
+LNK-414767,2025-06-30,BAYONNE,21.91,Linky,9,Collectif,HP/HC
+LNK-866110,15/06/2025,mont-de-marsan,38.79,Linky,6,Résidentiel,HP/HC
+LNK-260633,28-05-2026,dax,39.39,Ancien mécanique,3,Professionnel,Tempo
+LNK-722774,25/06/2025,Dax,27.14,Linky,15,Professionnel,Tempo
+LNK-320256,2025-11-24,bordeaux,11.13,Ancien électronique,9,Résidentiel,Base
+LNK-883278,05 Jul 2025,dax,1.54,N/A,3,Professionnel,Tempo
+LNK-930541,2025-08-11,BORDEAUX,4.36,Linky,36,Collectif,Base
+LNK-939133,2026-02-28,Bayonne,40.52,Linky,18,Résidentiel,Base
+LNK-674219,23/07/2025,Bordeaux,28.01,Linky,24,Résidentiel,HP/HC
+LNK-571095,2025-10-14,Dax,34.73,Linky,12,NaN,Tempo
+LNK-715642,19/01/2026,agen,48.52,Ancien mécanique,3,Résidentiel,Base
+LNK-892952,03-04-2026,Pesac,22.17,Linky,24,Collectif,HP/HC
+LNK-393116,2025/10/31,Bayone,47.13,Ancien électronique,15,Collectif,Tempo
+LNK-591269,2026/02/25,agen,68.57,Ancien mécanique,18,Résidentiel,Tempo
+LNK-233755,07-08-2025,LIBOURNE,31.53,Linky,6,Collectif,Base
+LNK-348411,2025/11/02,AGEN,-,Linky,24,Professionnel,HP/HC
+LNK-687686,09/02/2026,BAYONNE,59.14,Ancien électronique,18,Résidentiel,Base
+LNK-687159,16/01/2026,Pessac,107.43,Linky,6,Collectif,HP/HC
+LNK-232464,2025-09-30,mont-de-marsan,25.82,Linky,3,Professionnel,Tempo
+LNK-204866,19/02/2026,MONT DE MARSAN,80.23,Linky,3,Résidentiel,Base
+LNK-285961,15/04/2026,libourne,36.38,Linky,9,Professionnel,HP/HC
+LNK-194830,21-01-2026,TALENCE,111.67,Linky,24,Collectif,HP/HC
+LNK-291905,16-09-2025,Périgeux,31.53,Linky,15,N/A,Tempo
+LNK-695445,03-08-2025,Boradeaux,16.64,Linky,18,Professionnel,Tempo
+LNK-666815,10-04-2026,Périgueux,40.72,NaN,6,Résidentiel,HP/HC
+LNK-597526,2025-11-29,bergerac,20.38,Ancien mécanique,9,Collectif,HP/HC
+LNK-347256,2025-12-29,Dax,60.86,Linky,3,,HP/HC
+LNK-591408,06-09-2025,Dax,39.91,Linky,36,Professionnel,HP/HC
+LNK-256941,2025-11-05,Pessac,37.68,Ancien électronique,-,Professionnel,Tempo
+,,TEST_VILLE,abc,Inconnu,-1,,
+LNK-483791,16/01/2026,bayonne,83.5,Linky,3,Résidentiel,Tempo
+LNK-259325,2026-05-18,BAYONNE,39.18,Linky,,Collectif,Tempo
+LNK-501798,01/01/2026,PESSAC,57.83,Linky,12,Professionnel,Base
+LNK-708783,01-11-2025,bordeaux,48.21,Ancien mécanique,,Résidentiel,HP/HC
+LNK-637422,2026-03-22,bordeaux,32.72,Linky,9,Professionnel,HP/HC
+LNK-337547,2025-08-10,Pau,31.59,Linky,3,Collectif,HP/HC
+LNK-774601,24/06/2025,Mérignac,462.38,Linky,9,Résidentiel,Tempo
+LNK-485548,2025-08-20,Dax,,Ancien mécanique,12,Collectif,Tempo
+LNK-831380,01/10/2025,PERIGUEUX,25.8,Ancien mécanique,3,Professionnel,Tempo
+LNK-137912,08-05-2026,bergerac,26.54,Linky,6,Résidentiel,HP/HC
+LNK-587194,11-06-2025,merignac,37.51,Linky,6,Collectif,HP/HC
+LNK-662975,29/12/2025,Pau,95.62,Linky,6,Résidentiel,Base
+LNK-950736,2025-12-24,Boradeaux,53.98,Linky,6,Résidentiel,Base
+LNK-237935,2025-09-03,Talence,,Linky,12,Résidentiel,Tempo
+LNK-817041,05/08/2025,Bordeaux,206.62,Linky,9,Professionnel,HP/HC
+LNK-792325,2025-08-27,dax,30.08,Linky,3,Collectif,HP/HC
+LNK-193776,25/07/2025,agen,29.42,Ancien mécanique,12,Collectif,HP/HC
+LNK-688297,2026-04-27,mont-de-marsan,39.7,Linky,3,Collectif,Tempo
+LNK-513316,09/12/2025,Agen,93.92,Ancien mécanique,,Professionnel,Tempo
+LNK-714127,17/09/2025,dax,21.63,Linky,9,Professionnel,Base
+LNK-835538,2025-09-05,merignac,46.05,Linky,9,,HP/HC
+LNK-828909,15/09/2025,bayonne,24.64,Linky,9,-,Base
+LNK-889306,18/05/2026,mont-de-marsan,22.58,Linky,24,Professionnel,HP/HC
+LNK-237120,2026/02/12,mont-de-marsan,45.17,Linky,6,Collectif,Base
+LNK-284967,16-12-2025,bordeaux,39.87,Ancien mécanique,6,Résidentiel,Base
+LNK-120562,11/05/2026,BAYONNE,29.34,Ancien électronique,24,Résidentiel,HP/HC
+LNK-151332,10 Mar 2026,Bergerac,572.52,Linky,,Collectif,Base
+LNK-461145,26/04/2026,Pau,37.35,Linky,24,Résidentiel,Tempo
+LNK-840356,24/08/2025,bayonne,35.55,Linky,36,Professionnel,Tempo
+LNK-975126,2026-03-27,merignac,41.5,Linky,3,Résidentiel,Base
+TEST,,???,,,,,
+LNK-962994,06/06/2025,DAX,33.71,Linky,18,Résidentiel,Base
+LNK-121722,11/02/2026,perigueux,42.84,Linky,24,Résidentiel,HP/HC
+LNK-224630,2025/11/28,BAYONNE,23.03,Ancien électronique,12,Collectif,HP/HC
+LNK-687709,2025-06-18,libourne,26.82,Linky,6,Collectif,HP/HC
+LNK-351165,2025-10-23,Périgueux,1925.08,Linky,12,NaN,Base
+LNK-508251,10/03/2026,dax,34.89,Ancien électronique,36,Professionnel,Tempo
+LNK-489641,2026-05-02,PERIGUEUX,65.11,Ancien mécanique,NaN,Résidentiel,Base
+LNK-619760,27-02-2026,Mont-de-Marsan,107.49,Linky,18,Collectif,Tempo
+LNK-583100,2026/03/28,pau,25.79,Ancien mécanique,12,Collectif,Tempo
+LNK-329565,28 Jul 2025,Libourne,37.2,Linky,24,Résidentiel,Base
+LNK-600025,2026-03-31,Mont de Marsan,49.38,Linky,24,Collectif,Tempo
+LNK-947718,2025-09-28,Bayone,38.84,Ancien mécanique,12,Collectif,Base
+LNK-653349,2026-04-24,AGEN,25.83,Linky,36,Collectif,Base
+LNK-794809,18/04/2026,bordeaux,34.24,Linky,12,Professionnel,Tempo
+LNK-180708,2026-02-08,Mérignac ,100.26,Ancien électronique,6,Professionnel,Base
+LNK-272129,2026-02-08,Bordeaux,49.87,Linky,24,Résidentiel,HP/HC
+LNK-217614,25/06/2025,Mont-de-Marsan,43.46,Linky,12,Collectif,Tempo
+LNK-216970,29/10/2025,libourne,40.81,Ancien électronique,15,Collectif,Base
+LNK-776748,2026-04-07,Libourne,31.11,Ancien mécanique,3,Collectif,Tempo
+LNK-620021,2026-01-19,Merrignac,NaN,Ancien électronique,36,Résidentiel,Base
+LNK-345770,2025-12-20,TALENCE,40.76,Linky,6,-,Base
+LNK-223586,2025-10-01,pessac,42.72,Linky,24,Professionnel,Tempo
+LNK-751254,30/05/2026,merignac,35.58,Linky,18,Résidentiel,Base
+LNK-910765,2026-01-12,Libourne,121.49,Linky,12,Collectif,Base
+LNK-357989,07/11/2025,AGEN,31.98,Ancien électronique,9,Collectif,HP/HC
+LNK-780776,2025-12-27,mont-de-marsan,95.27,Linky,9,Professionnel,HP/HC
+LNK-318247,2025-09-20,Périgueux,50.01,Ancien mécanique,-,Professionnel,Base
+LNK-603346,2025-10-11,Bayone,324.06,Linky,15,Collectif,Base
+LNK-385166,2025-09-28,Périgeux,34.42,Ancien mécanique,6,Résidentiel,Base
+LNK-608091,05/11/2025,merignac,35.61,Linky,18,N/A,HP/HC
+LNK-430654,26/09/2025,bordeaux,23.18,NaN,15,Résidentiel,Base
+LNK-377370,25-08-2025,agen,22.68,-,12,Professionnel,HP/HC
+LNK-528009,2025-08-30,dax,20.02,Linky,9,Collectif,Tempo
+LNK-633771,19 Dec 2025,Talence,85.42,Linky,6,Professionnel,Tempo
+LNK-283208,12-08-2025,bergerac,30.99,Linky,12,Professionnel,Base
+LNK-559507,01 Jan 2026,Mérignac ,107.24,Linky,24,Résidentiel,HP/HC
+LNK-133099,2026-05-23,Boradeaux,27.69,Ancien électronique,6,NaN,Base
+LNK-356469,2026-04-08,dax,52.22,Ancien électronique,15,Collectif,HP/HC
+LNK-508768,13/06/2025,PERIGUEUX,40.56,Linky,36,Collectif,HP/HC
+LNK-179838,15-08-2025,Pesac,29.19,Ancien mécanique,36,Professionnel,Base
+LNK-698745,2026-05-11,LIBOURNE,48.37,Ancien mécanique,9,Résidentiel,Tempo
+LNK-436551,2026-01-18,Bordeaux,73.75,Linky,12,Collectif,Tempo
+LNK-716551,12 Jun 2025,Mont de Marsan,28.3,Linky,36,Résidentiel,Tempo
+LNK-573547,13/02/2026,LIBOURNE,84.95,Linky,3,Collectif,HP/HC
+LNK-292988,05 Mar 2026,Mont de Marsan,49.1,Linky,,-,HP/HC
+LNK-956727,2026/01/13,PERIGUEUX,68.44,Linky,15,Résidentiel,Tempo
+LNK-530321,2025-11-28,PAU,51.88,Linky,18,Résidentiel,Base
+LNK-620529,2026-04-07,Mont-de-Marsan,41.85,Linky,18,Collectif,Base
+LNK-711607,2025-07-24,BERGERAC,21.2,Linky,9,Résidentiel,HP/HC
+LNK-757629,2026-03-07,Mérignac ,,Linky,24,Professionnel,HP/HC
+LNK-932794,07/10/2025,MERIGNAC,,Linky,24,Professionnel,HP/HC
+LNK-188857,23/03/2026,Bergerac,50.14,-,36,Résidentiel,Tempo
+LNK-822007,11-09-2025,PERIGUEUX,23.79,Linky,36,Collectif,Tempo
+LNK-570880,03/04/2026,Bergerac,23.42,Linky,3,Professionnel,Tempo
+LNK-491399,2026/05/04,BAYONNE,32.77,Linky,24,Résidentiel,Tempo
+LNK-856287,03/08/2025,Bayone,22.36,Linky,NaN,Résidentiel,HP/HC
+LNK-162715,16/08/2025,Dax,46.54,Ancien mécanique,3,Collectif,HP/HC
+LNK-678100,15/10/2025,MERIGNAC,32.18,Ancien mécanique,N/A,Résidentiel,Tempo
+LNK-631533,2025-11-20,TALENCE,37.68,Linky,15,Collectif,HP/HC
+LNK-145864,2025-08-07,Merrignac,24.34,Linky,3,Résidentiel,Base
+LNK-882051,01/05/2026,MERIGNAC,1927.41,Linky,9,Collectif,HP/HC
+LNK-206928,2026-04-09,pau,38.41,Ancien mécanique,15,Professionnel,Tempo
+LNK-928961,28/06/2025,DAX,29.85,Ancien électronique,36,Professionnel,HP/HC
+LNK-818699,04-01-2026,Agen,85.78,Ancien électronique,24,Collectif,Base
+LNK-916782,16/08/2025,Bordeaux,30.46,Ancien électronique,18,Collectif,Base
+LNK-629057,2026-04-27,Périgueux,35.18,Linky,9,Professionnel,HP/HC
+LNK-884853,26 Jun 2025,PESSAC,26.04,Linky,24,Collectif,Tempo
+LNK-746416,2026-01-27,Libourne,48.16,Linky,24,Professionnel,Base
+LNK-663706,2025-08-07,TALENCE,34.54,Linky,12,Résidentiel,Tempo
+LNK-108922,06-04-2026,merignac,,Linky,18,Professionnel,Tempo
+LNK-538272,29-09-2025,Mont de Marsan,,Linky,9,Résidentiel,Base
+LNK-430654,26/09/2025,bordeaux,23.18,NaN,15,Résidentiel,Base
+LNK-350887,29/06/2025,LIBOURNE,,Ancien mécanique,12,Professionnel,Base
+LNK-567383,03-07-2025,MERIGNAC,19.46,Linky,36,Collectif,Base
+LNK-153045,30 Apr 2026,Bayonne,41.28,Ancien électronique,12,NaN,HP/HC
+LNK-226395,25-09-2025,BERGERAC,-,Linky,3,Professionnel,Tempo
+LNK-744206,01-06-2025,Bordeaux,-,Linky,-,Collectif,Tempo
+LNK-156962,19/01/2026,bordeaux,N/A,Linky,24,NaN,Base
+LNK-397468,20/03/2026,Pessac,37.12,Ancien mécanique,24,Résidentiel,Tempo
+LNK-603399,2026-01-24,pessac,75.21,Linky,,Résidentiel,HP/HC
+LNK-943039,2025-08-01,TALENCE,31.01,Linky,6,Professionnel,HP/HC
+LNK-268049,2025-09-04,AGEN,11.96,Linky,36,Professionnel,HP/HC
+,,,N/A,Inconnu,,,
+LNK-305349,2026-01-13,Pessac,N/A,Ancien électronique,3,Collectif,HP/HC
+LNK-691616,2025-12-17,Pau,70.31,Linky,,Résidentiel,HP/HC
+LNK-586758,2026/01/06,PAU,79.07,Ancien électronique,3,Professionnel,Tempo
+LNK-149246,2025/10/21,MONT DE MARSAN,35.16,Linky,,Résidentiel,HP/HC
+LNK-704565,2026-04-04,Bergerac,507.2,Ancien mécanique,12,Professionnel,Tempo
+LNK-363647,2025-08-10,Mérignac,30.37,Linky,9,Résidentiel,Tempo
+LNK-822131,03/11/2025,Bordeaux ,48.23,Linky,3,Professionnel,Tempo
+LNK-370625,2025/12/25,TALENCE,67.19,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-942216,2025/09/03,agen,31.93,Ancien électronique,36,Professionnel,HP/HC
+LNK-250378,2025/07/02,AGEN,40.7,Ancien mécanique,6,Professionnel,Tempo
+LNK-386221,2026-02-14,BAYONNE,60.62,Linky,15,Collectif,HP/HC
+LNK-975474,20/08/2025,Bayonne,11.12,Linky,15,Résidentiel,HP/HC
+LNK-874159,2025/06/05,Mérignac ,16.92,Linky,18,Résidentiel,Tempo
+LNK-560352,08/10/2025,MERIGNAC,21.87,Linky,24,Résidentiel,Base
+LNK-262656,2025-10-20,PAU,34.46,Ancien mécanique,3,Collectif,HP/HC
+LNK-178693,2025/07/22,Boradeaux,37.91,Ancien électronique,N/A,Professionnel,Base
+LNK-379108,2025-10-01, Mérignac,41.92,Ancien mécanique,24,Professionnel,Base
+LNK-938416,17-03-2026,Agen,44.64,Linky,3,Résidentiel,Tempo
+LNK-172827,2026-01-27,Agen,81.29,Linky,18,Professionnel,Base
+LNK-880679,14/02/2026,AGEN,,Linky,9,Collectif,HP/HC
+LNK-125905,20-02-2026,mont-de-marsan,1761.46,Linky,6,Résidentiel,Base
+LNK-510154,23-01-2026,agen,,Linky,,Professionnel,Tempo
+LNK-808962,2025-06-17,Périgeux,20.37,Ancien mécanique,15,Collectif,HP/HC
+LNK-628291,29-05-2026,Bayone,32.08,Ancien électronique,,Collectif,HP/HC
+LNK-862861,2025-09-20,Bergerac,71.68,Linky,36,Professionnel,Base
+LNK-960270,27-04-2026,PAU,34.92,Linky,15,Professionnel,Tempo
+LNK-948239,26/06/2025,Mont-de-Marsan,34.06,Linky,12,Résidentiel,Base
+LNK-224012,2025-06-17,PERIGUEUX,27.16,-,15,Collectif,Tempo
+LNK-941870,21/09/2025,Talence,40.74,Linky,6,Collectif,HP/HC
+LNK-545567,19/07/2025,AGEN,12.25,Linky,3,Résidentiel,Base
+LNK-440052,18-04-2026,Pau,43.74,,36,Professionnel,Tempo
+LNK-382795,2025-09-12,AGEN,50.25,Linky,36,Professionnel,HP/HC
+LNK-489227,2026-04-14,Mérignac ,44.41,Ancien électronique,15,Professionnel,Base
+LNK-963239,2025/09/09, Mérignac,1.86,Linky,,Résidentiel,Tempo
+LNK-376852,2025-11-22,Périgeux,868.32,Ancien électronique,3,Collectif,HP/HC
+LNK-263784,15/08/2025,Mérignac,22.71,Linky,9,Résidentiel,HP/HC
+LNK-337686,2026-01-05,Talence,67.06,Ancien électronique,24,Collectif,Tempo
+LNK-253824,22/05/2026,Merrignac,33.13,Linky,6,Professionnel,HP/HC
+LNK-582357,21-03-2026,Mérignac ,38.53,Linky,24,Collectif,Tempo
+LNK-374375,2026-03-05,pau,36.26,Linky,3,Professionnel,Base
+LNK-790474,08-03-2026,Périgeux,41.12,Linky,12,Professionnel,Base
+LNK-139169,2025-08-06,PESSAC,N/A,Ancien électronique,6,Résidentiel,HP/HC
+LNK-618970,2025-08-05,libourne,36.73,Linky,,N/A,Tempo
+LNK-904330,26/12/2025,bergerac,70.91,Linky,9,Collectif,HP/HC
+LNK-848440,2026-03-03,Périgueux,35.92,Linky,36,Résidentiel,Tempo
+LNK-832133,20/02/2026,Dax,71.79,NaN,6,,Base
+LNK-821132,11/11/2025,libourne,20.43,Linky,6,Collectif,Tempo
+LNK-616293,20/12/2025,PERIGUEUX,109.77,Ancien mécanique,,Résidentiel,Base
+LNK-246659,08/03/2026,Bayone,40.99,Ancien mécanique,15,Collectif,HP/HC
+LNK-235581,22/04/2026,Pau,57.67,Linky,36,Résidentiel,HP/HC
+LNK-334751,2025/07/28,bergerac,17.21,NaN,3,Collectif,Base
+LNK-505816,2025/06/11,bordeaux,24.01,Ancien mécanique,18,Collectif,Tempo
+LNK-503116,2025/08/26,Bayonne,30.46,Linky,3,Résidentiel,HP/HC
+LNK-566547,28/03/2026,Périgueux,39.77,Linky,NaN,Professionnel,Base
+LNK-247147,10/08/2025,Bayonne,26.51,Linky,36,Collectif,HP/HC
+LNK-422090,2025/08/11,Périgeux,24.61,Ancien mécanique,24,Résidentiel,Base
+LNK-118388,2026-01-01,PERIGUEUX,37.58,Linky,18,NaN,Tempo
+LNK-743387,20/10/2025,dax,44.74,Linky,12,Résidentiel,Base
+LNK-696842,2025-06-20,Périgeux,22.36,Linky,18,Professionnel,HP/HC
+LNK-645792,2025-07-05,LIBOURNE,30.49,Ancien électronique,9,,Tempo
+LNK-490479,2025-08-12,Talence,30.03,Linky,3,-,HP/HC
+LNK-993631,22/01/2026,Périgeux,15.75,Ancien mécanique,3,Résidentiel,Tempo
+LNK-817552,2025-11-28,merignac,22.13,Linky,3,-,HP/HC
+LNK-321766,12 Jun 2025,Talence,24.63,Linky,24,Résidentiel,HP/HC
+LNK-296911,2025-11-12,Libounre,1028.63,Linky,,Professionnel,HP/HC
+LNK-857120,2025-07-06,TALENCE,24.15,Ancien électronique,36,Professionnel,Base
+LNK-379341,2025-08-07,libourne,23.19,Linky,3,Professionnel,HP/HC
+LNK-142943,2025-12-28,Pessac,86.42,Ancien électronique,18,Collectif,HP/HC
+LNK-499915,03-04-2026,Agen,,Linky,3,Résidentiel,Base
+LNK-142943,2025/10/17,MONT DE MARSAN,17.07,Ancien électronique,15,Collectif,HP/HC
+LNK-239816,24/01/2026,Bordeaux ,58.27,Ancien électronique,36,Collectif,Tempo
+LNK-683010,06-01-2026,Libounre,90.46,Linky,3,Résidentiel,Tempo
+LNK-999349,2026-04-03,bergerac,42.15,Ancien électronique,6,Résidentiel,HP/HC
+LNK-211931,19-11-2025, Mérignac,39.79,Ancien électronique,12,Collectif,HP/HC
+LNK-876459,03/10/2025,Agen,24.81,Linky,24,Collectif,Base
+LNK-266028,2025/08/04,Bayonne,27.74,Ancien mécanique,24,Collectif,Tempo
+LNK-289570,26/09/2025,Talence,41.05,Linky,15,Résidentiel,Tempo
+LNK-473185,14/09/2025,AGEN,54.7,Ancien mécanique,18,Résidentiel,HP/HC
+LNK-610297,2026-01-20,Bordeaux ,58.68,Linky,24,Collectif,Base
+LNK-990396,16-02-2026,Boradeaux,64.7,Linky,6,Collectif,HP/HC
+LNK-848365,22-02-2026,pessac,110.45,Ancien électronique,18,Professionnel,Base
+LNK-693616,2026-04-17,Bayone,25.68,Linky,12,Résidentiel,Tempo
+LNK-942127,02/05/2026, Mérignac,29.57,Linky,,Collectif,HP/HC
+LNK-321634,25-06-2025,PERIGUEUX,19.25,Ancien mécanique,24,Résidentiel,HP/HC
+LNK-761938,10/04/2026,Périgeux,37.69,Linky,18,Collectif,HP/HC
+LNK-241260,2025-12-04,Agen,84.04,Ancien électronique,15,Collectif,HP/HC
+LNK-879704,17 Aug 2025,PERIGUEUX,26.31,Ancien électronique,36,Professionnel,HP/HC
+LNK-339513,23-09-2025,Bergerac,25.97,Ancien mécanique,9,Résidentiel,HP/HC
+LNK-959926,2025-08-29,libourne,28.71,Ancien mécanique,12,,HP/HC
+LNK-589887,2026/03/04,Périgeux,31.6,Linky,9,Collectif,Tempo
+LNK-100832,01/11/2025,talence,38.75,Linky,15,Professionnel,HP/HC
+LNK-723945,2026/05/29,Bergerac,30.73,Ancien mécanique,6,Collectif,Tempo
+LNK-131652,2025-08-15,Dax,30.23,Linky,9,Professionnel,Tempo
+LNK-103662,2025-06-21,DAX,30.07,Linky,9,Professionnel,Base
+LNK-426711,11 Feb 2026,Périgeux,NaN,Ancien électronique,3,Professionnel,HP/HC
+LNK-954923,07 Jul 2025,Libourne,40.01,Ancien mécanique,36,Professionnel,Tempo
+LNK-487692,2025/10/05,Bergerac,47.15,Linky,24,Professionnel,HP/HC
+LNK-875028,30/08/2025,AGEN,35.8,Linky,36,Résidentiel,Base
+LNK-229737,02/09/2025,perigueux,691.08,Ancien mécanique,6,Collectif,Tempo
+LNK-972490,2026/02/08,bordeaux,89.72,Linky,12,Professionnel,Base
+LNK-125035,09/11/2025,libourne,33.2,Linky,9,Professionnel,Tempo
+LNK-717454,04 Jul 2025,Pesac,24.68,Linky,-,Collectif,HP/HC
+LNK-373374,2026-01-16,talence,54.22,Linky,18,Résidentiel,Tempo
+LNK-473185,14/09/2025,AGEN,54.7,Ancien mécanique,18,Résidentiel,HP/HC
+LNK-574419,2026-02-09,Mont-de-Marsan,2529.08,Ancien électronique,N/A,Professionnel,HP/HC
+LNK-219841,2025/07/13,agen,17.67,Linky,-,NaN,Tempo
+LNK-686585,2026-03-18,Pesac,34.93,Linky,24,N/A,Tempo
+LNK-331282,20-07-2025,Agen,30.04,Linky,24,Collectif,Base
+LNK-938366,2025-10-23,pessac,28.47,Ancien électronique,12,Résidentiel,Base
+LNK-503149,25 Jun 2025,Mont de Marsan,5.87,Linky,15,Résidentiel,Base
+LNK-151310,2025-10-08,Libounre,30.84,Linky,36,Collectif,HP/HC
+LNK-655430,2025-08-08,agen,15.61,Linky,12,Résidentiel,HP/HC
+LNK-602867,2025-07-25,TALENCE,NaN,Linky,6,Résidentiel,Base
+SUPPRIMÉ,32/01/2025,???,,,abc,,???
+LNK-931016,2025-09-01,dax,44.86,Ancien électronique,12,Professionnel,Tempo
+LNK-640472,2026-04-29,Mérignac,19.47,Linky,24,Résidentiel,Base
+LNK-156304,21/07/2025,bayonne,33.88,Linky,18,Résidentiel,Tempo
+LNK-810735,2025-06-27,Pau,29.28,Linky,36,Professionnel,Base
+LNK-561237,2025-07-11,Bergerac,26.66,Linky,12,Résidentiel,HP/HC
+LNK-328621,13-02-2026,BERGERAC,39.05,Linky,24,Résidentiel,HP/HC
+LNK-615856,17-07-2025,agen,19.65,Linky,6,Collectif,HP/HC
+LNK-824050,2025/11/20,bergerac,387.78,Ancien mécanique,15,Professionnel,Base
+LNK-667167,2025-06-25,Agen,,Linky,NaN,Collectif,Base
+LNK-398916,2025-06-15,Libourne,38.37,,12,Professionnel,Tempo
+LNK-116814,2025-08-07,BERGERAC,681.66,Linky,3,Résidentiel,HP/HC
+LNK-142773,2026-01-13,Bordeaux ,62.74,Ancien électronique,6,Professionnel,Base
+LNK-757582,14/01/2026,Libourne,5.73,Linky,3,NaN,Tempo
+LNK-405891,2025/06/21,TALENCE,25.35,Linky,36,Collectif,Base
+LNK-174694,2025/12/27,agen,100.16,Ancien mécanique,15,Collectif,HP/HC
+LNK-148648,2025-11-30,bergerac,15.25,Linky,15,Résidentiel,Base
+LNK-664593,29 Aug 2025,agen,17.61,Linky,36,Résidentiel,HP/HC
+LNK-886530,2025/12/28,BORDEAUX,50.71,Linky,9,Résidentiel,Base
+LNK-394401,2025/12/17,AGEN,80.78,Ancien mécanique,36,Collectif,Tempo
+LNK-153045,30 Apr 2026,Bayonne,41.28,Ancien électronique,12,NaN,HP/HC
+LNK-628370,05/03/2026,Agen,32.39,Linky,24,Collectif,Tempo
+LNK-259704,22-04-2026,PAU,31.94,Linky,18,Collectif,HP/HC
+LNK-319158,2026-03-29,Merrignac,16.91,Ancien mécanique,3,Résidentiel,Tempo
+LNK-156590,25/11/2025,Périgeux,,Linky,9,Professionnel,HP/HC
+LNK-261169,13/11/2025,Pessac,27.96,N/A,15,Professionnel,Tempo
+LNK-936726,28/10/2025,Mérignac ,22.8,Linky,12,Professionnel,Tempo
+LNK-193653,16/04/2026,pessac,27.63,Linky,36,Collectif,HP/HC
+LNK-464032,02/02/2026,bayonne,73.45,Linky,NaN,Collectif,Base
+LNK-415974,2025-08-14,Libounre,20.75,Ancien mécanique,24,Collectif,Base
+LNK-793291,26/02/2026,talence,79.48,Ancien mécanique,12,NaN,Base
+LNK-848301,2025/08/19,agen,11.21,Linky,36,Professionnel,Base
+LNK-828543,2025-07-27,pau,33.38,Linky,12,Collectif,Tempo
+LNK-495737,10/03/2026,MERIGNAC,26.85,Linky,15,Collectif,Base
+LNK-376519,2025-06-26,Dax,25.42,Ancien mécanique,,Collectif,Base
+LNK-383049,18/05/2026,Pau,48.84,Linky,-,Résidentiel,Tempo
+LNK-827659,18-08-2025,TALENCE,34.37,Linky,24,Résidentiel,Base
+LNK-454157,2025/10/27,perigueux,26.64,Ancien mécanique,12,Collectif,HP/HC
+LNK-911673,16 Oct 2025,BERGERAC,32.66,Ancien électronique,12,Collectif,Base
+LNK-714549,05-11-2025,Bayone,17.89,Ancien électronique,6,Résidentiel,Tempo
+LNK-354834,29-07-2025,talence,573.16,Ancien mécanique,3,Professionnel,Tempo
+TEST,,,abc,,,,
+LNK-928961,28/06/2025,DAX,29.85,Ancien électronique,36,Professionnel,HP/HC
+LNK-834061,2025/11/16,LIBOURNE,25.07,Linky,36,,HP/HC
+LNK-323788,2026-01-31,Bordeaux,1058.46,Linky,24,Collectif,Base
+LNK-325909,2026/01/30,libourne,52.83,Linky,6,Professionnel,Base
+LNK-574386,04/02/2026,perigueux,100.83,Linky,15,Professionnel,Tempo
+LNK-299829,22/06/2025,libourne,24.48,Linky,36,Collectif,HP/HC
+LNK-321634,25-06-2025,PERIGUEUX,19.25,Ancien mécanique,24,Résidentiel,HP/HC
+LNK-430365,01/04/2026,PAU,30.17,Ancien électronique,36,Collectif,Tempo
+LNK-362111,2025-07-13,pau,29.99,Ancien mécanique,12,Résidentiel,HP/HC
+LNK-525331,2025-10-20,perigueux,54.22,Ancien mécanique,15,Résidentiel,HP/HC
+LNK-403527,03 Jul 2025,Agen,22.54,N/A,6,Collectif,Tempo
+LNK-183057,03/01/2026,TALENCE,28.72,Linky,15,Professionnel,Base
+LNK-318321,2025-12-05,Périgeux,58.61,Ancien électronique,9,Professionnel,Tempo
+LNK-755853,2025/12/10,PAU,15.52,Linky,6,Résidentiel,HP/HC
+LNK-538446,06 Oct 2025,bergerac,9.94,Ancien mécanique,18,Résidentiel,Base
+LNK-543197,2025-12-05,agen,142.98,Linky,,Collectif,Tempo
+LNK-849181,08/12/2025,talence,61.9,Ancien électronique,9,Résidentiel,Tempo
+LNK-929937,2025-08-21, Mérignac,26.64,Linky,9,Résidentiel,Base
+LNK-165442,2025/12/07,pessac,2105.11,Ancien électronique,6,Professionnel,Base
+LNK-124828,11/01/2026,dax,NaN,Linky,6,N/A,HP/HC
+LNK-845269,29-07-2025,Talence,20.35,Linky,6,Professionnel,HP/HC
+LNK-492990,18-05-2026,Talence,28.65,Ancien électronique,6,Collectif,Base
+LNK-436465,2025/08/24,dax,18.04,Linky,15,Résidentiel,Tempo
+LNK-566529,09/02/2026,PAU,87.5,Ancien électronique,12,Résidentiel,Tempo
+LNK-528902,2026/04/14,Libounre,42.91,Ancien électronique,18,Résidentiel,Tempo
+LNK-425889,31/07/2025,bergerac,,,,Résidentiel,Base
+LNK-404285,2025-10-16,AGEN,36.03,Linky,3,-,Tempo
+LNK-397249,2025-07-15,Mont-de-Marsan,21.15,Linky,36,N/A,Base
+LNK-930380,26-09-2025,dax,47.1,Linky,12,Résidentiel,Tempo
+LNK-258269,30/09/2025,Bergerac,18.19,Linky,3,Collectif,HP/HC
+LNK-701828,27/04/2026,Agen,NaN,Linky,18,Résidentiel,Base
+LNK-436007,05-02-2026, Mérignac,53.38,Linky,15,Collectif,Tempo
+LNK-331148,16/01/2026,Mont de Marsan,3832.2,Linky,18,Professionnel,Base
+LNK-712955,13-12-2025,mont-de-marsan,107.76,Linky,3,Collectif,Tempo
+LNK-215740,21/10/2025,Pau,40.29,Linky,24,Professionnel,Tempo
+LNK-641866,06/07/2025,libourne,29.52,,3,Résidentiel,HP/HC
+LNK-489577,18 Jul 2025,Agen,8.33,Linky,15,Résidentiel,HP/HC
+LNK-328929,2025/07/02,Mont de Marsan,28.77,Linky,18,Professionnel,Base
+LNK-919506,2025-09-25,PAU,40.36,Ancien mécanique,12,Collectif,Tempo
+LNK-905459,2025-10-06,Mérignac,39.81,Linky,3,Résidentiel,HP/HC
+LNK-837435,2025-12-01,Libounre,,Ancien électronique,15,Professionnel,Tempo
+LNK-157706,08/04/2026,bordeaux,29.88,Linky,15,Résidentiel,Base
+LNK-574978,2026-02-28,PESSAC,43.04,Linky,15,-,Tempo
+LNK-767349,2025-08-25,Dax,484.2,Linky,6,Résidentiel,Base
+LNK-902156,2025-07-13,bergerac,27.52,Linky,15,N/A,Tempo
+LNK-989897,25 Apr 2026,PAU,43.39,Linky,3,Résidentiel,Base
+LNK-534098,2025-08-25,Périgeux,18.96,Linky,6,Résidentiel,Base
+LNK-436551,2026-01-18,Bordeaux,73.75,Linky,12,Collectif,Tempo
+LNK-926596,2025/11/23,Pesac,35.28,NaN,3,Résidentiel,Base
+LNK-403936,28/10/2025,Périgueux,48.27,Linky,6,Collectif,Base
+LNK-240829,14-05-2026,libourne,44.63,Linky,6,Résidentiel,Tempo
+LNK-510702,08-10-2025,Mérignac,22.94,Linky,3,Professionnel,Tempo
+LNK-202708,31/03/2026,PESSAC,30.53,Ancien électronique,18,Professionnel,Base
+,date?,TEST_VILLE,abc,,,,???
+LNK-661539,2026/04/20,bordeaux,53.8,Ancien mécanique,36,Résidentiel,HP/HC
+LNK-343500,01-03-2026,Boradeaux,47.16,NaN,9,Professionnel,Base
+LNK-198867,20/06/2025,LIBOURNE,34.88,Linky,15,Résidentiel,Tempo
+LNK-440134,13-02-2026,Bayonne,77.09,Linky,15,Collectif,Base
+LNK-876696,21/12/2025,MONT DE MARSAN,32.91,Linky,24,Professionnel,Tempo
+LNK-828909,15/09/2025,bayonne,24.64,Linky,9,-,Base
+LNK-920258,21-11-2025,Pesac,42.02,Linky,24,Résidentiel,Tempo
+LNK-239070,30/10/2025,Talence,30.48,Linky,12,Professionnel,Tempo
+LNK-648399,2026-04-26,agen,NaN,Linky,3,Collectif,HP/HC
+LNK-303272,11-12-2025,talence,79.06,Linky,9,Collectif,HP/HC
+LNK-774238,2025-09-11,Bordeaux,55.47,Linky,9,Résidentiel,Tempo
+LNK-516379,01-06-2025,PAU,30.91,Linky,15,Résidentiel,HP/HC
+LNK-584387,2026-02-11,Pau,49.5,Linky,3,Collectif,Tempo
+LNK-138515,2026-03-27,Agen,26.98,Linky,15,Résidentiel,HP/HC
+LNK-310062,2026/03/22,agen,49.89,-,9,,HP/HC
+LNK-499371,2025-08-14,Bordeaux,24.89,N/A,15,Collectif,HP/HC
+LNK-856215,2026-01-11,MONT DE MARSAN,55.34,Ancien mécanique,36,Résidentiel,Tempo
+LNK-856340,05 Jul 2025,Pau,19.6,Linky,15,Collectif,Base
+LNK-350176,2025-12-26,agen,59.58,Ancien mécanique,12,Professionnel,Tempo
+LNK-946466,2026-04-06,Périgueux,30.93,-,12,Professionnel,HP/HC
+LNK-495572,2026-05-16,pau,52.9,Linky,12,Professionnel,Base
+LNK-786796,2025-09-15,LIBOURNE,41.45,Linky,12,Résidentiel,Base
+LNK-835593,2026-04-02,BORDEAUX,34.32,Ancien électronique,6,Collectif,HP/HC
+LNK-833280,2026-04-12,Pau,459.95,Linky,12,Professionnel,Base
+LNK-436821,12/03/2026,merignac,22.08,Ancien mécanique,3,Résidentiel,HP/HC
+LNK-392026,19/02/2026,Pesac,933.78,Linky,6,Résidentiel,Tempo
+LNK-540279,2025-07-04,Talence,0.9,Linky,3,Professionnel,HP/HC
+LNK-514369,2025-11-14,Bergerac,31.63,Linky,3,Professionnel,HP/HC
+LNK-305222,2025/08/19,Pesac,28.89,Ancien mécanique,18,Professionnel,HP/HC
+LNK-220294,2026-05-09,Agen,39.63,Linky,12,Résidentiel,Tempo
+LNK-327117,2025-08-28,Talence,48.97,Linky,-,Résidentiel,HP/HC
+LNK-406222,08 Oct 2025,Boradeaux,14.23,Linky,9,Résidentiel,Tempo
+LNK-287890,30-05-2026,Bordeaux,34.81,Linky,15,Professionnel,Tempo
+LNK-681409,21 Jun 2025,Talence,27.48,Linky,6,Collectif,Tempo
+LNK-617602,2026-04-04,Bordeaux ,N/A,Linky,6,Résidentiel,HP/HC
+LNK-627276,2026-02-27,DAX,40.98,Linky,6,Collectif,Base
+LNK-511284,2025-08-21,Mérignac ,33.12,Ancien mécanique,24,Professionnel,Base
+LNK-280795,2025/08/29,Pesac,45.77,Ancien électronique,6,Résidentiel,Base
+LNK-803647,11/09/2025,PERIGUEUX,47.11,-,,Professionnel,HP/HC
+LNK-309806,2025/06/29,Bergerac,28.08,Linky,3,Collectif,Tempo
+LNK-568732,24-06-2025,Mont-de-Marsan,10.83,Ancien mécanique,24,Collectif,Base
+LNK-286040,2026/01/30,Pessac,30.63,Linky,9,Collectif,Tempo
+LNK-384660,11 Mar 2026,Bayonne,18.14,Linky,6,Résidentiel,HP/HC
+LNK-321505,22/02/2026,MERIGNAC,75.56,Linky,18,Collectif,Tempo
+LNK-841058,2025-09-09,LIBOURNE,42.5,Ancien électronique,24,Professionnel,Tempo
+LNK-966028,17-07-2025,Bayonne,44.77,Linky,36,Professionnel,HP/HC
+LNK-922974,14-09-2025,PESSAC,40.32,Linky,9,Professionnel,Tempo
+LNK-586823,21/07/2025,DAX,54.25,Linky,12,Professionnel,Base
+LNK-823176,16-01-2026,Talence,1962.44,N/A,36,Résidentiel,Tempo
+LNK-286741,08 Apr 2026,LIBOURNE,33.98,Ancien électronique,18,N/A,HP/HC
+LNK-134256,10-03-2026,Bayonne,46.19,Linky,,Collectif,HP/HC
+LNK-834928,2025-07-08,Dax,23.34,Linky,,Professionnel,HP/HC
+LNK-339431,20-05-2026,Agen,49.72,Linky,12,Collectif,Base
+LNK-127734,03/06/2025,Pau,34.77,Ancien électronique,15,Résidentiel,Base
+LNK-551188,2025-07-21,pessac,N/A,Ancien mécanique,15,NaN,HP/HC
+LNK-363807,10 Dec 2025,Boradeaux,56.3,,18,Professionnel,HP/HC
+LNK-932291,26/08/2025,Bayone,17.46,Linky,6,NaN,Tempo
+LNK-403208,2025-08-18,Périgueux,15.93,Linky,36,Professionnel,Base
+LNK-200636,2026-02-19,Merrignac,27.73,Linky,9,Collectif,Base
+LNK-733216,27 Apr 2026,BERGERAC,45.42,Linky,6,Résidentiel,HP/HC
+LNK-798024,23/05/2026,Périgeux,,Linky,9,Professionnel,HP/HC
+LNK-371151,2026-05-29,bergerac,31.14,Linky,18,Collectif,Base
+LNK-556013,25/06/2025,Bayone,43.1,Linky,18,Professionnel,HP/HC
+LNK-685838,14/04/2026,DAX,48.41,Ancien mécanique,NaN,Collectif,HP/HC
+LNK-424909,2026-03-09,PERIGUEUX,437.04,Linky,15,Professionnel,HP/HC
+LNK-879020,29/03/2026,perigueux,39.58,Linky,12,Collectif,HP/HC
+LNK-954517,12/06/2025,Talence,16.03,Linky,24,Résidentiel,Tempo
+LNK-984027,26/05/2026,mont-de-marsan,21.31,Ancien mécanique,12,Résidentiel,Base
+LNK-851111,20/07/2025,dax,33.17,Linky,12,Collectif,Base
+LNK-738570,2025-06-05,Pessac,30.86,Linky,36,Professionnel,HP/HC
+LNK-778785,2025-09-27,talence,,Ancien électronique,6,Professionnel,HP/HC
+LNK-366105,05/11/2025,Bayone,36.83,Ancien électronique,6,Collectif,Base
+LNK-189171,07-03-2026,LIBOURNE,40.96,Linky,36,Professionnel,HP/HC
+LNK-717429,2026-02-06,pessac,43.93,Linky,15,Collectif,Base
+LNK-305287,28 Jun 2025,perigueux,20.72,Linky,NaN,Collectif,Base
+LNK-157994,2025-12-27,Mérignac ,90.23,Ancien mécanique,3,Collectif,Base
+LNK-423284,2026-01-24,TALENCE,87.72,Linky,3,Résidentiel,HP/HC
+LNK-450905,2025-07-04,agen,36.74,Linky,9,Professionnel,Base
+LNK-493774,2025-09-21,Bergerac,51.98,Linky,24,Résidentiel,Base
+LNK-700417,18-03-2026,PAU,23.75,N/A,36,Collectif,Base
+LNK-684790,27 Mar 2026,Pessac,34.88,Linky,24,Collectif,HP/HC
+LNK-607377,2025-09-27,BERGERAC,43.56,Ancien mécanique,9,Professionnel,Tempo
+LNK-612996,25/04/2026,Boradeaux,37.33,Linky,15,Professionnel,HP/HC
+LNK-381770,18/04/2026,dax,18.76,Linky,15,Collectif,HP/HC
+LNK-356469,2026-04-08,dax,52.22,Ancien électronique,15,Collectif,HP/HC
+LNK-382468,2025/09/26,bergerac,11.73,Linky,18,Collectif,HP/HC
+LNK-311059,15-06-2025,LIBOURNE,9.92,Linky,24,Collectif,Base
+LNK-767687,31/07/2025,Périgueux,23.51,Linky,12,Collectif,HP/HC
+LNK-430885,25/10/2025,Pau,37.3,,36,Résidentiel,Tempo
+LNK-602955,10/02/2026,MONT DE MARSAN,52.28,Linky,NaN,Résidentiel,Tempo
+LNK-820147,25 May 2026,Pessac,17.71,Ancien mécanique,9,Résidentiel,Base
+LNK-907584,2025-09-22,Bayonne,46.23,Linky,3,Professionnel,HP/HC
+LNK-712001,18/02/2026,pessac,41.08,Linky,18,Résidentiel,HP/HC
+LNK-152230,22/08/2025,Pesac,17.83,Ancien électronique,NaN,Résidentiel,Tempo
+LNK-648530,2026/01/21,agen,115.42,Ancien mécanique,-,,Base
+LNK-399116,13-02-2026,Agen,87.78,Linky,36,Professionnel,Base
+LNK-372871,2026-03-11,bergerac,32.04,Linky,-,Professionnel,Base
+LNK-727320,26/07/2025,Bergerac,40.99,Linky,3,Résidentiel,Base
+LNK-110113,07-06-2025,Bordeaux,12.9,Ancien électronique,36,Collectif,HP/HC
+LNK-664078,2026-04-01,Bayonne,28.72,Linky,12,Collectif,Tempo
+,,,abc,Inconnu,,,???
+LNK-431573,30-05-2026,merignac,31.82,Ancien mécanique,36,Résidentiel,Tempo
+LNK-776738,05/05/2026,Mérignac,43.65,Ancien mécanique,15,Résidentiel,Tempo
+LNK-424125,2025-09-22,Bordeaux,59.13,Linky,3,Professionnel,Tempo
+LNK-942918,2025-07-07,agen,38.63,Linky,6,Collectif,Base
+LNK-494873,28/10/2025,DAX,50.97,Linky,15,NaN,HP/HC
+LNK-703316,20/05/2026,DAX,26.65,Ancien mécanique,,Résidentiel,Base
+LNK-980130,2026-01-11,pau,50.63,Linky,12,,Base
+LNK-371782,05-10-2025,PAU,31.45,Linky,36,Résidentiel,Tempo
+LNK-677279,2025-08-10,Bordeaux,21.61,Ancien électronique,9,Résidentiel,Tempo
+LNK-144648,2025-12-16,Agen,83.66,Linky,36,Résidentiel,HP/HC
+LNK-653894,2026-02-20,Pessac,77.28,Ancien électronique,24,,Base
+LNK-872918,2025-09-11,TALENCE,35.47,NaN,18,Résidentiel,Base
+LNK-420899,2026-05-30,dax,43.69,NaN,9,Collectif,Base
+LNK-584045,2026-05-29,Merrignac,30.79,Ancien mécanique,6,Professionnel,Tempo
+LNK-806917,2025-08-30,TALENCE,34.06,Linky,12,-,HP/HC
+LNK-304370,06/11/2025,MERIGNAC,40.0,Linky,12,Collectif,HP/HC
+LNK-583100,2026/03/28,pau,25.79,Ancien mécanique,12,Collectif,Tempo
+LNK-338804,2025-07-21,bordeaux,17.76,Linky,15,Résidentiel,Tempo
+LNK-121285,03/07/2025,Libounre,50.5,Linky,12,Collectif,Tempo
+LNK-799539,2025-11-05,pau,36.52,Linky,3,Résidentiel,HP/HC
+LNK-737460,2026-04-17,TALENCE,38.46,,24,Professionnel,HP/HC
+LNK-673741,03 Nov 2025,BAYONNE,43.86,Linky,NaN,Professionnel,Base
+LNK-325306,11-12-2025,perigueux,42.82,Linky,6,Résidentiel,Base
+LNK-542070,01-08-2025,MONT DE MARSAN,,Ancien électronique,18,NaN,Tempo
+LNK-609517,22/04/2026,libourne,24.82,Linky,9,Professionnel,HP/HC
+LNK-449497,2025-12-11,LIBOURNE,85.98,Linky,24,Résidentiel,HP/HC
+LNK-546120,10-02-2026,LIBOURNE,50.94,Ancien électronique,6,Résidentiel,Base
+LNK-669838,31/12/2025,Pesac,68.0,Linky,18,Professionnel,Tempo
+LNK-876385,03 Mar 2026,dax,35.76,N/A,15,Résidentiel,Base
+LNK-660894,2025/09/30,Agen,14.88,Ancien électronique,15,Professionnel,Base
+LNK-665073,12/12/2025,talence,2696.18,Ancien mécanique,6,Collectif,HP/HC
+LNK-922181,2025-10-05,Pesac,35.25,Ancien électronique,18,Collectif,Tempo
+LNK-297340,04-09-2025,Bordeaux,19.04,Linky,24,Collectif,Tempo
+LNK-477898,06-11-2025,bordeaux,13.68,Ancien électronique,N/A,Collectif,Tempo
+LNK-541875,2025-10-12,merignac,12.24,Linky,12,NaN,Tempo
+LNK-510087,10-04-2026,mont-de-marsan,29.47,Linky,9,Collectif,Tempo
+LNK-693509,2025-09-06,PERIGUEUX,43.26,Ancien mécanique,24,Professionnel,HP/HC
+LNK-528658,25/03/2026,Talence,13.1,Ancien électronique,18,Collectif,Base
+LNK-253735,23/09/2025,bergerac,41.64,Linky,3,Collectif,Tempo
+LNK-572536,16/11/2025,Périgeux,39.34,Linky,18,Professionnel,HP/HC
+LNK-987165,24/02/2026,talence,44.04,Linky,15,Collectif,HP/HC
+LNK-515494,19/09/2025,MONT DE MARSAN,38.92,Linky,15,Professionnel,Base
+LNK-535037,2026-05-02,MONT DE MARSAN,35.93,Linky,15,Résidentiel,Tempo
+LNK-898337,14/02/2026,Boradeaux,73.97,Linky,,Collectif,Tempo
+LNK-987762,09/02/2026,talence,51.82,N/A,15,Professionnel,Base
+LNK-263664,2026-02-05,Mérignac ,107.04,Ancien électronique,15,Professionnel,Base
+LNK-730157,21 Dec 2025,Talence,83.21,Linky,15,Professionnel,HP/HC
+LNK-362165,09/08/2025,Agen,16.05,Linky,36,Collectif,Base
+LNK-888311,20/05/2026,Périgeux,1538.78,Linky,12,Collectif,HP/HC
+LNK-543197,2025-12-05,agen,142.98,Linky,,Collectif,Tempo
+LNK-527826,14-05-2026,DAX,18.57,Linky,24,Collectif,HP/HC
+LNK-214007,24/05/2026,perigueux,40.63,Linky,36,Collectif,Base
+LNK-956244,2025-07-30,Pesac,25.12,Linky,12,-,HP/HC
+LNK-288073,18-11-2025,Bergerac,19.81,NaN,9,Collectif,Base
+LNK-667092,09/04/2026,MONT DE MARSAN,36.12,Linky,24,Collectif,HP/HC
+LNK-148442,2026-05-14,libourne,32.04,Ancien mécanique,6,Résidentiel,HP/HC
+LNK-338536,17/07/2025,AGEN,42.1,Linky,3,Résidentiel,HP/HC
+LNK-204298,2025-11-25,libourne,35.16,Linky,36,Résidentiel,Base
+LNK-885657,04/12/2025,Pessac,87.17,Linky,24,Collectif,Base
+LNK-738112,31/05/2026,Libourne,46.94,Linky,36,Professionnel,Tempo
+LNK-305159,2026-04-30,talence,32.64,Ancien électronique,N/A,Professionnel,HP/HC
+LNK-572840,2025-08-24,Périgeux,20.91,Linky,36,,HP/HC
+LNK-750618,2026-02-18,BERGERAC,95.96,Linky,15,Collectif,Tempo
+LNK-909947,13/04/2026,DAX,46.65,Linky,12,Professionnel,HP/HC
+LNK-565455,16/12/2025,Mont de Marsan,41.96,Linky,12,Collectif,Base
+LNK-290824,2026/02/13,TALENCE,92.0,Linky,3,Collectif,Base
+LNK-479205,20-08-2025,BORDEAUX,22.65,Linky,6,Résidentiel,Tempo
+LNK-488945,2025/07/23,TALENCE,29.68,Linky,24,Professionnel,HP/HC
+LNK-287619,2025-06-25,DAX,22.95,Ancien mécanique,24,Professionnel,HP/HC
+LNK-263100,2026-02-25,PAU,-,Linky,3,Professionnel,Base
+LNK-646351,29-07-2025,Bayone,32.85,-,12,Professionnel,Tempo
+LNK-197758,2026-01-08,Bordeaux,68.8,Linky,18,Collectif,Base
+LNK-644098,2026-01-24,Périgeux,91.0,Linky,36,Professionnel,HP/HC
+LNK-276042,2026/04/22,perigueux,51.0,Ancien électronique,36,Résidentiel,HP/HC
+LNK-881359,2026-03-31,Bayonne,1120.74,Ancien mécanique,24,Collectif,Base
+LNK-486265,02/10/2025,Mont-de-Marsan,27.48,N/A,,Professionnel,Tempo
+LNK-884746,2025-06-30,PERIGUEUX,28.44,Linky,9,Résidentiel,Tempo
+LNK-597026,2026/01/10,Bergerac,38.18,Linky,18,Résidentiel,Base
+LNK-812711,27/03/2026,Bergerac,25.71,Linky,12,Collectif,Base
+LNK-807339,30 Sep 2025,Talence,28.03,Ancien électronique,3,Résidentiel,HP/HC
+LNK-120602,2026-05-02,Libourne,36.81,Ancien mécanique,15,Collectif,Base
+LNK-385322,2025-09-06,Mérignac,11.8,Linky,12,Professionnel,HP/HC
+LNK-731661,18-08-2025,Talence,24.14,Ancien mécanique,36,Professionnel,Tempo
+LNK-281685,25/08/2025,bergerac,-,Ancien mécanique,12,Collectif,Tempo
+LNK-618554,26 May 2026,talence,31.29,Linky,15,Collectif,Tempo
+LNK-913628,2026-04-24,AGEN,41.55,Linky,24,Professionnel,Tempo
+LNK-198843,2026/01/26,Agen,48.89,Linky,15,Professionnel,HP/HC
+LNK-471524,20/05/2026,TALENCE,30.76,Linky,6,Résidentiel,Tempo
+LNK-497329,02-05-2026,Agen,56.58,Linky,18,Collectif,Base
+LNK-460517,09 Sep 2025,Mérignac ,29.89,Linky,36,Collectif,Tempo
+LNK-481913,2026-01-07,MONT DE MARSAN,62.11,Linky,6,Collectif,HP/HC
+LNK-251392,02 Aug 2025,TALENCE,19.23,Ancien électronique,N/A,Professionnel,Tempo
+LNK-815309,14-04-2026,Bayone,39.41,Linky,24,Résidentiel,Base
+LNK-343089,07/09/2025,Talence,35.64,Linky,12,Professionnel,HP/HC
+LNK-872919,2025-12-09,AGEN,47.67,Linky,6,Collectif,Base
+LNK-913634,29 Sep 2025,bayonne,,Linky,3,Collectif,Tempo
+LNK-121053,2025-11-11,merignac,43.68,Linky,6,Collectif,Base
+LNK-354368,2025-11-02,libourne,24.92,Linky,6,Collectif,HP/HC
+LNK-930248,2025-06-04,talence,28.86,Linky,36,Professionnel,HP/HC
+LNK-355107,26/05/2026,BAYONNE,37.47,Linky,24,Professionnel,Tempo
+LNK-318895,10/04/2026,libourne,38.63,Ancien mécanique,9,Résidentiel,HP/HC
+LNK-717413,03-08-2025,agen,11.93,NaN,9,Professionnel,Base
+LNK-657989,10/11/2025,Merrignac,52.24,N/A,18,Résidentiel,Tempo
+LNK-785197,2026-04-27,Merrignac,26.06,Linky,12,Collectif,HP/HC
+LNK-175603,28-01-2026,Bayone,,Linky,3,Résidentiel,HP/HC
+LNK-824424,28/11/2025,Pessac,42.75,Ancien électronique,24,Professionnel,HP/HC
+LNK-749253,2026-04-12, Mérignac,31.54,Linky,15,Professionnel,Base
+LNK-335861,12/06/2025,agen,27.27,Linky,6,Collectif,Base
+LNK-409307,2026-04-21,bergerac,23.27,Ancien mécanique,-,Résidentiel,Tempo
+LNK-925571,23/11/2025,bergerac,36.54,Ancien électronique,36,Résidentiel,Tempo
+LNK-543116,2025-09-08,bergerac,32.84,,36,Collectif,HP/HC
+LNK-909144,05/03/2026,merignac,333.92,Linky,12,Résidentiel,Base
+LNK-311883,2026-03-03,Pau,28.16,Linky,6,Collectif,Tempo
+LNK-792135,14/01/2026,Mont-de-Marsan,77.78,Linky,24,Professionnel,Tempo
+LNK-610544,2026/03/19,Mérignac ,37.36,Ancien électronique,3,Résidentiel,Tempo
+LNK-819622,2026/04/19,BERGERAC,48.77,Linky,6,Résidentiel,Tempo
+LNK-660341,28/02/2026,Périgueux,38.45,Linky,18,Résidentiel,Base
+LNK-480983,2026-01-10,DAX,21.45,Linky,15,Résidentiel,HP/HC
+LNK-636819,14-01-2026,Merrignac,2743.87,Ancien électronique,24,Professionnel,Tempo
+LNK-263137,20-08-2025,Bordeaux,29.11,Linky,24,Professionnel,Base
+LNK-485290,2025-08-31,pau,27.1,Linky,6,Résidentiel,Base
+LNK-556813,18 Dec 2025,mont-de-marsan,3283.3,Linky,18,Professionnel,Base
+LNK-481039,29-12-2025,Mont de Marsan,58.28,Linky,9,Collectif,Base
+LNK-960687,2026-03-19,Pau,47.86,Linky,3,Résidentiel,HP/HC
+LNK-677759,2025/07/10,Dax,24.16,Linky,36,Collectif,Tempo
+LNK-323114,17/08/2025,Pesac,18.45,Linky,18,Collectif,HP/HC
+LNK-465308,2025-07-24,libourne,41.97,Linky,6,Résidentiel,Base
+LNK-118108,2025/07/01,Dax,39.17,Ancien mécanique,9,Résidentiel,Tempo
+LNK-559447,01/09/2025,dax,38.01,Ancien électronique,N/A,Professionnel,HP/HC
+LNK-358779,03/10/2025,bergerac,34.71,Linky,3,Collectif,Tempo
+LNK-864160,04-07-2025,BAYONNE,49.0,Linky,15,Résidentiel,Tempo
+LNK-336722,2026-01-01,Périgueux,87.88,Ancien électronique,9,Collectif,HP/HC
+LNK-306143,27 Dec 2025,DAX,2414.75,Linky,3,Résidentiel,Base
+LNK-100258,2025-11-13,Pesac,29.71,Linky,36,Professionnel,Tempo
+LNK-559447,01/09/2025,dax,38.01,Ancien électronique,N/A,Professionnel,HP/HC
+LNK-685176,14-03-2026,BERGERAC,39.89,Linky,6,Résidentiel,Base
+LNK-883572,31-10-2025,dax,,Ancien électronique,15,Professionnel,HP/HC
